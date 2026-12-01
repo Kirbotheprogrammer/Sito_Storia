@@ -1,0 +1,54 @@
+.Card-Wrapper{
+    display: grid;
+    grid-template-columns: 2fr 2fr 2fr;
+    gap: 50px;
+}
+
+.Base-Wrapper{
+    border: 0.4px solid gray;
+    border-radius: 12px;
+    box-shadow: 0px -5px 0 0 black;
+    padding: 25px;
+    display: grid;
+    gap: 50px;
+}
+
+.Base-Wrapper img{
+    height: 280px;
+    object-fit: cover;
+}
+
+.Base-Description {
+    border-left: 6px solid red;
+}
+
+.Barre-Wrapper{
+    display: grid;
+    gap: 20px;
+}
+
+.FirstHeader{
+    display: flex;
+    gap: 50px;
+}
+
+.RelevantData-wrapper{
+    display: grid;
+    padding: 15px;
+    grid-template-columns: auto auto;
+    gap: 20px;
+    background-image: linear-gradient(135deg, #1E3246 0%, #2A435C 100%);
+    border-radius: 25px;
+    box-shadow: 0 10px #E2BE73;
+}
+
+.RelevantData-Description{
+    display: grid;
+    text-align: left;
+    color: rgba(246, 247, 249, 0.82);
+}
+
+.BigNumber{ 
+    align-self: center;
+    color: #E2BE73;
+}

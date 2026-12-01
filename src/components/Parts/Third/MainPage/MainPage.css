@@ -1,0 +1,7 @@
+.MainPageHeader{
+    display: grid;
+    text-align: center;
+    width: 100%;
+    justify-content: center;
+    justify-self: center;
+}

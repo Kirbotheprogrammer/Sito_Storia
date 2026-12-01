@@ -1,0 +1,12 @@
+.Prison-Data ul{
+    list-style: none;
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+}
+
+.Prison-Data li{
+    display: grid;
+    justify-content: center;
+}
+

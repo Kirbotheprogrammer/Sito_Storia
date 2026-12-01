@@ -1,0 +1,8 @@
+.Chapters{
+    display: grid;
+    width: 600px;
+    height: fit-content;
+    gap: 50px;
+    padding-top: 50px;
+    justify-self: center;
+}

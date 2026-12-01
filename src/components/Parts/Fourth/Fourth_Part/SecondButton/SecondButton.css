@@ -1,0 +1,101 @@
+.SecondButton-wrapper {
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    gap: 4px;
+    min-width: 0;
+    border-radius: 15px;
+    border: 2px solid transparent;
+    background-color: #1E3246;
+    transition: transform 0.2s ease-out, border-color 0.2s ease-out, box-shadow 0.2s ease-out, background-color 0.2s ease-out;
+}
+
+.SecondButton-wrapper:hover {
+    cursor: pointer;
+    border-color: rgba(30, 50, 70, 0.45);
+    box-shadow: 0 8px 18px rgba(30, 50, 70, 0.12);
+    transform: translateY(-4px);
+}
+
+.SecondButton-id {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-self: center;
+    border-radius: 12px;
+    padding: 12px 14px;
+    margin: 12px 6px 12px 14px;
+    flex-shrink: 0;
+    transition: background-color 0.2s ease-out, color 0.2s ease-out;
+}
+
+.SecondButton-id p {
+    padding: 0;
+    margin: 0;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.SecondButton-Content {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-self: stretch;
+    min-width: 0;
+    padding: 0;
+    margin: 0;
+    text-align: start;
+}
+
+.SecondButton-Content p {
+    padding: 12px 16px 12px 10px;
+    margin: 0;
+    line-height: 1.45;
+    transition: color 0.2s ease-out;
+}
+
+/* Stato attivo */
+.SecondButton-wrapper#active {
+    background-color: #1E3246;
+    border-color: #1E3246;
+}
+
+.SecondButton-wrapper#active:hover {
+    border-color: #E2BE73;
+}
+
+.SecondButton-id#active {
+    background-color: #7A2E3A;
+}
+
+.SecondButton-id#active p {
+    color: #E2BE73;
+}
+
+.SecondButton-Content#active p {
+    color: #FFFFFF;
+}
+
+/* Stato non attivo */
+.SecondButton-wrapper#not-active {
+    background-color: #FFFFFF;
+    border-color: rgba(30, 50, 70, 0.14);
+}
+
+.SecondButton-wrapper#not-active:hover {
+    border-color: #7A2E3A;
+}
+
+.SecondButton-id#not-active {
+    background-color: rgba(122, 46, 58, 0.12);
+}
+
+.SecondButton-id#not-active p {
+    color: #7A2E3A;
+}
+
+.SecondButton-Content#not-active p {
+    color: #1E293B;
+}

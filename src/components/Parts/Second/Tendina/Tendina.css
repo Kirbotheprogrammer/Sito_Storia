@@ -1,0 +1,111 @@
+.Tendina {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr;
+    width: 100%;
+    max-width: 880px;
+    background-color: #FFFDF8;
+    border: 1.5px solid rgba(36, 25, 20, 0.25);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(36, 25, 20, 0.08);
+}
+
+
+.Tendina button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 16px 22px;
+    background-color: #FFFDF8;
+    color: #241914;
+    border: none;
+    border-bottom: 1px solid rgba(36, 25, 20, 0.1);
+    border-radius: 0;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 600;
+    text-align: left;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+
+.Tendina button:hover {
+    background-color: rgba(132, 114, 21, 0.08);
+    color: #847215;
+}
+
+
+.Tendina button:focus-visible {
+    outline: 2px solid #847215;
+    outline-offset: -2px;
+}
+
+
+.Tendina ul {
+    list-style: none;
+    margin: 0;
+    padding: 8px 0;
+}
+
+
+.Tendina ul li {
+    padding: 14px 22px;
+    color: #3A2E26;
+    border-bottom: 1px solid rgba(36, 25, 20, 0.06);
+    cursor: pointer;
+    transition: background-color 0.18s ease, padding-left 0.18s ease, color 0.18s ease;
+}
+
+
+.Tendina ul li:last-child {
+    border-bottom: none;
+}
+
+
+.Tendina ul li:hover {
+    background-color: rgba(132, 114, 21, 0.1);
+    padding-left: 28px;
+    color: #241914;
+}
+
+
+.Tendina ul li p {
+    margin: 0;
+    line-height: 1.5;
+}
+
+
+.tendina-wrapper {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 0fr;
+    opacity: 0;
+    visibility: hidden;
+    transition: grid-template-rows 0.3s ease, opacity 0.25s ease, visibility 0s linear 0.3s;
+}
+
+
+.tendina-wrapper.active {
+    grid-template-rows: 1fr;
+    opacity: 1;
+    visibility: visible;
+    transition: grid-template-rows 0.3s ease, opacity 0.25s ease, visibility 0s linear 0s;
+}
+
+
+.tendina-content {
+    min-height: 0;
+    overflow: hidden;
+}
+
+
+@media (max-width: 600px) {
+    .Tendina button,
+    .Tendina ul li {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+}

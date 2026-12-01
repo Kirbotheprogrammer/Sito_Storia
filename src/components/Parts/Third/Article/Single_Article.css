@@ -1,0 +1,53 @@
+.Comma {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: 1fr;
+    padding: 14px 18px;
+    margin: 0;
+    align-content: center;
+    justify-content: start;
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    border: 1px solid rgba(236, 72, 153, 0.25);
+    box-shadow: 0 6px 16px rgba(15, 23, 42, 0.06);
+    transition: 0.2s ease-in ;
+}
+
+.Comma > * {
+    min-width: 0;
+}
+
+.Comma > span:first-child,
+.Comma > strong:first-child {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #4F46E5, #ec4848);
+    color: #FFFFFF;
+    font-weight: 700;
+    font-size: 0.82rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    align-self: start;
+}
+
+.Comma > p {
+    margin: 0;
+    color: #1E1B4B;
+    font-size: 0.98rem;
+    line-height: 1.65;
+    transition: 0.2s ease-in ;
+}
+
+.Comma:hover{
+    cursor: pointer;
+}
+
+.Comma:has(#active) {
+    background-color: red;
+}
+
+.Comma:has(#active) p{
+    color: rgb(255, 255, 255);
+}

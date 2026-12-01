@@ -1,0 +1,23 @@
+.Beccaria{
+    display: grid;
+    justify-content: center;
+    align-items: start;
+    height: fit-content;
+    justify-self: center;
+    gap: 50px;
+}
+
+.Content{
+    display: grid;
+    justify-content: center;
+    gap: 70px
+}
+
+.Articles {
+    text-align: center;
+    display: grid;
+    justify-content: center;
+    width: 50%;
+    justify-self: center;
+    gap: 150px;
+}

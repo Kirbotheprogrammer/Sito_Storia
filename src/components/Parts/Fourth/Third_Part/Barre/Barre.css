@@ -1,0 +1,54 @@
+.SingleBar {
+  position: relative;
+  height: 16px; 
+  width: 100%;
+}
+
+.Bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-radius: 999px;
+  height: 16px;
+  z-index: 1;
+}
+
+.SecondBar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  box-shadow: inset 0 4px 10px rgba(0, 0, 0, 0.25);
+  border-radius: 999px;
+  height: 16px;
+  width: 100%;
+  background-color: #E2E8F0;
+  z-index: 0;
+}
+
+.ShowPercentage#active {
+  position: fixed; 
+  display: flex;
+  width: 40px;
+  height: 40px;
+  background-color: rgb(255, 255, 255);
+  left: calc(var(--mouse-x, 0px) + 12px);
+  top: calc(var(--mouse-y, 0px) + 12px);
+  pointer-events: none; 
+  z-index: 1000;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid black;
+  border-radius: 15px;
+  box-shadow: inset 0 4px 10px rgba(0, 0, 0, 0.25);
+  box-shadow:  0 4px 10px rgba(0, 0, 0, 0.25);
+
+}
+
+.ShowPercentage#not-active {
+  display: none;
+}
+
+.Bar-wrapper{
+    display: flex;
+    gap: 80px;
+}

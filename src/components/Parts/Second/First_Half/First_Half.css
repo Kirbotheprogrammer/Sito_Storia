@@ -1,0 +1,71 @@
+.Papers {
+    display: flex;
+    justify-content: space-between; 
+    width: 100%; 
+    gap: 100px;
+}
+
+.Description {
+    width: 100%;
+    display: grid;
+    justify-content: center;
+    grid-template-columns: auto;
+    padding: 0;
+    margin: 0;
+    grid-auto-rows: 30px 30px 100px auto 100px;
+}
+
+#BeccariaButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  min-width: 196px;
+  height: 56px;
+  padding: 0 1.85rem;
+  border-radius: 999px;
+  border: 2px solid #847215;
+  background-color: rgba(132, 114, 21, 0.04);
+  color: #847215;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.98rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(132, 114, 21, 0.08);
+  transition:
+    background-color 0.25s ease-out,
+    color 0.25s ease-out,
+    border-color 0.25s ease-out,
+    transform 0.25s ease-out,
+    box-shadow 0.25s ease-out;
+}
+
+#BeccariaButton .btn-icon {
+  transition: transform 0.25s ease-out;
+}
+
+#BeccariaButton:hover {
+  background-color: #847215;
+  border-color: #847215;
+  color: #F7F2E7;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(132, 114, 21, 0.26);
+}
+
+#BeccariaButton:hover .btn-icon {
+  transform: translateX(4px);
+}
+
+#BeccariaButton:active {
+  background-color: #6B5C10;
+  border-color: #6B5C10;
+  color: #F7F2E7;
+  transform: translateY(0);
+  box-shadow: 0 4px 12px rgba(132, 114, 21, 0.20);
+}
+
+#BeccariaButton:focus-visible {
+  outline: 3px solid rgba(132, 114, 21, 0.45);
+  outline-offset: 3px;
+}
