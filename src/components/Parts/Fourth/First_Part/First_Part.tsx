@@ -2,17 +2,13 @@ import First_Part_Grid from "./First_Part_Grid"
 import './First_Part.css'
 import Test from "../../../../assets/Carcere.jpg"
 import Image from "../../../Image/Image"
+import FirstPartDiv from "./FirstPartDiv"
 
 function First_Part(){
     return(
         <>
         <div>
-        <h1>Cangemi Part</h1>
-        <p>Descrizione Descrizione Descrizione Descrizione Descrizione Descrizione Descrizione Descrizione 
-        Descrizione Descrizione Descrizione Descrizione Descrizione Descrizione Descrizione Descrizione
-        Descrizione Descrizione Descrizione Descrizione Descrizione Descrizione Descrizione Descrizione
-        Descrizione Descrizione Descrizione Descrizione Descrizione Descrizione Descrizione Descrizione
-        </p>
+            <FirstPartDiv  Title="Cangemi Part">TEST TEST</FirstPartDiv>
         <div className="Prison-Data">
             <ul>
                 <First_Part_Grid data={"189"} description={"Istituti per adulti"}/>
