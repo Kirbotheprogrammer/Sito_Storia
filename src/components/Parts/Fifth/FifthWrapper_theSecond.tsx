@@ -1,0 +1,25 @@
+import "./Fifth.css"
+import DivWrapper from "./DivWrapper"
+import DonutDisplayer from "./DonutDisplayer/DonutDisplayer"
+function FifthWrapperTheSecond(){
+    return(
+        <>
+        <section className="FirstHeader">
+        <div className="Base-Wrapper">
+        <h1>Incidenza sulla popolazione detenuta</h1>
+        <div className="DonutDisplayer">
+            <DonutDisplayer value={20} color="#7A2E3A"> Autolesionismo (circa 1 detenuto su 5)</DonutDisplayer>
+            <DonutDisplayer value={10} color="#1E3246"> Diagnosi psichiatrica grave</DonutDisplayer>
+        </div>
+        <div className="Wrapping-Text">
+        <DivWrapper Title=">80">Suicidi in carcere registrati nel 2025</DivWrapper>
+        <hr style={{padding: "0", margin: "0", alignSelf: "center", height: "80%"}}></hr>
+        <DivWrapper Title="Decine">Suicidi già registrati nei primi mesi del 2026</DivWrapper>
+        </div>
+        </div>
+        </section>
+        </>
+    )
+}
+
+export default FifthWrapperTheSecond

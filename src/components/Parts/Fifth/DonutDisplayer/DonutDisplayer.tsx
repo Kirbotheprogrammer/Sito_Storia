@@ -1,0 +1,24 @@
+import "./Donut.css"
+
+interface DonutDisplayerProps{
+    value: number,
+    color: string,
+    children: React.ReactNode
+}
+function DonutDisplayer({value, color, children}:DonutDisplayerProps) {
+    return (
+        <div className="Donut">
+            <div 
+                className="donut-chart"
+                style={{
+                    background: `conic-gradient(${color} 0% ${value}%, #CBD5E1 ${value}% 100%)`
+                }}
+            >
+                <h1 className="donut-value">~{value}%</h1>
+            </div>
+            <p>{children}</p>
+        </div>
+    );
+}
+
+export default DonutDisplayer;

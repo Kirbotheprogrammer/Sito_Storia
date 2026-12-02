@@ -1,0 +1,26 @@
+.GraphPart-Wrapper{
+    display: flex;
+    gap: 50px;
+}
+
+.DonutDisplayer{
+    display: flex;
+    gap: 25px;
+}
+
+.Wrapping-Text{
+    display: grid;
+    text-align: left;
+    gap: 20px;
+    grid-template-columns: auto auto auto;
+    justify-self: center;
+    text-align: center;
+    grid-template-rows: auto;
+    padding: 0;
+    margin: 0;
+    border: 2px solid black;
+    border-radius: 12px;
+    background-image: linear-gradient(135deg, #7A2E3A 0%, #581F28 100%);
+    padding: 10px;
+}
+

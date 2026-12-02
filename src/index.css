@@ -13,3 +13,7 @@ p {
         stroke: 1rem;
 
 }
+
+body{
+        font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}

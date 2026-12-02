@@ -1,0 +1,16 @@
+.GraphPart-Wrapper{
+    display: flex;
+    gap: 50px;
+}
+
+.DonutDisplayer{
+    display: flex;
+    gap: 25px;
+}
+
+.Wrapping-Text{
+    display: flex;
+    text-align: left;
+    justify-content: center;
+    gap: 100px;
+}

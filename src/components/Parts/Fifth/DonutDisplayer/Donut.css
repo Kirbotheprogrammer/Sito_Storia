@@ -1,0 +1,30 @@
+.donut-chart {
+    width: 120px;           
+    height: 120px;          
+    border-radius: 50%;     
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.donut-chart::before {
+    content: "";
+    position: absolute;
+    width: 85px;            
+    height: 85px;
+    background-color: white; 
+    border-radius: 50%;
+}
+
+.donut-value {
+    position: relative;
+    z-index: 1;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.Donut{
+    border: 2px solid rgba(128, 128, 128, 0.425);
+    padding: 25px;
+}

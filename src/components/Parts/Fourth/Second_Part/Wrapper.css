@@ -11,6 +11,8 @@
     padding: 25px;
     display: grid;
     gap: 50px;
+    justify-content: center;
+    align-content: center;
 }
 
 .Base-Wrapper img{
