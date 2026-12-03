@@ -2,16 +2,16 @@ import Image from "../../../../Image/Image"
 import SingleDiv from "./SingleDiv"
 import "./DirButtonSqc.css"
 interface DirButtonSequenceProps{
-    ImgSrc: string,
-    Active: number,
-    RealNumber: number,
-    Title: String,
-    children: React.ReactNode
-    Title1: String,
-    Title2: String,
-    alt: string,
-    content: string
-    content2: string
+    ImgSrc?: string,
+    Active?: number,
+    RealNumber?: number,
+    Title?: string,
+    children?: React.ReactNode
+    Title1?: string,
+    Title2?: string,
+    alt?: string,
+    content?: string
+    content2?: string
 }
 
 function DirButtonSqc({ImgSrc, Active, RealNumber, Title, children, Title1, Title2, alt, content, content2}:DirButtonSequenceProps){

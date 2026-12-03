@@ -1,0 +1,21 @@
+.FirstBeginWrapper{
+    display: flex;
+    width: 100%;
+    border: 1px solid rgba(128, 128, 128, 0.411);
+    border-left: 5px solid red;
+    border-radius: 12px;
+    text-align: left;
+    padding: 25px;
+}
+
+.FirstSecondWrapper{
+    display: grid;
+    width: 100%;
+    text-align: center;
+    padding: 25px;
+
+}
+
+.PyramidGraph{
+    display: flex;
+}

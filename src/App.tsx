@@ -3,6 +3,7 @@ import './App.css'
 import Second from './components/Parts/Second'
 import Third from './components/Parts/Third'
 import Fourth from './components/Parts/Fourth'
+import First from './components/Parts/First'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -10,6 +11,7 @@ function App() {
   return (
     <>
     <div className='Content'>
+    <First />
     <Second />
     <Third />
     <Fourth />

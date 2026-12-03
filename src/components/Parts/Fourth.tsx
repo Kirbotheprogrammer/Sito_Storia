@@ -2,7 +2,7 @@ import '../../App.css'
 import First_Part from './Fourth/First_Part/First_Part'
 import SecondPart from './Fourth/Second_Part/Second_Part'
 import Fourth_Part from './Fourth/Fourth_Part/Fourth_Part'
-import Fifth_part from './Fifth/Fifth'
+import Fifth_part from './Fourth/Fifth_part/Fifth'
 
 function Fourth(){
     return(

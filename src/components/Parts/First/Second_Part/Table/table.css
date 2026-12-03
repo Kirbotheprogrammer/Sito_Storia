@@ -1,0 +1,54 @@
+.Table {
+  box-sizing: border-box;
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-rows: repeat(5, auto);
+  grid-auto-flow: column;
+  align-items: stretch;
+  text-align: left;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(30, 50, 70, 0.16);
+  box-shadow: 0 10px 20px rgba(30, 50, 70, 0.08);
+  background-color: #FFFFFF;
+  color: #1E293B;
+  height: 100%;
+}
+
+.columnGroup {
+  display: contents;
+}
+
+.cell {
+  box-sizing: border-box;
+  padding: 14px 18px;
+  line-height: 1.5;
+  border-bottom: 1px solid rgba(30, 50, 70, 0.1);
+}
+
+.columnGroup > .cell:last-child {
+  border-bottom: none;
+}
+
+.headerCell,
+.columnGroup > .cell:first-child {
+  background-color: #1E3246;
+  color: #FFFFFF;
+  font-weight: 700;
+  border-bottom: 2px solid #E2BE73;
+  overflow: hidden;
+}
+
+.columnGroup > .cell:nth-child(even):not(:first-child) {
+  background-color: #F6F7F9;
+}
+
+.WrapperTable {
+  box-sizing: border-box;
+  border: 1px solid rgba(30, 50, 70, 0.14);
+  box-shadow: 0 12px 24px rgba(30, 50, 70, 0.1);
+  border-radius: 12px;
+  background-color: #F6F7F9;
+  overflow: hidden;
+}
