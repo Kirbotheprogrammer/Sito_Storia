@@ -2,6 +2,14 @@ import { useState } from "react";
 import SecondButton from "../../Fourth/Fourth_Part/SecondButton/SecondButton";
 import DirButtonSqc from "../../Fourth/Fourth_Part/DirButtonSequence/DirButtonSequence";
 import "../../Fourth/Fourth_Part/Fourth_Part.css"
+import regio from "../../../../assets/Regio.jpg"
+import feudo from "../../../../assets/feudalesimo.JPG"
+import re from "../../../../assets/Re.jpg"
+import Statuto from "../../../../assets/Statuto.jpg"
+import first from "../txt_files/1.txt?raw"
+import second from "../txt_files/2.txt?raw"
+import third from "../txt_files/3.txt?raw"
+import fourth from "../txt_files/4.txt?raw"
 
 
 SecondButton
@@ -18,10 +26,10 @@ return(
     </div>
     <span style={{display: "inline-block", paddingTop: "50px"}}></span>
     <div>
-    <DirButtonSqc content={"Parlamenti e corti supreme del sovrano"} content2={"Reati gravi, lesa maestà e interesse statale"} Title1={"ORGANO"} Title2={"AMBITO"} Title={"Giustizia regia: i tribunali del sovrano"} Active={Active} RealNumber={1} alt="Sovraffollamento e condizioni delle celle" >test2</DirButtonSqc>
-    <DirButtonSqc content={"Nobiltà feudale e magistrati signorili"} content2={"Contadini e popolazioni residenti nel feudo"} Title1={"TITOLARE"} Title2={"SOGGETTO"} Title={"Giustizia signorile (o feudale)"}Active={Active} RealNumber={2} alt="Assistenza psicologica e sanitaria in istituto">Gioele</DirButtonSqc>
-    <DirButtonSqc content={"Immunità del clero dai tribunali ordinari"} content2={"Eresia, dottrina, morale e disciplina sacra"} Title1={"PRIVILEGIO DEL FORO"} Title2={"COMPETENZA"}Title={"Giustizia ecclesiastica e tribunali dell’Inquisizione"}Active={Active} RealNumber={3} alt="Taglio di capelli all'aperto in un cortile">Test3</DirButtonSqc>
-    <DirButtonSqc content={"Statuti comunali e regolamenti delle arti."} content2={"Controversie mercantili, contrattuali e cittadine"} Title1={"NATURA"} Title2={"FUNZIONE"}Title={"Carenza di personale e accesso limitato al lavoro"}Active={Active} RealNumber={4} alt="Taglio di capelli all'aperto in un cortile">Test3</DirButtonSqc>
+    <DirButtonSqc content={"Parlamenti e corti supreme del sovrano"} content2={"Reati gravi, lesa maestà e interesse statale"} Title1={"ORGANO"} Title2={"AMBITO"} Title={"Giustizia regia: i tribunali del sovrano"} Active={Active} RealNumber={1} alt="Parlamento Italiano nel 1861" ImgSrc={regio} >{first}</DirButtonSqc>
+    <DirButtonSqc content={"Nobiltà feudale e magistrati signorili"} content2={"Contadini e popolazioni residenti nel feudo"} Title1={"TITOLARE"} Title2={"SOGGETTO"} Title={"Giustizia signorile (o feudale)"}Active={Active} RealNumber={2} alt="La sottomissione di un nobile al suo re " ImgSrc={feudo}>{second}</DirButtonSqc>
+    <DirButtonSqc content={"Immunità del clero dai tribunali ordinari"} content2={"Eresia, dottrina, morale e disciplina sacra"} Title1={"PRIVILEGIO DEL FORO"} Title2={"COMPETENZA"}Title={"Giustizia ecclesiastica e tribunali dell’Inquisizione"}Active={Active} RealNumber={3} alt="Luigi XIV riceve il Doge di Genova a Versailles il 15 maggio 1685" ImgSrc={re}>{third}</DirButtonSqc>
+    <DirButtonSqc content={"Statuti comunali e regolamenti delle arti."} content2={"Controversie mercantili, contrattuali e cittadine"} Title1={"NATURA"} Title2={"FUNZIONE"}Title={"Carenza di personale e accesso limitato al lavoro"}Active={Active} RealNumber={4} alt="Statuto di Bologna del 1376" ImgSrc={Statuto} >{fourth}</DirButtonSqc>
 
     </div>
     </>

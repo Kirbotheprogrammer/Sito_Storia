@@ -1,0 +1,40 @@
+.SeventhCard{
+    display: grid;
+    width: calc(100%/3);
+    text-align: left;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 5px 0 rgb(226 190 115 );
+    color: white;
+    transition: all 0.2s ease
+}
+
+.SeventhCardTitle{
+    display: flex;
+    justify-content: space-between;
+}
+
+.CardWrapperSeven{
+    display: flex;
+    justify-self: center;
+    gap: 50px
+}
+
+.TypeCard{
+    border-radius: 12px;
+    padding: 10px;
+    background-color: rgb(255 255 255 / 0.1);
+    color: rgb(226 190 115 );
+}
+
+.TitleCard{
+    color: rgb(226 190 115 );
+}
+
+.UserCard{
+    color: white;
+}
+
+.SeventhCard:hover{
+    transform: translateY(-5px);
+}

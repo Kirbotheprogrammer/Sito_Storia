@@ -1,6 +1,19 @@
+@keyframes apparizioneFoglio {
+    from {
+        opacity: 0;
+        transform: translateY(25px) scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+
 .LeftHeader{
     border: 2px solid gray;
-    border-radius: 12px;
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
     padding: 25px;
     border-left: 4px solid red;
 }
@@ -13,11 +26,45 @@
 .WrapperElements{
     display: grid;
     text-align: left;
+    grid-template-rows: repeat(auto-fit, minmax(20px, 0.2fr));
 }
 
 .BeccariaWrapper{
-    border: 2px solid gray;
+    border: 1px solid rgba(132, 114, 21, 0.42);
     border-radius: 12px;
     padding: 25px;
     width: 80%;
+    justify-content: center;
+    background-image: linear-gradient(165deg, #FCF8EE 0%, #F4E8CD 55%, #EAD8B1 100%);
+    animation: apparizioneFoglio 0.6s ease-out;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.BeccariaWrapper:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 18px 36px rgba(30, 50, 70, 0.2), inset 0 0 42px rgba(132, 114, 21, 0.2);
+    cursor: pointer;
+}
+
+.BeccariaWrapper::after{
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -130%;
+            width: 55%;
+            height: 100%;
+            background: linear-gradient(
+                120deg,
+                transparent,
+                rgba(255, 252, 235, 0.55),
+                transparent
+            );
+            transform: skewX(-25deg);
+            transition: left 0.65s ease;
+            pointer-events: none;
+            z-index: 3;
+}
+
+.BeccariaWrapper:hover::after {
+    left: 160%;
 }

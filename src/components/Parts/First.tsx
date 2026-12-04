@@ -10,6 +10,8 @@ import TablePyramid from "./First/Second_Part/table"
 import Card_Object from "./Fourth/Second_Part/Card_Object/Card-Object"
 import FifthPart from "./First/FifthPart/FifthPart"
 import SixthPart from "./First/SixthPart/SixthPart"
+import SpanArticles from "./First/Span/Span"
+import Seventh from "./First/Seventh/Seventh"
 
 function First(){
 return(
@@ -23,27 +25,44 @@ return(
     </FirstPartDiv>
     <span style={{display: "inline-block", paddingTop: "100px"}}></span>
     <div className="FirstSecondWrapper">
+    
+    <SpanArticles>
     <FirstPartDiv Title="1. Il particolarismo giuridico e la pluralità dei tribunali"><div style={{textAlign: "left"}}>{second}</div></FirstPartDiv>
-    <span style={{display: "inline-block", paddingTop: "50px"}}></span>
+    </SpanArticles>
+
+    <SpanArticles>
     <First_Part />
-    <span style={{display: "inline-block", paddingTop: "100px"}}></span>
+    </SpanArticles>
+
+    <SpanArticles>
     <FirstPartDiv Title="2. La disuguaglianza davanti alla legge"><div style={{textAlign: "left"}}>{third}</div></FirstPartDiv>
     <section className="PyramidGraph">
     <TablePyramid />
     <Second_Part />
     </section>
-    <span style={{display: "inline-block", paddingTop: "100px"}}></span>
+    </SpanArticles>
+
+    <SpanArticles>
     <FirstPartDiv Title="3. Il processo inquisitorio e la tortura"><div style={{textAlign: "left"}}>{fourth}</div></FirstPartDiv>
+    </SpanArticles>
+
     <section style={{display: "flex", gap: "50px", justifySelf: "center"}}>
         <Card_Object Title="Assenza di terzietà" Description=" Il giudice riuniva in sé le funzioni di investigatore, accusatore e organo giudicante, senza un soggetto terzo imparziale. " id={1} Id="I"></Card_Object>
         <Card_Object Title="Segretezza assoluta" Description=" L’imputato spesso non conosceva nemmeno i capi d’accusa né l’identità dei testimoni a carico, e raramente disponeva di un avvocato difensore. " id={2} Id="II"></Card_Object>
         <Card_Object Title="La «regina delle prove»" Description=" Il sistema delle prove legali richiedeva almeno due testimoni oculari concordi oppure la confessione dell’accusato per giungere alla condanna. " id={3} Id="III"></Card_Object>
     </section>
-        <span style={{display: "inline-block", paddingTop: "100px"}}></span>
+
+        <SpanArticles>
         <FifthPart />
-        <span style={{display: "inline-block", paddingTop: "100px"}}></span>
+        </SpanArticles>
+        <SpanArticles>
         <FirstPartDiv Title="4. Lo «splendore dei supplizi» e la svolta dell’Illuminismo"><div style={{textAlign: "left"}}></div></FirstPartDiv>
         <SixthPart />
+        </SpanArticles>
+        <SpanArticles>
+        <Seventh />
+        </SpanArticles>
+
     </div>
     </div>
     </section>

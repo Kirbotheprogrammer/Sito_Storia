@@ -20,6 +20,15 @@
     display: none;
 }
 
+.ImageContainer img{
+    width: 450px !important; 
+    height: 150px !important;
+    max-width: 100%;
+    object-fit: cover;
+    flex-shrink: 0;
+    border-radius: 10px;
+}
+
 .SqcTextWrapper {
     box-sizing: border-box;
     display: grid;

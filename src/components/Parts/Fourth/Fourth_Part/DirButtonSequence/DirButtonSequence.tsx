@@ -27,7 +27,7 @@ return(
         <SingleDiv Title={Title2}>{content2}</SingleDiv>
     </div>
     </div>
-    <Image img={ImgSrc} alt={alt} />
+    <Image img={ImgSrc} alt={alt} className="ImageContainer" />
     </section>
     </div>
     </>
