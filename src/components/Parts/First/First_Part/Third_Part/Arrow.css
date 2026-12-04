@@ -1,0 +1,8 @@
+.Arrow{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #7A2E3A;
+    font: bold;
+    rotate: 90;
+}

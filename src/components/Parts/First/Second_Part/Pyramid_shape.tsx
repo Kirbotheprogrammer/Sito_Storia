@@ -1,4 +1,82 @@
-function Pyramid_shape() {
+import React from 'react';
+import "./Pyramid.css"
+
+interface Pyramid_shapeProps {
+  OnHover: (tierId: number) => void;
+  OnLeave: () => void;
+  children?: React.ReactNode;
+  id: number | null;
+}
+
+interface TierData {
+  tierId: number;
+  dataTier: string;
+  ariaLabel: string;
+  points: string;
+  fill: string;
+  title: string;
+  titleY: number;
+  titleFill: string;
+  titleSize: number;
+  subtitle: string;
+  subtitleY: number;
+  subtitleFill: string;
+  subtitleSize: number;
+  subtitleWeight?: number;
+  subline?: string;
+}
+
+const PYRAMID_TIERS: TierData[] = [
+  {
+    tierId: 1,
+    dataTier: 'clero',
+    ariaLabel: 'Primo Ordine: Clero',
+    points: '450,12 310,132 590,132',
+    fill: '#7A2E3A',
+    title: '1° CLERO',
+    titleY: 86,
+    titleFill: '#E2BE73',
+    titleSize: 20,
+    subtitle: '~0,5% • Foro riservato',
+    subtitleY: 112,
+    subtitleFill: '#FFFFFF',
+    subtitleSize: 13.5,
+  },
+  {
+    tierId: 2,
+    dataTier: 'nobilta',
+    ariaLabel: 'Secondo Ordine: Nobiltà',
+    points: '300,140 600,140 735,262 165,262',
+    fill: '#1E3246',
+    title: '2° NOBILTÀ (~1,5%)',
+    titleY: 186,
+    titleFill: '#E2BE73',
+    titleSize: 21,
+    subtitle: 'Giudizio tra pari • Esenzione tortura',
+    subtitleY: 214,
+    subtitleFill: '#F6F7F9',
+    subtitleSize: 14.5,
+    subline: 'Decapitazione («morte onorevole»)',
+  },
+  {
+    tierId: 3,
+    dataTier: 'terzostato',
+    ariaLabel: 'Terzo Ordine: Terzo Stato',
+    points: '155,270 745,270 885,408 15,408',
+    fill: '#E2BE73',
+    title: '3° TERZO STATO (~98% popolazione)',
+    titleY: 324,
+    titleFill: '#1E3246',
+    titleSize: 23,
+    subtitle: 'Tribunali ordinari • Tortura istruttoria • Galera e pene infamanti',
+    subtitleY: 356,
+    subtitleFill: '#1E293B',
+    subtitleSize: 15.5,
+    subtitleWeight: 600,
+  },
+];
+
+function Pyramid_shape({ OnHover, id, children }: Pyramid_shapeProps) {
   return (
     <svg
       viewBox="0 0 900 420"
@@ -7,120 +85,55 @@ function Pyramid_shape() {
       role="img"
       aria-label="Piramide dei Tre Ordini dell'Antico Regime"
     >
-      {/* 1° Ordine: Clero */}
-      <g
-        className="pyramid-tier"
-        data-tier="clero"
-        tabIndex={0}
-        role="button"
-        aria-label="Primo Ordine: Clero"
-      >
-        <polygon
-          points="450,12 310,132 590,132"
-          fill="#7A2E3A"
-          stroke="#FFFFFF"
-          strokeWidth="3"
-        />
-        <text
-          x="450"
-          y="86"
-          textAnchor="middle"
-          fill="#E2BE73"
-          fontFamily="Source Serif 4, Georgia, serif"
-          fontSize="20"
-          fontWeight="700"
+      {PYRAMID_TIERS.map((tier) => (
+        <g
+          key={tier.dataTier}
+          className="pyramid-tier"
+          data-tier={tier.dataTier}
+          tabIndex={0}
+          role="button"
+          aria-label={tier.ariaLabel}
+          onMouseEnter={() => OnHover(tier.tierId)}
+          onFocus={() => OnHover(tier.tierId)}
+          data-active={id === tier.tierId}
         >
-          1° CLERO
-        </text>
-        <text
-          x="450"
-          y="112"
-          textAnchor="middle"
-          fill="#FFFFFF"
-          fontFamily="Plus Jakarta Sans, sans-serif"
-          fontSize="13.5"
-        >
-          ~0,5% • Foro riservato
-        </text>
-      </g>
+          <polygon
+            points={tier.points}
+            fill={tier.fill}
+            stroke="#FFFFFF"
+            strokeWidth="3"
+          />
+          <text
+            x="450"
+            y={tier.titleY}
+            textAnchor="middle"
+            fill={tier.titleFill}
+            fontFamily="Source Serif 4, Georgia, serif"
+            fontSize={tier.titleSize}
+            fontWeight="700"
+          >
+            {tier.title}
+          </text>
+          <text
+            x="450"
+            y={tier.subtitleY}
+            textAnchor="middle"
+            fill={tier.subtitleFill}
+            fontFamily="Plus Jakarta Sans, sans-serif"
+            fontSize={tier.subtitleSize}
+            fontWeight={tier.subtitleWeight}
+          >
+            {tier.subtitle}
+            {tier.subline && (
+              <tspan x="450" dy="20">
+                {tier.subline}
+              </tspan>
+            )}
+          </text>
+        </g>
+      ))}
 
-      {/* 2° Ordine: Nobiltà */}
-      <g
-        className="pyramid-tier"
-        data-tier="nobilta"
-        tabIndex={0}
-        role="button"
-        aria-label="Secondo Ordine: Nobiltà"
-      >
-        <polygon
-          points="300,140 600,140 735,262 165,262"
-          fill="#1E3246"
-          stroke="#FFFFFF"
-          strokeWidth="3"
-        />
-        <text
-          x="450"
-          y="186"
-          textAnchor="middle"
-          fill="#E2BE73"
-          fontFamily="Source Serif 4, Georgia, serif"
-          fontSize="21"
-          fontWeight="700"
-        >
-          2° NOBILTÀ (~1,5%)
-        </text>
-        <text
-          x="450"
-          y="214"
-          textAnchor="middle"
-          fill="#F6F7F9"
-          fontFamily="Plus Jakarta Sans, sans-serif"
-          fontSize="14.5"
-        >
-          Giudizio tra pari • Esenzione tortura
-          <tspan x="450" dy="20">
-            Decapitazione («morte onorevole»)
-          </tspan>
-        </text>
-      </g>
-
-      {/* 3° Ordine: Terzo Stato */}
-      <g
-        className="pyramid-tier"
-        data-tier="terzostato"
-        tabIndex={0}
-        role="button"
-        aria-label="Terzo Ordine: Terzo Stato"
-      >
-        <polygon
-          points="155,270 745,270 885,408 15,408"
-          fill="#E2BE73"
-          stroke="#FFFFFF"
-          strokeWidth="3"
-        />
-        <text
-          x="450"
-          y="324"
-          textAnchor="middle"
-          fill="#1E3246"
-          fontFamily="Source Serif 4, Georgia, serif"
-          fontSize="23"
-          fontWeight="700"
-        >
-          3° TERZO STATO (~98% popolazione)
-        </text>
-        <text
-          x="450"
-          y="356"
-          textAnchor="middle"
-          fill="#1E293B"
-          fontFamily="Plus Jakarta Sans, sans-serif"
-          fontSize="15.5"
-          fontWeight="600"
-        >
-          Tribunali ordinari • Tortura istruttoria • Galera e pene infamanti
-        </text>
-      </g>
+      {children}
     </svg>
   );
 }

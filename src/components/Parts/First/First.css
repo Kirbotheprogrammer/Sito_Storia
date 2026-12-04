@@ -18,4 +18,18 @@
 
 .PyramidGraph{
     display: flex;
+    gap: 50px
+}
+
+.Card-Section{
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+}
+
+.ThirdPartWrapper{
+    border: 2px solid gray;
+    border-radius: 12px;
+    padding: 25px;
+    justify-content: center;
 }

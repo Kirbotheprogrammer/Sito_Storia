@@ -1,0 +1,41 @@
+.pyramid-tier[data-tier="clero"][data-active="true"] polygon{
+    fill: #c2485a;
+}
+
+.pyramid-tier[data-tier="nobilta"][data-active="true"] polygon{
+    fill: #3b638b;
+}
+
+.pyramid-tier[data-tier="terzostato"][data-active="true"] polygon{
+    fill: #ffd780;
+}
+
+.pyramid-tier[data-active="true"] polygon{
+cursor: pointer;
+}
+
+.DivPyramidInfo[data-active="false"]{
+    display: none;
+}
+
+.DivPyramidInfo[data-active="true"]{
+    display: grid;
+    height: auto;
+    border-radius: 12px;
+    text-align: left;
+    padding: 25px;
+    color: white;
+}
+
+.DivPyramidInfo[data-tier="clero"][data-active="true"]{
+    background-color: #c2485a;
+}
+
+.DivPyramidInfo[data-tier="nobilta"][data-active="true"]{
+    background-color: #3b638b;
+}
+
+.DivPyramidInfo[data-tier="terzo"][data-active="true"]{
+    background-color: #ffd780;
+    color: rgb(0, 0, 0);
+}

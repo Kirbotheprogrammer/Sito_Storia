@@ -1,0 +1,35 @@
+.ClickCard{
+    display: grid;
+    text-align: left;
+    border-radius: 12px;
+    width: 350px;
+    padding: 25px;
+    transition: transform 0.15s ease-out, opacity 0.15s ease-out, border-color 0.15s ease-out;
+}
+
+.ClickCard#not-active{
+    opacity: 0.4 !important ;
+    border: 2px solid rgba(78, 78, 78, 0.747);
+    cursor: pointer;
+}
+
+.ClickCard#active{
+    transform: translateY(-5px);
+    border: 4px solid rgb(155, 47, 47);
+}
+
+.Title{
+    color: rgba(122, 46, 57, 0.637);
+    padding: 5px;
+    width: fit-content;
+    border-radius: 12px;
+    background-color: rgb(122 46 58 / 0.15);
+}
+
+.Footer{
+    color: rgba(132, 114, 21, 0.795);
+    padding: 5px;
+    width: fit-content;
+    border-radius: 12px;
+    background-color: rgba(139, 118, 11, 0.15);
+}

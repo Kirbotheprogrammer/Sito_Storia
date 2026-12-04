@@ -1,0 +1,23 @@
+.LeftHeader{
+    border: 2px solid gray;
+    border-radius: 12px;
+    padding: 25px;
+    border-left: 4px solid red;
+}
+
+.LeftWrapper{
+    display: flex;
+    gap: 50px
+}
+
+.WrapperElements{
+    display: grid;
+    text-align: left;
+}
+
+.BeccariaWrapper{
+    border: 2px solid gray;
+    border-radius: 12px;
+    padding: 25px;
+    width: 80%;
+}
