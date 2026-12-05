@@ -12,22 +12,51 @@ interface DirButtonSequenceProps{
     alt?: string,
     content?: string
     content2?: string
+    tag?: Array<string>
 }
 
-function DirButtonSqc({ImgSrc, Active, RealNumber, Title, children, Title1, Title2, alt, content, content2}:DirButtonSequenceProps){
-return(
+function DirButtonSqc({ImgSrc, Active, RealNumber, Title, children, Title1, Title2, alt, content, content2, tag = []}:DirButtonSequenceProps){
+  const renderTags = tag.length > 0 && (
+    <div className="TagsContainer">
+      {tag.map((item, index) => (
+        <span key={index} className="Tag"><b>{item}</b></span>
+      ))}
+    </div>
+  );
+    return(
     <>
     <div className="SqcTotalWrapper" id={(Active==RealNumber) ? "active" : "not-active"}>
     <section className="SqcWrapper">
-    <div className="SqcTextWrapper">
+
+    {content && content2 ? (
+    <div className="SqcTextWrapper" id="passive">
+    <div className="ContentSqc">
     <h1>{Title}</h1>
+    {renderTags}
+    </div>
     <p>{children}</p>
     <div className="SqcTextContainer">
         <SingleDiv Title={Title1}>{content}</SingleDiv>
         <SingleDiv Title={Title2}>{content2}</SingleDiv>
     </div>
     </div>
-    <Image img={ImgSrc} alt={alt} className="ImageContainer" />
+    
+    ) : 
+    <div className="SqcTextWrapper" id="active">
+    <div className="ContentSqc">
+    <h1>{Title}</h1>
+    {renderTags}
+    </div>
+    <p>{children}</p>
+    </div>
+
+    }
+        
+        
+    
+    
+    
+    {ImgSrc != null ? <Image img={ImgSrc} alt={alt} className="ImageContainer" /> : null}
     </section>
     </div>
     </>

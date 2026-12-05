@@ -18,8 +18,13 @@ function Card_Object({ id, Title, Description, Id }: CardProps) {
           <p>{Title}</p>
         </li>
         <li className="Card-Desc">
-          <p>{Description}</p>
+          {Description?.split("\n")
+            .filter((line) => line.trim() !== "")
+            .map((paragraph, index) => (
+              <p key={index}>{paragraph}</p>
+            ))}
         </li>
+
       </ul>
     </div>
   );

@@ -1,0 +1,35 @@
+.OtherData{
+    display: flex;
+    gap: 50px;
+}
+
+.SeventhGrid{
+    display: grid;
+    gap:50px;
+}
+
+.Wrapper{
+    display: grid;
+    text-align: left;
+    border: 1px solid rgba(128, 128, 128, 0.466);
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.Wrapper h1{
+    font-size: large;
+    font-family: 'Source Serif 4', Georgia, serif;
+}
+
+.Wrapper p{
+    font-size: 0.975rem;
+    margin-top: 0;
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    color: rgb(30 50 70 / 1);
+    line-height: 1.625
+}
+
+.WrapperChildren{
+    display: grid;
+    text-align: left;
+}

@@ -6,14 +6,14 @@ import { useState } from "react"
 import first from "../txt_files/CardFirst.txt?raw"
 import second from "../txt_files/CardSecond.txt?raw"
 import third from "../txt_files/CardThird.txt?raw"
-
+import Wrapper from "../ThirdPartWrapper/ThirdPartWrapper"
 
 
 function FifthPart(){
     const[id, setId] = useState(1)
     return(
         <>
-    <section className="ThirdPartWrapper">
+    <Wrapper>
         <FirstPartDiv Title="La giustizia nell’Antico Regime">
         <p>{fifth}</p>
         </FirstPartDiv>
@@ -24,7 +24,7 @@ function FifthPart(){
         <Arrow />
         <ClickCard Desc={third} Phase={3} Footer="Convalida formale dell’atto" Title="Ratifica «spontanea»" id={id} ideal_id={3} onClick={() => setId(3)}/>
         </div>
-    </section>
+    </Wrapper>
         </>
     )
 }    

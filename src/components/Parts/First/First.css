@@ -32,4 +32,6 @@
     border-radius: 12px;
     padding: 25px;
     justify-content: center;
+    height: fit-content;
+    text-align: left;
 }

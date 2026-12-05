@@ -39,7 +39,7 @@ export const COUNTRY_DATA: Record<string, CountryInfo> = {
 
 
   ITA: {
-    situation: "Abolita per tutti i reati (dal 1948).",
+    situation: "Abolita per tutti i reati (dal 1948 - Articolo 27 della Costituzione italiana).",
     methods: "Nessuno.",
     crimes: "Nessuno.",
   },

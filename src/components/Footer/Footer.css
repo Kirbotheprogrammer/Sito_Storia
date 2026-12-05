@@ -1,0 +1,12 @@
+.FooterDiv{
+    display: flex;
+    gap: 5px;
+    padding-left: 25px;
+    justify-content: left;
+    text-align: left;
+}
+
+.FooterDiv p h3{
+    margin: 0;
+    padding: 0;
+}
