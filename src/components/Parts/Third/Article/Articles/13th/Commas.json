@@ -1,8 +1,8 @@
 [
   {
     "id": 1,
-    "src": "/src/assets/Sanità.jpg",
-    "alt": "da compilare",
+    "src": "/src/assets/Libertà.jpeg",
+    "alt": "Rappresentazione della libertà personale.",
     "TagTitle": "Articolo 13 • Comma 1",
     "Title": "Inviolabilità della libertà personale", 
     "footerTitle": "Testo Costituzionale (Comma 1)",
@@ -15,8 +15,8 @@
   },
   {
     "id": 2,
-    "src": "/src/assets/Sanità.jpg",
-    "alt": "da compilare",
+    "src": "/src/assets/Autorità giudiziaria.jpeg",
+    "alt": "L'autorità giudiziaria.",
     "TagTitle": "Articolo 13 • Comma 2",
     "Title": "Doppia garanzia: Riserva di legge assoluta e Riserva di giurisdizione",
     "footerTitle": "Testo Costituzionale (Comma 2)",
@@ -29,8 +29,8 @@
   },
   {
     "id": 3,
-    "src": "/src/assets/Sanità.jpg",
-    "alt": "da compilare",
+    "src": "/src/assets/Autorità di pubblica sicurezza.jpeg",
+    "alt": "Un esemplare di autorità di pubblica sicurezza.",
     "TagTitle": "Articolo 13 • Comma 3",
     "Title": "Eccezioni di urgenza e procedura di convalida (48h + 48h)",
     "footerTitle": "Testo Costituzionale (Comma 3)",
@@ -43,8 +43,8 @@
   },
   {
     "id": 4,
-    "src": "/src/assets/Sanità.jpg",
-    "alt": "da compilare",
+    "src": "/src/assets/Violenza.jpeg",
+    "alt": "Una rappresentazione di violenza fisica o morale.",
     "TagTitle": "Articolo 13 • Comma 4",
     "Title": "Divieto assoluto di violenza fisica e morale sui detenuti",
     "footerTitle": "Testo Costituzionale (Comma 4)",
@@ -57,8 +57,8 @@
   },
   {
     "id": 5,
-    "src": "/src/assets/Sanità.jpg",
-    "alt": "da compilare",
+    "src": "/src/assets/Carcere preventivo.jpeg",
+    "alt": "Rappresentazione di una persona incarcerata.",
     "TagTitle": "Articolo 13 • Comma 5",
     "Title": "Limiti massimi della custodia cautelare",
     "footerTitle": "Testo Costituzionale (Comma 5)",
