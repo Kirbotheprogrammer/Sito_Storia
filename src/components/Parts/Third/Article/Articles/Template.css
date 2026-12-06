@@ -1,6 +1,4 @@
-.SingleArticle{
 
-}
 
 .ArticleHeader{
     display: grid;
@@ -33,4 +31,68 @@
 
 .ArticleButtons #not-active{
     display: none;
+}
+
+.ArticleSection{
+    display: flex;
+    gap: 50px
+}
+
+.Structure-Wrapper  ul.different{
+    display: grid;
+    border: 0 solid ;
+    margin: 0;
+    padding: 0;
+    box-shadow: none;
+    gap: 20px
+}
+
+.Structure-Wrapper  ul.different li{
+    border: 0 solid ;
+    margin: 0;
+    padding: 0;
+    box-shadow: none;
+    border-bottom: 0;
+}
+
+.SingleArticleLi{
+    display: flex;
+    gap: 5px;
+}
+
+.SingleArticleLi svg {
+  width: 20px;       
+  height: 20px;
+  min-width: 20px;    
+  min-height: 20px;
+  flex-shrink: 0;     
+  color: red;
+}
+
+.DivTitle{
+    display: flex;
+    gap: 20px
+}
+
+
+.DivTitle h3{
+    padding: 0;
+    margin: 0;
+}
+
+.SingleArticle{
+    display: grid;
+    padding: 10px;
+    gap: 40px
+}
+
+.Examples{
+    border: 2px solid #bfdbfe;
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.ExampleTitle{
+    display: flex;
+    gap: 15px;
 }

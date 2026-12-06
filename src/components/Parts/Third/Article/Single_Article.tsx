@@ -1,5 +1,4 @@
 import "./Single_Article.css"
-import { useState } from "react"
 
 
 interface Single_ArticleProps{

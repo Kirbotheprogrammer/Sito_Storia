@@ -1,6 +1,8 @@
 [
   {
     "id": 1,
+    "src": "/src/assets/Sanità.jpg",
+    "alt": "da compilare",
     "TagTitle": "Articolo 27 • Comma 1",
     "Title": "Personalità della responsabilità penale",
     "footerTitle": "Testo Costituzionale (Comma 1)",
@@ -13,6 +15,8 @@
   },
   {
     "id": 2,
+    "src": "/src/assets/Sanità.jpg",
+    "alt": "da compilare",
     "TagTitle": "Articolo 27 • Comma 2",
     "Title": "Presunzione di innocenza (non colpevolezza)",
     "footerTitle": "Testo Costituzionale (Comma 2)",
@@ -25,6 +29,8 @@
   },
   {
     "id": 3,
+    "src": "/src/assets/Sanità.jpg",
+    "alt": "da compilare",
     "TagTitle": "Articolo 27 • Comma 3",
     "Title": "Umanità della pena e funzione rieducativa",
     "footerTitle": "Testo Costituzionale (Comma 3)",
@@ -37,6 +43,8 @@
   },
   {
     "id": 4,
+    "src": "/src/assets/Sanità.jpg",
+    "alt": "da compilare",
     "TagTitle": "Articolo 27 • Comma 4",
     "Title": "Divieto categorico della pena di morte",
     "footerTitle": "Testo Costituzionale (Comma 4)",

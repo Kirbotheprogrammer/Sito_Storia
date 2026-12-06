@@ -49,6 +49,17 @@
     transform: translateX(4px);
 }
 
+body:has(.Wrapper-Giant#active),
+body:has(.Wrapper-Giant.is-active) {
+    overflow: hidden;
+}
+
+body:has(.Wrapper-Giant#active) .Structure-Wrapper li:hover,
+body:has(.Wrapper-Giant.is-active) .Structure-Wrapper li:hover {
+    transform: none !important;
+}
+
+
 .fixed-articles{
     display: grid;
     border-radius: 16px;
