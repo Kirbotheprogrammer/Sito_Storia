@@ -1,8 +1,8 @@
 [
   {
     "id": 1,
-    "src": "/src/assets/Sanità.jpg",
-    "alt": "da compilare",
+    "src": "/src/assets/Responsabilità penale.jpg",
+    "alt": "Bilancio delle responsabilità.",
     "TagTitle": "Articolo 27 • Comma 1",
     "Title": "Personalità della responsabilità penale",
     "footerTitle": "Testo Costituzionale (Comma 1)",
@@ -15,8 +15,8 @@
   },
   {
     "id": 2,
-    "src": "/src/assets/Sanità.jpg",
-    "alt": "da compilare",
+    "src": "/src/assets/Giudizio.jpg",
+    "alt": "È importante constatare i fatti prima di colpevolizzare.",
     "TagTitle": "Articolo 27 • Comma 2",
     "Title": "Presunzione di innocenza (non colpevolezza)",
     "footerTitle": "Testo Costituzionale (Comma 2)",
@@ -29,8 +29,8 @@
   },
   {
     "id": 3,
-    "src": "/src/assets/Sanità.jpg",
-    "alt": "da compilare",
+    "src": "/src/assets/Educazione.jpg",
+    "alt": "Rappresentazione di un percorso di studio personale.",
     "TagTitle": "Articolo 27 • Comma 3",
     "Title": "Umanità della pena e funzione rieducativa",
     "footerTitle": "Testo Costituzionale (Comma 3)",
@@ -43,8 +43,8 @@
   },
   {
     "id": 4,
-    "src": "/src/assets/Sanità.jpg",
-    "alt": "da compilare",
+    "src": "/src/assets/Condanna a morte.jpg",
+    "alt": "Rappresentazione della condanna a morte.",
     "TagTitle": "Articolo 27 • Comma 4",
     "Title": "Divieto categorico della pena di morte",
     "footerTitle": "Testo Costituzionale (Comma 4)",
