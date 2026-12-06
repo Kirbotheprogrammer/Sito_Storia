@@ -1,7 +1,7 @@
 import Footer from "../../../../Footer/Footer"
 import Tag from "../../../../tag/tag"
 import Image from "../../../../Image/Image"
-
+import "./Template.css"
 
 interface TemplateProps{
 id: number
@@ -30,8 +30,8 @@ function LiGenerator({ UlContent }: TemplateProps) {
 export default function ArticleTemplate({TagTitle, id, UlContent, Title, footerTitle, footerContent, TitleDiv, ContentDiv, TitleExample, ContentExample}: TemplateProps){
     return(
     <>
-    <section className="">
-    <div className="">
+    <section className="SingleArticle">
+    <div className="ArticleHeader">
         <Tag>{TagTitle}</Tag>
         <h1>{Title}</h1>
         <div>
