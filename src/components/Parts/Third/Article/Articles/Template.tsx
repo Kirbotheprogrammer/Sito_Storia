@@ -30,13 +30,15 @@ function LiGenerator({ UlContent }: TemplateProps) {
 export default function ArticleTemplate({TagTitle, id, UlContent, Title, footerTitle, footerContent, TitleDiv, ContentDiv, TitleExample, ContentExample}: TemplateProps){
     return(
     <>
-    <div>
+    <section className="">
+    <div className="">
         <Tag>{TagTitle}</Tag>
         <h1>{Title}</h1>
         <div>
             <button>Prev</button>
             <button>Next</button>
         </div>
+    </div>
         <Footer title={footerTitle} color="red">{footerContent}</Footer>
         <Image alt={`articolo ${id}`} />
         <div>
@@ -50,7 +52,7 @@ export default function ArticleTemplate({TagTitle, id, UlContent, Title, footerT
             <h3>{TitleExample}</h3>
             <p>{ContentExample}</p>
         </div>
-    </div>
+    </section>
     </>
     )
 }
