@@ -14,6 +14,7 @@ UlContent?: Array<String>
 TitleExample?: string
 ContentExample?: string
 TagTitle?: string
+MaxId: number
 }
 
 function LiGenerator({ UlContent }: TemplateProps) {
@@ -27,16 +28,16 @@ function LiGenerator({ UlContent }: TemplateProps) {
 }
 
 
-export default function ArticleTemplate({TagTitle, id, UlContent, Title, footerTitle, footerContent, TitleDiv, ContentDiv, TitleExample, ContentExample}: TemplateProps){
+export default function ArticleTemplate({MaxId, TagTitle, id, UlContent, Title, footerTitle, footerContent, TitleDiv, ContentDiv, TitleExample, ContentExample}: TemplateProps){
     return(
     <>
     <section className="SingleArticle">
     <div className="ArticleHeader">
         <Tag>{TagTitle}</Tag>
         <h1>{Title}</h1>
-        <div>
-            <button>Prev</button>
-            <button>Next</button>
+        <div className="ArticleButtons">
+            <button id={id > 1 ? "active" : "not-active"}>Prev</button>
+            <button id={id < MaxId ? "active" : "not-active"}>Next</button>
         </div>
     </div>
         <Footer title={footerTitle} color="red">{footerContent}</Footer>

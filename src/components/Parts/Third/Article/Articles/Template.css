@@ -3,5 +3,24 @@
 }
 
 .ArticleHeader{
-    
+    display: grid;
+    justify-items: center;
+}
+
+.ArticleButtons{
+    display: flex;
+    gap: 25px;
+    padding: 25px;
+}
+
+.ArticleButtons button{
+    font-size: medium;
+    padding: 5px;
+    background-color: white;
+    border-radius: 5px;
+    border: 1px solid lightgray
+}
+
+.ArticleButtons #not-active{
+    display: none;
 }

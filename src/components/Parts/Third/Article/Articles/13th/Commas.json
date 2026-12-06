@@ -1,5 +1,6 @@
 [
   {
+    "MaxId": 5,
     "id": 1,
     "TagTitle": "Articolo 13 • Comma 1",
     "Title": "Inviolabilità della libertà personale", 
@@ -12,6 +13,7 @@
     "ContentExample": "Nessun cittadino può essere trattenuto, fermato o privato della libertà di movimento per semplice discrezionalità dell'autorità di pubblica sicurezza o di un privato al di fuori dei casi tassativi previsti dalla legge."
   },
   {
+    "MaxId": 5,
     "id": 2,
     "TagTitle": "Articolo 13 • Comma 2",
     "Title": "Doppia garanzia: Riserva di legge assoluta e Riserva di giurisdizione",
@@ -24,6 +26,7 @@
     "ContentExample": "La polizia non può perquisire la persona o l'abitazione di un cittadino di propria iniziativa: occorre un mandato motivato del giudice (riserva di giurisdizione) emesso nei casi espressamente previsti dal codice di procedura penale (riserva di legge)."
   },
   {
+    "MaxId": 5,
     "id": 3,
     "TagTitle": "Articolo 13 • Comma 3",
     "Title": "Eccezioni di urgenza e procedura di convalida (48h + 48h)",
@@ -36,6 +39,7 @@
     "ContentExample": "Se una persona viene colta nell'atto di commettere un reato grave, le forze dell'ordine procedono all'arresto immediato, ma devono trasmettere il verbale all'autorità giudiziaria entro 48 ore; se il giudice non convalida entro le successive 48 ore, l'arrestato torna subito in libertà."
   },
   {
+    "MaxId": 5,
     "id": 4,
     "TagTitle": "Articolo 13 • Comma 4",
     "Title": "Divieto assoluto di violenza fisica e morale sui detenuti",
@@ -48,6 +52,7 @@
     "ContentExample": "Qualsiasi tentativo di estorcere dichiarazioni tramite minacce, privazioni o violenze fisiche in caserma o in istituto penitenziario è radicalmente illegittimo e comporta la responsabilità penale degli autori."
   },
   {
+    "MaxId": 5,
     "id": 5,
     "TagTitle": "Articolo 13 • Comma 5",
     "Title": "Limiti massimi della custodia cautelare",
