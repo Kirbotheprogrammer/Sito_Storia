@@ -4,9 +4,13 @@ import comma_1 from "../Articles/27th/Comma_1.txt?raw"
 import comma_2 from "../Articles/27th/Comma_2.txt?raw"
 import comma_3 from "../Articles/27th/Comma_3.txt?raw"
 import comma_4 from "../Articles/27th/Comma_4.txt?raw"
+import Header from "../Articles/27th/Header.txt?raw"
+import Data from "../Articles/27th/Commas.json"
+import ArticleTemplate from "./Template"
 
 function article_27(){
     const [id, setId] = useState(1);
+    const comma = Data.find((comma) => comma.id === id);
 return(
     <>
     <div>
@@ -17,10 +21,16 @@ return(
             <Single_Article id={3} function_id={setId} functional_id={id}>{comma_3}</Single_Article>
             <Single_Article id={4} function_id={setId} functional_id={id}>{comma_4}</Single_Article>
         </ul>
+
     </div>
     <div className='fixed-articles'>
         <ul>
-            <li>{id === 1 ? "ciao Ancora" : id === 2 ? "test due" : id === 3 ? "test tre" : id === 4 ? "test quattro" : "test cinque"}</li>
+            <li><h4>INQUADRAMENTO GENERALE</h4></li>
+            <li>{Header}</li>
+        </ul>
+        <ul>
+            
+            <li>{comma ? <ArticleTemplate {...comma} /> : <p>error</p>}</li>
         </ul>
     </div>
     </>
