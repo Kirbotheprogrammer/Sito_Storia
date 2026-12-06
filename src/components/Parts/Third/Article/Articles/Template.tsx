@@ -48,8 +48,8 @@ export default function ArticleTemplate({alt, src, OnClickNext, OnClickPrev, Max
         <Tag>{TagTitle}</Tag>
         <h1>{Title}</h1>
         <div className="ArticleButtons">
-            <button onMouseEnter={() => setId(1)} onMouseLeave={() => setId(0)} className={Buttonid === 1 ? "hovering" : "not-hovering"} id={id > 1 ? "active" : "not-active"} onClick={OnClickPrev}>Prev</button>
-            <button onMouseEnter={() => setId(2)} onMouseLeave={() => setId(0)} className={Buttonid === 2 ? "hovering" : "not-hovering"} id={id < MaxId ? "active" : "not-active"} onClick={OnClickNext}>Next</button>
+            <button onMouseEnter={() => setId(1)} onMouseLeave={() => setId(0)} className={Buttonid === 1 ? "hovering" : "not-hovering"} id={id > 1 ? "active" : "not-active"} onClick={OnClickPrev}>Precedente</button>
+            <button onMouseEnter={() => setId(2)} onMouseLeave={() => setId(0)} className={Buttonid === 2 ? "hovering" : "not-hovering"} id={id < MaxId ? "active" : "not-active"} onClick={OnClickNext}>Successivo</button>
         </div>
     </div>
         <Footer title={footerTitle} color="red">{footerContent}</Footer>
