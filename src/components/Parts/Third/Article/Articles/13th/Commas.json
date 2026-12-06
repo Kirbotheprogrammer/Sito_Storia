@@ -1,58 +1,63 @@
 [
   {
     "id": 1,
-    "Title": "Comma 1", 
-    "footerTitle": "si",
-    "footerContent": "ciao",
-    "TitleDiv": "Wow",
-    "ContentDiv": "sigma",
-    "UlContent": ["first", "second"],
-    "TitleExample": "buongiorno",
-    "ContentExample": "ciao"
+    "TagTitle": "Articolo 13 • Comma 1",
+    "Title": "Inviolabilità della libertà personale", 
+    "footerTitle": "Testo Costituzionale (Comma 1)",
+    "footerContent": "«La libertà personale è inviolabile.»",
+    "TitleDiv": "Approfondimento giuridico",
+    "ContentDiv": "La libertà personale è il presupposto di tutti gli altri diritti costituzionali: tutela sia l'integrità fisica (libertà dagli arresti arbitrari) sia la libertà morale e l'autodeterminazione dell'individuo.Essendo un diritto inviolabile (collegato all'art. 2 Cost.), non può essere soppresso nemmeno da una legge di revisione costituzionale.",
+    "UlContent": ["Diritto fondamentale spettante a ogni persona.", "Protezione contro qualsiasi forma di coercizione fisica o morale.", "Nucleo intangibile della Costituzione repubblicana."],
+    "TitleExample": "Esempio pratico — Divieto di fermo arbitrario",
+    "ContentExample": "Nessun cittadino può essere trattenuto, fermato o privato della libertà di movimento per semplice discrezionalità dell'autorità di pubblica sicurezza o di un privato al di fuori dei casi tassativi previsti dalla legge."
   },
   {
     "id": 2,
-    "Title": "Comma 1",
-    "footerTitle": "si",
-    "footerContent": "ciao",
-    "TitleDiv": "Wow",
-    "ContentDiv": "sigma",
-    "UlContent": ["first", "second"],
-    "TitleExample": "incredible",
-    "ContentExample": "ciao"
+    "TagTitle": "Articolo 13 • Comma 2",
+    "Title": "Doppia garanzia: Riserva di legge assoluta e Riserva di giurisdizione",
+    "footerTitle": "Testo Costituzionale (Comma 2)",
+    "footerContent": "«Non è ammessa forma alcuna di detenzione, di ispezione o perquisizione personale, né qualsiasi altra restrizione della libertà personale, se non per atto motivato dell'autorità giudiziaria e nei soli casi e modi previsti dalla legge.»",
+    "TitleDiv": "Approfondimento Giuridico",
+    "ContentDiv": "Per limitare la libertà personale servono due condizioni congiunte: la riserva di legge assoluta (solo il Parlamento, tramite legge o atto avente forza di legge, stabilisce quali comportamenti costituiscono reato e quali pene o restrizioni comportano) e la riserva di giurisdizione (nessuna restrizione può essere decisa dalla polizia o dal Governo, ma solo da un giudice con provvedimento motivato).",
+    "UlContent": ["Riserva di legge assoluta: competenza esclusiva del Parlamento.", "Riserva di giurisdizione: decisione riservata all'Autorità giudiziaria.", "Obbligo di motivazione del provvedimento per consentire il ricorso."],
+    "TitleExample": "Esempio pratico — Perquisizione domiciliare o personale",
+    "ContentExample": "La polizia non può perquisire la persona o l'abitazione di un cittadino di propria iniziativa: occorre un mandato motivato del giudice (riserva di giurisdizione) emesso nei casi espressamente previsti dal codice di procedura penale (riserva di legge)."
   },
   {
     "id": 3,
-    "Title": "Comma 1",
-    "footerTitle": "si",
-    "footerContent": "ciao",
-    "TitleDiv": "Wow",
-    "ContentDiv": "sigma",
-    "UlContent": ["first", "second"],
-    "TitleExample": "incredible",
-    "ContentExample": "ciao"
+    "TagTitle": "Articolo 13 • Comma 3",
+    "Title": "Eccezioni di urgenza e procedura di convalida (48h + 48h)",
+    "footerTitle": "Testo Costituzionale (Comma 3)",
+    "footerContent": "«In casi eccezionali di necessità ed urgenza, indicati tassativamente dalla legge, l'autorità di pubblica sicurezza può adottare provvedimenti provvisori, che devono essere comunicati entro quarantotto ore all'autorità giudiziaria e, se questa non li convalida nelle successive quarantotto ore, si intendono revocati e restano privi di ogni effetto.»",
+    "TitleDiv": "Approfondimento Giuridico",
+    "ContentDiv": "Quando attendere il decreto del giudice comprometterebbe l'intervento (ad esempio nella flagranza di reato o nel pericolo concreto di fuga), la polizia può adottare misure provvisorie. La Costituzione impone però tempi perentori: comunicazione al giudice entro 48 ore e convalida entro le successive 48 ore (96 ore totali), pena l'immediata perdita di efficacia.",
+    "UlContent": ["Casi tassativi previsti dalla legge (es. arresto in flagranza, fermo di indiziato).", "Obbligo di comunicazione al giudice entro 48 ore.", "Convalida entro le successive 48 ore, altrimenti il provvedimento decade."],
+    "TitleExample": "Esempio pratico — Arresto in flagranza di reato",
+    "ContentExample": "Se una persona viene colta nell'atto di commettere un reato grave, le forze dell'ordine procedono all'arresto immediato, ma devono trasmettere il verbale all'autorità giudiziaria entro 48 ore; se il giudice non convalida entro le successive 48 ore, l'arrestato torna subito in libertà."
   },
   {
     "id": 4,
-    "Title": "Comma 1",
-    "footerTitle": "si",
-    "footerContent": "ciao",
-    "TitleDiv": "Wow",
-    "ContentDiv": "sigma",
-    "UlContent": ["first", "second"],
-    "TitleExample": "incredible",
-    "ContentExample": "ciao"
+    "TagTitle": "Articolo 13 • Comma 4",
+    "Title": "Divieto assoluto di violenza fisica e morale sui detenuti",
+    "footerTitle": "Testo Costituzionale (Comma 4)",
+    "footerContent": "«È punita ogni violenza fisica e morale sulle persone comunque sottoposte a restrizioni di libertà.»",
+    "TitleDiv": "Approfondimento Giuridico",
+    "ContentDiv": "Chi si trova in stato di fermo, arresto o detenzione carceraria è affidato alla custodia dello Stato e non può difendersi autonomamente. La Costituzione vieta e punisce severamente ogni forma di tortura, maltrattamento fisico, intimidazione o pressione psicologica.",
+    "UlContent": ["Tutela rafforzata della dignità umana in stato di detenzione.", "Divieto tanto delle violenze fisiche quanto delle coercizioni morali.", "Obbligo per il legislatore di punire penalmente ogni abuso."],
+    "TitleExample": "Esempio pratico — Tutela durante gli interrogatori e in carcere",
+    "ContentExample": "Qualsiasi tentativo di estorcere dichiarazioni tramite minacce, privazioni o violenze fisiche in caserma o in istituto penitenziario è radicalmente illegittimo e comporta la responsabilità penale degli autori."
   },
   {
     "id": 5,
-    "Title": "Comma 1",
-    "footerTitle": "si",
-    "footerContent": "ciao",
-    "TitleDiv": "Wow",
-    "ContentDiv": "sigma",
-    "UlContent": ["first", "second"],
-    "TitleExample": "incredible",
-    "ContentExample": "ciao"
+    "TagTitle": "Articolo 13 • Comma 5",
+    "Title": "Limiti massimi della custodia cautelare",
+    "footerTitle": "Testo Costituzionale (Comma 5)",
+    "footerContent": "«La legge stabilisce i limiti massimi della carcerazione preventiva.»",
+    "TitleDiv": "Approfondimento Giuridico",
+    "ContentDiv": "Prima che intervenga una sentenza definitiva di condanna, un indagato può essere sottoposto a custodia cautelare in carcere solo in presenza di gravi indizi di colpevolezza e specifiche esigenze cautelari (pericolo di fuga, inquinamento delle prove o reiterazione del reato). Per evitare che la detenzione preventiva si trasformi in una condanna anticipata, la legge fissa termini massimi invalicabili.",
+    "UlContent": ["La custodia cautelare è una misura eccezionale prima della condanna definitiva.", "Richiede gravi indizi di colpevolezza ed esigenze cautelari specifiche.", "Scaduti i termini massimi di legge, la detenzione cautelare deve cessare."],
+    "TitleExample": "Esempio pratico — Ordinanza di custodia cautelare",
+    "ContentExample": "Se un giudice dispone la custodia cautelare per pericolo di inquinamento delle prove o di fuga, la legge stabilisce esattamente quanto tempo può durare in ciascuna fase del processo; superato tale limite, l'imputato va scarcerato anche se il processo non è ancora concluso."
   }
 
 ]
