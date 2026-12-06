@@ -1,6 +1,5 @@
 [
   {
-    "MaxId": 4,
     "id": 1,
     "Title": "Comma 1",
     "footerTitle": "si",
@@ -12,7 +11,6 @@
     "ContentExample": "ciao"
   },
   {
-    "MaxId": 4,
     "id": 2,
     "Title": "Comma 1",
     "footerTitle": "si",
@@ -24,7 +22,6 @@
     "ContentExample": "ciao"
   },
   {
-    "MaxId": 4,
     "id": 3,
     "Title": "Comma 1",
     "footerTitle": "si",
@@ -36,7 +33,6 @@
     "ContentExample": "ciao"
   },
   {
-    "MaxId": 4,
     "id": 4,
     "Title": "Comma 1",
     "footerTitle": "si",

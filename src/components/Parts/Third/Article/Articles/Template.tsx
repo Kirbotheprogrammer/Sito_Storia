@@ -2,6 +2,7 @@ import Footer from "../../../../Footer/Footer"
 import Tag from "../../../../tag/tag"
 import Image from "../../../../Image/Image"
 import "./Template.css"
+import { useState } from "react"
 
 interface TemplateProps{
 id: number
@@ -15,6 +16,8 @@ TitleExample?: string
 ContentExample?: string
 TagTitle?: string
 MaxId: number
+OnClickNext: () => void
+OnClickPrev: () => void
 }
 
 function LiGenerator({ UlContent }: TemplateProps) {
@@ -28,7 +31,9 @@ function LiGenerator({ UlContent }: TemplateProps) {
 }
 
 
-export default function ArticleTemplate({MaxId, TagTitle, id, UlContent, Title, footerTitle, footerContent, TitleDiv, ContentDiv, TitleExample, ContentExample}: TemplateProps){
+export default function ArticleTemplate({OnClickNext, OnClickPrev, MaxId, TagTitle, id, UlContent, Title, footerTitle, footerContent, TitleDiv, ContentDiv, TitleExample, ContentExample}: TemplateProps){
+    const[hover,setHover] = useState(false)
+    const[Buttonid, setId] = useState(0)
     return(
     <>
     <section className="SingleArticle">
@@ -36,8 +41,8 @@ export default function ArticleTemplate({MaxId, TagTitle, id, UlContent, Title, 
         <Tag>{TagTitle}</Tag>
         <h1>{Title}</h1>
         <div className="ArticleButtons">
-            <button id={id > 1 ? "active" : "not-active"}>Prev</button>
-            <button id={id < MaxId ? "active" : "not-active"}>Next</button>
+            <button onMouseEnter={() => setId(1)} onMouseLeave={() => setId(0)} className={Buttonid === 1 ? "hovering" : "not-hovering"} id={id > 1 ? "active" : "not-active"} onClick={OnClickPrev}>Prev</button>
+            <button onMouseEnter={() => setId(2)} onMouseLeave={() => setId(0)} className={Buttonid === 2 ? "hovering" : "not-hovering"} id={id < MaxId ? "active" : "not-active"} onClick={OnClickNext}>Next</button>
         </div>
     </div>
         <Footer title={footerTitle} color="red">{footerContent}</Footer>

@@ -30,7 +30,7 @@ return(
         </ul>
         <ul>
             
-            <li>{comma ? <ArticleTemplate {...comma} /> : <p>error</p>}</li>
+            <li>{comma ? <ArticleTemplate {...comma} OnClickNext={() => setId(id+1)} OnClickPrev={() => setId(id-1)} MaxId={4}/> : <p>error</p>}</li>
         </ul>
     </div>
     </>
