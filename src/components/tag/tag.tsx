@@ -1,5 +1,11 @@
-export default function tag(){
+import "./tag.css"
+
+interface TagProps{
+    children: React.ReactNode
+}
+
+export default function tag({children}: TagProps){
     return(
-        <><p>hello world</p>s</>
+        <><p className="tag">{children}</p></>
     )
 }

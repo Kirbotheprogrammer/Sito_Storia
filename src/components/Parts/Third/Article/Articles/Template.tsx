@@ -1,5 +1,5 @@
 import Footer from "../../../../Footer/Footer"
-import tag from "../../../../tag/tag"
+import Tag from "../../../../tag/tag"
 import Image from "../../../../Image/Image"
 
 
@@ -13,6 +13,7 @@ ContentDiv?: string
 UlContent?: Array<String>
 TitleExample?: string
 ContentExample?: string
+TagTitle?: string
 }
 
 function LiGenerator({ UlContent }: TemplateProps) {
@@ -26,12 +27,12 @@ function LiGenerator({ UlContent }: TemplateProps) {
 }
 
 
-export default function ArticleTemplate({id, UlContent, Title, footerTitle, footerContent, TitleDiv, ContentDiv, TitleExample, ContentExample}: TemplateProps){
+export default function ArticleTemplate({TagTitle, id, UlContent, Title, footerTitle, footerContent, TitleDiv, ContentDiv, TitleExample, ContentExample}: TemplateProps){
     return(
     <>
     <div>
-        <tag />
-        <p>{Title}</p>
+        <Tag>{TagTitle}</Tag>
+        <h1>{Title}</h1>
         <div>
             <button>Prev</button>
             <button>Next</button>
