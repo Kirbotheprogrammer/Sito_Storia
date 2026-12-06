@@ -3,12 +3,13 @@ import './First_Part.css'
 import Test from "../../../../assets/Carcere.jpg"
 import Image from "../../../Image/Image"
 import FirstPartDiv from "./FirstPartDiv"
+import first from "./1.txt?raw"
 
 function First_Part(){
     return(
         <>
         <div>
-            <FirstPartDiv  Title="Cangemi Part">TEST TEST</FirstPartDiv>
+            <FirstPartDiv  Title="Struttura degli istituti e criticità attuali">{first}</FirstPartDiv>
         <div className="Prison-Data">
             <ul>
                 <First_Part_Grid data={"189"} description={"Istituti per adulti"}/>
