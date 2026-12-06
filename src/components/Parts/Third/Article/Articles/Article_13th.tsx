@@ -6,9 +6,12 @@ import comma_2 from "../Articles/13th/Comma_2.txt?raw"
 import comma_3 from "../Articles/13th/Comma_3.txt?raw"
 import comma_4 from "../Articles/13th/Comma_4.txt?raw"
 import comma_5 from "../Articles/13th/Comma_5.txt?raw"
-
+import Header from "../Articles/13th/Header.txt?raw"
+import ArticleTemplate from "./Template"
+import Data from "../Articles/13th/Commas.json"
 function article_13(){
     const [id, setId] = useState(1);
+    const comma = Data.find((comma) => comma.id === id);
 return(
     <>
     <div>
@@ -23,7 +26,12 @@ return(
     </div>
     <div className='fixed-articles'>
         <ul>
-            <li>{id === 1 ? "ciao" : id === 2 ? "test 2" : id === 3 ? "test 3" : id === 4 ? "test 4" : "test 5"}</li>
+            <li><h4>INQUADRAMENTO GENERALE</h4></li>
+            <li>{Header}</li>
+        </ul>
+        <ul>
+            
+            <li>{comma ? <ArticleTemplate {...comma} /> : <p>error</p>}</li>
         </ul>
     </div>
     </>

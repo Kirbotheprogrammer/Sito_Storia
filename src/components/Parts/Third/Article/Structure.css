@@ -49,10 +49,15 @@
     transform: translateX(4px);
 }
 
-.fixed-articles {
-    position: sticky;
-    top: 20px;
-    background-color: transparent;
-    z-index: 10;
+.fixed-articles{
+    display: grid;
     border-radius: 16px;
+    gap: 50px;
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    color: #334155; 
+    font-size: 1.05rem;
+    line-height: 1.65; 
+    max-width: 65ch; 
+    
 }
+
