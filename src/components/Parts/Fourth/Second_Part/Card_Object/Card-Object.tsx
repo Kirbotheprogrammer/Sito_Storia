@@ -4,6 +4,7 @@ interface CardProps {
   id: number;
   Title: string;
   Description: string;
+  Data?: React.ReactNode;
   Id?: string;
 }
 

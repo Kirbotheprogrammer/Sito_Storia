@@ -1,0 +1,12 @@
+.List ul{
+    padding: 0;
+    
+}
+
+.List li::marker{
+color: red;
+}
+
+.ListContent{
+    display: flex;  
+}
