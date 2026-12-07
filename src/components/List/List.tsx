@@ -4,6 +4,7 @@ interface ListProps{
     data: Array<String>
     type?: ReactNode;
     type2?: ReactNode
+    Title: string,
 }
 
 function fullList({data}: ListProps){
@@ -22,13 +23,13 @@ function fullList({data}: ListProps){
     )
 }
 
-export default function List({data, type, type2}: ListProps){
+export default function List({data, type, type2, Title}: ListProps){
     return(
         <>
         <div className="List">
         <div className="ListContent">
         {type}
-        <h3>Title</h3>
+        <h3>{Title}</h3>
         </div>
         {type2}
         {fullList({data})}

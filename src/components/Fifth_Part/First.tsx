@@ -16,6 +16,7 @@ interface SezioneItem {
   footerText: string;
   footerColor?: string;
   listData: string[];
+  Title: string;
   descrizione: string;
 }
 
@@ -27,6 +28,7 @@ const SEZIONI_DATA: SezioneItem[] = [
     tags: ["18 Dicembre 2007 • Risoluzione 62/149"],
     footerText: "test",
     footerColor: "blue",
+    Title: "test",
     listData: [
         "test1", "test2", "test3"
     ],
@@ -40,6 +42,7 @@ const SEZIONI_DATA: SezioneItem[] = [
     footerText: "test",
     footerColor: "blue",
     listData: ["test1", "test2", "test3"],
+    Title: "test",
     descrizione: "test",
   },
   {
@@ -50,6 +53,7 @@ const SEZIONI_DATA: SezioneItem[] = [
     footerText: "test",
     footerColor: "blue",
     listData: ["test1", "test2", "test3"],
+    Title: "string",
     descrizione: "test",
   },
   {
@@ -60,6 +64,7 @@ const SEZIONI_DATA: SezioneItem[] = [
     footerText: "test",
     footerColor: "blue",
     listData: ["test1", "test2", "test3"],
+    Title: "string",
     descrizione: "test",
   },
 ];
@@ -97,7 +102,7 @@ export default function First() {
                   {sezione.footerText}
                 </Footer>
               </div>
-              <List data={sezione.listData} />
+              <List data={sezione.listData} Title={sezione.Title} />
             </div>
             <p>{sezione.descrizione}</p>
           </DirButtonSqc>
