@@ -1,0 +1,123 @@
+.ComparisionData{
+    display: grid;
+    gap: 25px;
+}
+
+.ComparisionHeader{
+    display: grid;
+    align-items: center;
+    padding: 15px;
+    text-align: left;
+    grid-template-columns: repeat(2, 2fr);
+}
+
+.ComparisionButtons{
+    display: grid;
+    justify-content: center;
+    grid-template-columns: repeat(6, 2fr);
+    justify-self: center;
+    gap: 5px;
+}
+
+.ComparisionButtons button{
+    width: fit-content;
+    height: fit-content;
+    margin: 0;
+    padding: 5px;
+    border-radius: 5px;
+    background-color: white;
+    border: 1px solid rgba(128, 128, 128, 0.11);
+}
+
+.ComparisionButtons button:hover{
+cursor: pointer;
+}
+
+.ComparisionButtons button.active{
+    background-color: rgb(0 85 150 );
+    color: white;
+}
+
+.ComparisionHeaderTitle{
+    display: flex;
+    gap: 5px
+}
+
+.Votes{
+    display: flex;
+    justify-content: center;
+    gap: 25px
+}
+
+.VoteSection{
+    display: grid;
+    border-radius: 12px;
+    text-align: left;
+    padding: 25px;
+    justify-content: left;
+    grid-template-columns: repeat(2, 2fr);
+}
+
+.ActualVote{
+    display: flex;
+    justify-content: end;
+    align-self: center;
+    size: 2px;
+}
+
+.ActualVote svg{
+    height: 40px;
+    width: fit-content;
+    border-radius: 100%;
+    padding: 10px;
+}
+
+.VoteSection#favorevoli{
+    border: 2px solid rgb(4 120 87);
+    color: rgb(4 120 87);
+}
+
+#favorevole{
+    background-color: rgb(5 150 105 / 0.15);
+}
+
+.VoteSection#contrari{
+    border: 2px solid rgb(190 18 60);
+    color: rgb(190 18 60);
+
+}
+
+#contrario{
+    background-color: rgb(225 29 72 / 0.15);
+}
+
+#favorevole{
+    background-color: rgb(5 150 105 / 0.15);
+}
+
+
+#altro{
+    background-color: rgb(245 158 11 / 0.15);
+}
+
+#astenuti{
+    border: 1px solid rgb(253 230 138);
+    color: rgb(245 158 11);
+}
+
+.ComparisionDiv{
+    display: flex;
+    border-radius: 12px;
+    border: 1px solid rgb(186 230 253 / 0.8);
+    padding: 15px;
+    gap: 15px
+}
+
+.TitleDivComparision{
+    display: flex;
+    gap: 15px;
+}
+
+.TitleDivComparision p{
+    margin: 0;
+}

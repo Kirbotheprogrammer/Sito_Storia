@@ -1,0 +1,66 @@
+[
+    {
+        "2007" : {
+            "id": 0,
+            "favorevoli" : 2,
+            "contrari" : 3,
+            "astenuti" : 4,
+            "Title": "test",
+            "Description": "this is a Description"
+        }
+    },
+    {
+        "2010" : {
+            "id": 1,
+            "favorevoli" : 4,
+            "contrari" : 7,
+            "astenuti" : 8,
+            "Title": "test",
+            "Description": "this is a Description"
+
+        }
+    },
+    {
+        "2014" : {
+            "id": 2,
+            "favorevoli" : 4,
+            "contrari" : 7,
+            "astenuti" : 8,
+            "Title": "test",
+            "Description": "this is a Description"
+
+        }
+    },
+    {
+        "2018" : {
+            "id": 3,
+            "favorevoli" : 4,
+            "contrari" : 7,
+            "astenuti" : 8,
+            "Title": "test",
+            "Description": "this is a Description"
+
+        }
+    },    {
+        "2022" : {
+            "id": 4,
+            "favorevoli" : 2,
+            "contrari" : 3,
+            "astenuti" : 4,
+            "Title": "test",
+            "Description": "this is a Description"
+
+        }
+    },
+    {
+        "2024" : {
+            "id": 5,
+            "favorevoli" : 4,
+            "contrari" : 7,
+            "astenuti" : 8,
+            "Title": "test",
+            "Description": "this is a Description"
+
+        }
+    }
+]
