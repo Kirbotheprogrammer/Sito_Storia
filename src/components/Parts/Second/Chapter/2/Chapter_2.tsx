@@ -1,11 +1,10 @@
 import Structure from "../../Structure"
 
 function Chapter_2(){
-    const first_paragraph = "Questo è un altro test"
-    const second_paragraph = "Qui ci va l'analisi del capitolo"
+    const Data = ["first", "2"]
     return(
         <>
-        <Structure Title={"TITOLO"} id={2} first_paragraph = {first_paragraph} second_paragraph={second_paragraph}></Structure>
+        <Structure Title={"TITOLO"} id={"2"} first_paragraph = {Data[0]} second_paragraph={Data[1]}></Structure>
         </>
     )
 
