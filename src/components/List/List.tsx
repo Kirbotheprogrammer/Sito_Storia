@@ -1,20 +1,29 @@
 import { ReactNode } from "react";
 import "./List.css"
 interface ListProps{
-    data: Array<String>
+    data?: Array<String>
     type?: ReactNode;
     type2?: ReactNode
-    Title: string,
+    Title?: string,
+    TitleList?: Array<String>
 }
 
-function fullList({data}: ListProps){
+function fullList({data, type2, TitleList}: ListProps){
     return(
         <>
-        <ul>
+        <ul className="ListContainerCs">
         {data.map((value, index) => {
             return(
                 <>
-                <li>{value}</li>
+                <div className="ListGrid">
+                <div className="HeaderList">
+                {type2}
+                {TitleList?.[index] && <h4>{TitleList[index]}</h4>} 
+                </div>
+                <li>
+                    <p>{value}</p>
+                </li>
+                </div>
                 </>
             );
         })}
@@ -23,7 +32,7 @@ function fullList({data}: ListProps){
     )
 }
 
-export default function List({data, type, type2, Title}: ListProps){
+export default function List({TitleList, data, type, type2, Title}: ListProps){
     return(
         <>
         <div className="List">
@@ -31,8 +40,7 @@ export default function List({data, type, type2, Title}: ListProps){
         {type}
         <h3>{Title}</h3>
         </div>
-        {type2}
-        {fullList({data})}
+        {fullList({data, type2, TitleList})}
         </div>
         </>
     )

@@ -10,3 +10,32 @@ color: red;
 .ListContent{
     display: flex;  
 }
+
+.HeaderList {
+    display: flex;
+    gap: 20px;
+}
+
+.HeaderList p{
+    padding: 0;
+    margin: 0;
+    font-size: large;
+}
+
+ul.ListContainerCs{
+    border: 0;
+    box-shadow: none;
+}
+
+ul.ListContainerCs:hover{
+    border: 0;
+    box-shadow: none;
+}
+
+.ListGrid{
+    display: grid;
+}
+
+.ListGrid li{
+    align-items: start;
+}
