@@ -2,7 +2,7 @@ import { useState } from 'react';
 import './Tendina.css';
 
 interface TendinaProps {
-    number: number;
+    number: string;
     Title: String;
     children?: React.ReactNode;
 }

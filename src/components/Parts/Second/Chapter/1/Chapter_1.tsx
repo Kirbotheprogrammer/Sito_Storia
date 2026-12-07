@@ -1,12 +1,12 @@
 import '../../Chapter.css'
 import Structure from "../../Structure"
+import first from "./1.txt?raw"
 
 function Chapter_1(){
-    const first_paragraph = "Questo è un bel test"
-    const second_paragraph = "Pure lui è un test"
+    const Data = [first, "2"]
     return(
         <>
-        <Structure Title={"TITOLO"} id={1} first_paragraph = {first_paragraph} second_paragraph={second_paragraph}></Structure>
+        <Structure Title={"TITOLO"} id={"Contesto e Principi"} first_paragraph = {Data[0]} second_paragraph={Data[1]}></Structure>
         </>
     )
 

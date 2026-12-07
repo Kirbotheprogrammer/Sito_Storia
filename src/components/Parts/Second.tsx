@@ -4,7 +4,7 @@ function Second() {
 
   return (
     <>
-    <section className='Beccaria'>
+    <section className='Articles'>
     <First_Half />
     </section>
     <h1 style={{textAlign: "center"}}>Esplora i capitoli</h1>

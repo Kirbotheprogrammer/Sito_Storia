@@ -3,7 +3,7 @@ import './Chapter.css'
 
 interface StructureProps{
     Title: String,
-    id: number,
+    id: string,
     first_paragraph: String,
     second_paragraph: String
 }
