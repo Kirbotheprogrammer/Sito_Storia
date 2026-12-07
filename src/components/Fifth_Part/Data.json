@@ -2,64 +2,64 @@
     {
         "2007" : {
             "id": 0,
-            "favorevoli" : 2,
-            "contrari" : 3,
-            "astenuti" : 4,
-            "Title": "test",
-            "Description": "this is a Description"
+            "favorevoli" : 104,
+            "contrari" : 54,
+            "astenuti" : 29,
+            "Title": "Risoluzione A/RES/62/149 (18 dicembre 2007)",
+            "Description": "Prima storica risoluzione (62/149) approvata il 18 dicembre 2007: sostenuta attivamente anche dall’Italia, chiede agli Stati di sospendere le esecuzioni capitali in vista dell’abolizione definitiva."
         }
     },
     {
         "2010" : {
             "id": 1,
-            "favorevoli" : 4,
-            "contrari" : 7,
-            "astenuti" : 8,
-            "Title": "test",
-            "Description": "this is a Description"
+            "favorevoli" : 109,
+            "contrari" : 41,
+            "astenuti" : 35,
+            "Title": "Risoluzione A/RES/65/206 (21 dicembre 2010)",
+            "Description": "I voti favorevoli salgono a 109 e diminuiscono i contrari (41), consolidando la richiesta di processi giusti e di tutele per i soggetti più vulnerabili."
 
         }
     },
     {
         "2014" : {
             "id": 2,
-            "favorevoli" : 4,
-            "contrari" : 7,
-            "astenuti" : 8,
-            "Title": "test",
-            "Description": "this is a Description"
+            "favorevoli" : 117,
+            "contrari" : 38,
+            "astenuti" : 34,
+            "Title": "Risoluzione A/RES/69/186 (18 dicembre 2014)",
+            "Description": "Per la prima volta gli Stati contrari scendono sotto quota 40 (38), mentre 117 Paesi sostengono l’invito ONU alla sospensione delle esecuzioni."
 
         }
     },
     {
         "2018" : {
             "id": 3,
-            "favorevoli" : 4,
-            "contrari" : 7,
-            "astenuti" : 8,
-            "Title": "test",
-            "Description": "this is a Description"
+            "favorevoli" : 121,
+            "contrari" : 35,
+            "astenuti" : 32,
+            "Title": "Risoluzione A/RES/73/175 (17 dicembre 2018)",
+            "Description": "Superata la soglia dei 120 Paesi favorevoli (121): diversi Stati che non avevano abolito immediatamente avviano moratorie di fatto."
 
         }
     },    {
         "2022" : {
             "id": 4,
-            "favorevoli" : 2,
-            "contrari" : 3,
-            "astenuti" : 4,
-            "Title": "test",
-            "Description": "this is a Description"
+            "favorevoli" : 125,
+            "contrari" : 37,
+            "astenuti" : 22,
+            "Title": "Risoluzione A/RES/77/222 (15 dicembre 2022)",
+            "Description": "Consenso ancora più ampio con 125 voti a favore e un netto calo delle astensioni (22)."
 
         }
     },
     {
         "2024" : {
             "id": 5,
-            "favorevoli" : 4,
-            "contrari" : 7,
-            "astenuti" : 8,
-            "Title": "test",
-            "Description": "this is a Description"
+            "favorevoli" : 130,
+            "contrari" : 32,
+            "astenuti" : 22,
+            "Title": "Risoluzione A/RES/79/179 (17 dicembre 2024)",
+            "Description": "Traguardo record di 130 Stati favorevoli e minimo storico di soli 32 voti contrari: quasi due terzi dell’Assemblea Generale sostiene la moratoria."
 
         }
     }
