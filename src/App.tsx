@@ -6,6 +6,7 @@ import Third from './components/Parts/Third'
 import Fourth from './components/Parts/Fourth'
 import Fifth_part from './components/Fifth_Part/Fifth_part'
 import Seventh_Real from './components/Parts/Seventh_real'
+import SixthPart from './components/Sixth_Part/SixthPart'
 
 function App() {
   return (
@@ -17,7 +18,8 @@ function App() {
         <Link to="/third">Third</Link> |{' '}
         <Link to="/fourth">Fourth</Link> |{' '}
         <Link to="/fifth">Fifth</Link> |{' '}
-        <Link to="/seventh">Seventh</Link>
+        <Link to="/seventh">Seventh</Link>|{' '}
+        <Link to="/sixth">sixth</Link>|{' '}
       </nav>
 
       <div className='Content'>
@@ -27,6 +29,7 @@ function App() {
           <Route path="/third" element={<Third />} />
           <Route path="/fourth" element={<Fourth />} />
           <Route path="/fifth" element={<Fifth_part />} />
+          <Route path="/sixth" element={<SixthPart />} />
           <Route path="/seventh" element={<Seventh_Real />} />
         </Routes>
       </div>

@@ -1,0 +1,20 @@
+.SingleTag {
+  display: grid; 
+  align-items: center;    
+  justify-content: center; 
+  height: 50px;
+  width: fit-content;
+  padding: 4px 12px;     
+  border: 2px solid gray;
+  border-radius: 5px;
+  gap: 5px;
+  grid-template-columns: repeat(2, 2fr);
+}
+
+
+.Tags{
+    display: grid;
+    gap: 5px;
+    grid-template-columns: repeat(5,2fr);
+    justify-items: center;
+}
