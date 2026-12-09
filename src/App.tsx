@@ -1,25 +1,35 @@
-import { useState } from 'react'
+import { BrowserRouter, Routes, Route, Link } from 'react-router-dom'
 import './App.css'
+import First from './components/Parts/First'
 import Second from './components/Parts/Second'
 import Third from './components/Parts/Third'
 import Fourth from './components/Parts/Fourth'
-import First from './components/Parts/First'
-import Seventh_Real from './components/Parts/Seventh_real'
 import Fifth_part from './components/Fifth_Part/Fifth_part'
-function App() {
-  const [count, setCount] = useState(0)
+import Seventh_Real from './components/Parts/Seventh_real'
 
+function App() {
   return (
-    <>
-    <div className='Content'>
-    <First />
-    <Second />
-    <Third />
-    <Fourth />
-    <Fifth_part />
-    <Seventh_Real />
-    </div>
-    </>
+    <BrowserRouter>
+      <nav>
+        <Link to="/">First</Link> |{' '}
+        <Link to="/second">Second</Link> |{' '}
+        <Link to="/third">Third</Link> |{' '}
+        <Link to="/fourth">Fourth</Link> |{' '}
+        <Link to="/fifth">Fifth</Link> |{' '}
+        <Link to="/seventh">Seventh</Link>
+      </nav>
+
+      <div className='Content'>
+        <Routes>
+          <Route path="/" element={<First />} />
+          <Route path="/second" element={<Second />} />
+          <Route path="/third" element={<Third />} />
+          <Route path="/fourth" element={<Fourth />} />
+          <Route path="/fifth" element={<Fifth_part />} />
+          <Route path="/seventh" element={<Seventh_Real />} />
+        </Routes>
+      </div>
+    </BrowserRouter>
   )
 }
 
