@@ -9,6 +9,7 @@ import Seventh_Real from './components/Parts/Seventh_real'
 
 function App() {
   return (
+    <>
     <BrowserRouter>
       <nav>
         <Link to="/">First</Link> |{' '}
@@ -30,6 +31,27 @@ function App() {
         </Routes>
       </div>
     </BrowserRouter>
+    
+    <div className='SiteFooter'>
+      <ul>
+        <li>
+      <p>CREDITI</p>
+      <ul>
+        <li>Sito Realizzato da: <b>Riccardo Maria D'Ippolito</b></li>
+        <li>Testi implementati da: <b>Leonardo Nicosia</b></li>
+      </ul>
+      </li>
+      <li>
+      <p>USATI</p>
+      <ul>
+      <li><a href="https://react-leaflet.js.org/" target="_blank" rel="noopener noreferrer">react-leaflet</a></li>
+      <li><a href="https://reactjs.org/" target="_blank" rel="noopener noreferrer">react</a></li>
+      <li><a href="https://reactrouter.com/" target="_blank" rel="noopener noreferrer">react-router-dom</a></li>
+      </ul>
+    </li>
+    </ul>
+    </div>
+    </>
   )
 }
 
