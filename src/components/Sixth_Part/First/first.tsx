@@ -8,7 +8,7 @@ interface FirstProps {
 }
 
 const Data: FirstProps = {
-    Tags: ["test", "test2"],
+    Tags: ["Governi", "Ideologie politiche", "Interessi economici", "Credi religiosi"],
 }
 
 export default function First() {
@@ -16,15 +16,16 @@ export default function First() {
         <div className="ArticlesAmnesty">
             <div className="AmenstyArticle">
                 <h3>Nascita e origini</h3>
-                <p>test</p>
-                <Image alt="test" />
+                <p>L’organizzazione nacque a Londra il 28 maggio 1961. Quando, Peter Benenson, in collaborazione con Eric Baker e Sean MacBride, pubblicarono un appello nel quotidiano chiamato “The Observer” che prese il nome di “The Forgotten Prisoners”: rivolto alla liberazione dei prigionieri politici.</p>
+                <Image alt="?" />
             </div>
 
             <div className="AmenstyArticle">
                 <h3>Modo d’azione e punto di riferimento</h3>
-                <p>test</p>
+                <p>Le azioni di Amnesty International si fondano sulla totale indipendenza da:</p>
                 <TagContainer Tags={Data.Tags} />
-                <Image alt="test" />
+                <p>Il principale punto di riferimento, oltre ad essere uno degli scopi di Amnesty a farne conoscere i contenuti e garantirne il rispetto universale, è la Dichiarazione universale dei diritti umani: adottata dall’Assemblea Generale delle Nazioni Unite il 10 dicembre 1948.</p>
+                <Image alt="?" />
             </div>
         </div>
     )
