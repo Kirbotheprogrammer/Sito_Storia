@@ -107,6 +107,18 @@ const Card : Cards[] = [
     }
 ]
 
+const Image_Id = [
+    {
+        Src: "cancro"
+    },
+    {
+        Src: "cancro"
+    },   
+    {
+        Src: "cancro"
+    },
+]
+
 
 export default function Antigone(){
     const[Active, setActive] = useState(1)
@@ -153,7 +165,7 @@ export default function Antigone(){
     </div>
     </div>
     </Wrapper>
-    <Image ></Image>
+    <Image img={Image_Id[0]}></Image>
     </div>
     <div className="AntigoneWrap">
     <First />
@@ -170,7 +182,7 @@ export default function Antigone(){
         <LilCards Title={"Carcere di Santa Maria Capua Vetere (6 aprile 2020 – Febbraio 2022)"} Desc={"Ho il cancro alla prostata Ho il cancro alla prostata Ho il cancro alla prostata Ho il cancro alla prostata v"}></LilCards>
     </Footer>
     </Wrapper>
-    <Image ></Image>
+    <Image img={Image_Id[1]} ></Image>
     </div>
 
 <div className="AntigoneWrap">
@@ -194,7 +206,7 @@ export default function Antigone(){
       />
     </div>
 
-    <Image />
+    <Image img={Image_Id[2]} />
   </Wrapper>
   <Polisportiva />
 </div>

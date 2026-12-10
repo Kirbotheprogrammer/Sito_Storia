@@ -2,6 +2,8 @@ import Image from "../../Image/Image"
 import "./first.css"
 import TagContainer from "../../TagsContainer/TagsContainer"
 import { ReactNode } from "react";
+import img1 from "../../../assets/Theforgottenprisoners.jpg"
+import img2 from "../../../assets/Rispettoedignità.jpg"
 
 interface FirstProps {
     Tags: string[];
@@ -17,7 +19,7 @@ export default function First() {
             <div className="AmenstyArticle">
                 <h3>Nascita e origini</h3>
                 <p>L’organizzazione nacque a Londra il 28 maggio 1961. Quando, Peter Benenson, in collaborazione con Eric Baker e Sean MacBride, pubblicarono un appello nel quotidiano chiamato “The Observer” che prese il nome di “The Forgotten Prisoners”: rivolto alla liberazione dei prigionieri politici.</p>
-                <Image alt="?" />
+                <Image alt="?" img={img1}/>
             </div>
 
             <div className="AmenstyArticle">
@@ -25,7 +27,7 @@ export default function First() {
                 <p>Le azioni di Amnesty International si fondano sulla totale indipendenza da:</p>
                 <TagContainer Tags={Data.Tags} />
                 <p>Il principale punto di riferimento, oltre ad essere uno degli scopi di Amnesty a farne conoscere i contenuti e garantirne il rispetto universale, è la Dichiarazione universale dei diritti umani: adottata dall’Assemblea Generale delle Nazioni Unite il 10 dicembre 1948.</p>
-                <Image alt="?" />
+                <Image alt="?" img={img2}/>
             </div>
         </div>
     )

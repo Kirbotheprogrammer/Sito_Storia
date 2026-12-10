@@ -16,6 +16,7 @@ interface SezioneItem {
   Title: string;
   descrizione: string;
   Icon?: ReactNode,
+  Img: string
 }
 
 interface SezioneCards {
@@ -56,6 +57,7 @@ const SEZIONI_DATA: SezioneItem[] = [
         "Approvazione ufficiale della Risoluzione 62/149 il 18 dicembre 2007.", "Esito del voto: 104 favorevoli, 54 contrari e 29 astensioni.", "Sostegno diretto dell'Italia per chiedere agli Stati la sospensione delle esecuzioni."
     ],
     descrizione: "L'approvazione all'Assemblea Generale delle Nazioni Unite rappresentò un passaggio storico perché portò la questione della pena capitale sul piano universale dei diritti umani. L'Italia, insieme ai partner europei e a una coalizione interregionale, svolse un ruolo diplomatico di primo piano per ottenere la maggioranza dei voti.",
+    Img: new URL("../../../assets/Italiadiritti.jpg", import.meta.url).href,
   },
   {
     id: 2,
@@ -67,6 +69,8 @@ const SEZIONI_DATA: SezioneItem[] = [
     listData: ["Tutela primaria del diritto fondamentale alla vita e della dignità umana.", "Prevenzione del rischio irreversibile di giustiziare persone innocenti.", "Riconoscimento della fallibilità di ogni sistema giudiziario umano."],
     Title: "Concetti chiave da ricordare",
     descrizione: "A differenza di qualsiasi altra sanzione detentiva, la pena di morte è irreversibile: se dopo un processo emerge una prova nuova o un errore giudiziario, non è più possibile rimediare. Per questo le Nazioni Unite hanno posto la salvaguardia della vita e della dignità della persona al centro della moratoria.",
+    Img: new URL("../../../assets/Ilprocessogiusto.jpg", import.meta.url).href,
+
   },
   {
     id: 3,
@@ -78,6 +82,8 @@ const SEZIONI_DATA: SezioneItem[] = [
     listData: ["Progressiva riduzione dei reati per cui è prevista la pena capitale.", "Garanzia di processi equi, trasparenti e con pieno diritto alla difesa.", "Rispetto degli standard internazionali sui diritti civili e politici."],
     Title: "Concetti chiave da ricordare",
     descrizione: "In attesa della completa abolizione, la risoluzione sollecitava gli Stati mantenitori a restringere al massimo l’applicazione della pena capitale, rispettando scrupolosamente il diritto alla difesa, l’imparzialità dei tribunali e tutte le garanzie del giusto processo.",
+    Img: new URL("../../../assets/Dichiarazione.jpg", import.meta.url).href,
+
   },
 
 ];
@@ -119,7 +125,7 @@ export default function Second() {
               </div>
             <p>{sezione.descrizione}</p>
             </div>
-            <Image />
+            <Image img={sezione.Img}/>
             </div>
           </DirButtonSqc>
         ))}
