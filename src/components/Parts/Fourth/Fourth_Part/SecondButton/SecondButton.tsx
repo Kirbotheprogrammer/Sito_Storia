@@ -3,8 +3,8 @@ import "./SecondButton.css"
 interface SecondButtonProps{
     id: string,
     real_id:number;
-    Title: String,
-    Description: React.ReactNode,
+    Title?: String,
+    Description?: React.ReactNode,
     onClick: () => void;
     id_active: number;
 }

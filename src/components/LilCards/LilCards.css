@@ -1,0 +1,8 @@
+.LilCards{
+    display: grid;
+    justify-content: start;
+    align-items: start;
+    text-align: left;
+    padding: 15px;
+    border: 1px solid rgba(128, 128, 128, 0.397);
+}

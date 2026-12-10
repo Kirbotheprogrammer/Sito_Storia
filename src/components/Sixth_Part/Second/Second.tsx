@@ -3,6 +3,8 @@ import SecondButton from "../../Parts/Fourth/Fourth_Part/SecondButton/SecondButt
 import DirButtonSqc from "../../Parts/Fourth/Fourth_Part/DirButtonSequence/DirButtonSequence";
 import Footer from "../../Footer/Footer";
 import Image from "../../Image/Image";
+import "../../Parts/Fourth/Fourth_Part/Fourth_Part.css";
+import "../../Fifth_Part/First.css"
 interface SezioneItem {
   id: number;
   numeroLabel: string;

@@ -34,4 +34,8 @@
     justify-content: center;
     height: fit-content;
     text-align: left;
+    display: grid;
+    justify-items: start;
+    grid-template-columns: 4fr;
+    gap: 25px;
 }

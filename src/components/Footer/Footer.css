@@ -1,9 +1,10 @@
 .FooterDiv{
-    display: flex;
+    display: grid;
     gap: 5px;
     padding-left: 25px;
     justify-content: left;
     text-align: left;
+    grid-template-columns: 2fr 1fr;
 }
 
 .FooterDiv p h3{

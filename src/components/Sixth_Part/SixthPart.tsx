@@ -25,7 +25,7 @@ const ICON_CARDS : SezioneTag[] = [
     },
     {
         Title: "E lotta contro",
-        TagData: ["Tortura", "Pena di morte", "Detenzione arbitraria", "Discriminazioni", "Violenze di genere"],
+        TagData: ["Tortura", "Pena di morte", "Violenze di genere"],
          Icon: (<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check w-4 h-4 text-amber-600 shrink-0" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg>),
 
     }
