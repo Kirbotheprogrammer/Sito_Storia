@@ -4,68 +4,55 @@
     align-items: start;
     height: fit-content;
     justify-self: center;
-    gap: 50px;
-}
-
-.Content{
-    display: grid;
-    justify-content: center;
-    gap: 70px
+    gap: clamp(24px, 4vw, 42px);
 }
 
 .Articles {
     text-align: center;
     display: grid;
     justify-content: center;
-    width: 50%;
+    width: min(100%, 76rem);
+    max-width: 76rem;
     justify-self: center;
-    gap: 90px;
+    margin-inline: auto;
+    gap: clamp(32px, 6vw, 72px);
 }
 
-.WorldMapWapper {
-    width: 100%; 
-    max-width: 1200px;
-    min-height: 600px; 
-    display: block; 
-    border: 4px dashed rgb(0, 0, 0);
-    border-radius: 12px;
-    overflow: hidden;
+.ContentHeader {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(11rem, 0.9fr);
+    align-items: start;
+    gap: clamp(16px, 3vw, 28px);
+    padding: clamp(12px, 2.5vw, 24px);
 }
 
-.SiteFooter{
+.Content {
+    display: grid;
+    align-content: start;
+    gap: clamp(16px, 2vw, 24px);
+    min-width: 0;
+}
+
+.SectionDescription {
+    max-width: 70ch;
+    font-size: clamp(1rem, 1.3vw, 1.12rem);
+    line-height: 1.85;
+}
+
+.ContentFooter {
     display: flex;
-    justify-content: center;
-    width: 100%;
-    background-color: rgb(6, 30, 184);
-    color: white;
+    flex-wrap: wrap;
+    gap: 16px;
 }
 
-.SiteFooter p{
-    text-align: center;
-    font-size: 20px;
-    padding: 10px;
+.SectionsWrapper {
+    display: grid;
+    gap: clamp(24px, 4vw, 48px);
+    margin-top: clamp(24px, 4vw, 48px);
 }
 
-.SiteFooter ul{
-    display: flex;
-    justify-content: left;
-    gap: 20px;
-    list-style-type: none;
-    padding: 0;
-    text-align: left;
-}
-
-.SiteFooter li{
-    text-align: left;
-    padding: 10px;
-}
-
-.SiteFooter a{
-    text-decoration: none;
-    color: white;
-}
-
-.SiteFooter a:hover{
-    text-decoration: underline;
-    color: rgb(255, 255, 255);
+@media (max-width: 560px) {
+    .ContentHeader {
+        grid-template-columns: 1fr;
+    }
 }

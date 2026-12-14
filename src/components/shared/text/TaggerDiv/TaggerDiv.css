@@ -1,0 +1,38 @@
+#active.TaggerId{
+    display: grid;
+    gap: 16px;
+    padding: clamp(18px, 3vw, 28px);
+    border: 1px solid var(--color-border);
+    border-radius: 14px;
+    background: #fffefa;
+}
+
+#not-active.TaggerId{
+    display: none;
+}
+
+.TaggerIdTag{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.TaggerIdTag #first.tag{
+    background-color: var(--color-accent);
+    border-color: var(--color-accent);
+    color: #fffefa;
+}
+
+.TaggerIdTag #not-first.tag{
+    background-color: #f0efe9;
+    border-color: var(--color-border);
+    color: var(--color-ink-soft);
+}
+
+.TaggerDivHeader{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}

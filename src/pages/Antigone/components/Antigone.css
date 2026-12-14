@@ -1,0 +1,197 @@
+.ListAntigone ul{
+    display: grid;
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    justify-items: center;
+    gap: 12px;
+    padding: 0;
+}
+
+.ListAntigone .ListGrid{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    
+}
+
+.AntigoneWrap{
+    display: grid;
+    gap: 25px;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+}
+
+.CardContainerAntigone{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+    align-items: stretch;
+    padding: 25px;
+    gap: 20px;
+}
+
+.AntigoneCopy {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    width: 100%;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+    word-break: break-word;
+}
+
+.antigone-activities {
+    display: grid;
+    gap: 20px;
+}
+
+.antigone-activities__list {
+    padding: clamp(18px, 3vw, 28px);
+    border: 1px solid var(--color-border);
+    border-radius: 14px;
+    background: #fffefa;
+}
+
+.LilCardsColumn {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 20px;
+    width: 100%;
+}
+
+.LilCardsColumn > * {
+    width: 100%;
+    box-sizing: border-box;
+    min-width: 0;
+    overflow-wrap: break-word;
+    align-items: flex-start;
+    justify-content: flex-start;
+    text-align: left;
+}
+
+
+.PoliCard {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 32px;
+    border: 1px solid var(--color-border);
+    border-radius: 16px;
+    background-color: #fffefa;
+    text-align: left;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.PoliHeader {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.PoliHeader h2 {
+    margin: 4px 0 0 0;
+    font-size: 2rem;
+    line-height: 1.2;
+}
+
+.PoliIntro {
+    margin: 0;
+    color: var(--color-ink-soft);
+    line-height: 1.6;
+}
+
+.PoliDivider {
+    width: 100%;
+    border: none;
+    border-top: 1px solid rgba(128, 128, 128, 0.25);
+    margin: 0;
+}
+
+.PolisportivaDesc {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    text-align: left;
+    padding: 20px 24px;
+    border: 1px solid var(--color-border);
+    border-left: 4px solid var(--color-accent);
+    border-radius: 12px;
+    background-color: #fffefa;
+}
+
+.PolisportivaDesc h5 {
+    margin: 0;
+    font-size: 1rem;
+    color: var(--color-accent);
+}
+
+.PolisportivaDesc p {
+    margin: 0;
+    color: var(--color-ink-soft);
+    line-height: 1.5;
+}
+
+.InsiemeSquadre {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.InsiemeSquadre h3 {
+    margin: 0;
+    text-align: left;
+    font-size: 1.25rem;
+}
+
+.ListaSquadre {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.Squadra {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 14px 20px;
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    background-color: #fffefa;
+    transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.Squadra:hover {
+    border-color: var(--color-accent);
+    transform: translateX(4px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.SquadraTitle {
+    font-weight: 700;
+    color: var(--color-ink);
+}
+
+.SquadraDesc {
+    color: var(--color-ink-soft);
+    font-size: 0.95rem;
+    text-align: right;
+}
+
+@media (max-width: 600px) {
+    .CardContainerAntigone {
+        padding: 0;
+    }
+
+    .Squadra {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+    }
+
+    .SquadraDesc {
+        text-align: left;
+    }
+}

@@ -1,0 +1,66 @@
+.ButtonsContainersVertical .SecondButton-wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center;     
+    padding: 20px;           
+    box-sizing: border-box;
+}
+
+.ButtonsContainersVertical{
+    display: flex;
+    gap: 25px;
+}
+
+.ButtonsContainersVertical .SecondButton-wrapper .SecondButton-Content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;     
+    gap: 16px;               
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+
+.ButtonsContainersVertical .SecondButton-wrapper .SecondButton-Content > * {
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+
+.ButtonsContainersVertical .SecondButton-wrapper .SecondButton-id{
+    margin: 0;
+}
+
+.HeaderRegeni{
+    display: grid;
+    gap: clamp(24px, 4vw, 42px);
+}
+
+.LilCards-Container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+    align-items: stretch; 
+    gap: 20px;
+    width: 100%;
+    max-width: 1200px;    
+    margin: 0 auto;
+}
+
+.LilCards-Container .LilCards {
+    min-width: 0;         
+    box-sizing: border-box;
+    padding: clamp(16px, 2.5vw, 24px);
+    overflow: hidden;     
+}
+
+.LilCards-Container .LilCards * {
+    overflow-wrap: break-word;
+    word-break: break-word;
+    max-width: 100%;
+}

@@ -1,0 +1,82 @@
+.FirstBeginWrapper{
+    display: flex;
+    width: 100%;
+    border: 1px solid var(--color-border);
+    border-left: 5px solid var(--color-accent);
+    border-radius: 14px;
+    text-align: left;
+    padding: clamp(20px, 3vw, 32px);
+    background: #fffefa;
+}
+
+.FirstSecondWrapper{
+    display: grid;
+    width: 100%;
+    text-align: center;
+    padding: clamp(24px, 4vw, 40px) 0;
+
+}
+
+.first-part-spacer {
+    height: clamp(20px, 4vw, 42px);
+}
+
+.PyramidGraph{
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: clamp(18px, 3vw, 32px);
+    width: 100%;
+    margin-top: 20px;
+}
+
+.Card-Section{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+}
+
+.FirstTortureCards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    justify-self: center;
+    gap: clamp(16px, 3vw, 28px);
+    width: 100%;
+}
+
+.FirstTortureCards > .Card {
+    min-width: 0;
+}
+
+.PyramidGraph > .Table,
+.PyramidGraph > .FirstHeader {
+    min-width: 0;
+}
+
+.FirstHeader {
+    display: block;
+    width: 100%;
+}
+
+.FirstHeader .Base-Wrapper {
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+}
+
+.AR-PyramidSvg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+@media (max-width: 900px) {
+    .PyramidGraph {
+        grid-template-columns: 1fr;
+    }
+
+    .FirstTortureCards {
+        grid-template-columns: 1fr;
+    }
+}

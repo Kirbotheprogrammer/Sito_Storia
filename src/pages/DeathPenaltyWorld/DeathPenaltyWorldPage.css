@@ -1,0 +1,117 @@
+.SeventhPanel {
+    display: grid;
+    gap: 16px;
+    text-align: left;
+    border: 1px solid var(--color-border);
+    border-radius: 14px;
+    padding: clamp(18px, 3vw, 28px);
+    background: #fffefa;
+}
+
+.SeventhPanel h1,
+.SeventhPanel h2 {
+    margin: 0;
+    color: var(--color-ink);
+    font-size: clamp(1.2rem, 2.3vw, 1.5rem);
+}
+
+.SeventhPanel p {
+    margin: 0;
+    color: var(--color-ink-soft);
+}
+
+.SeventhPanelContent {
+    display: grid;
+    text-align: left;
+}
+
+.world-map-stage {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  height: clamp(360px, 60vh, 600px);
+}
+
+.WorldMapWrapper {
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: #e7ece8;
+}
+
+.world-map-canvas {
+  width: 100%;
+  height: 100%;
+  background: #e7ece8;
+}
+
+.world-map-status {
+  position: absolute;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgb(255 254 250 / 85%);
+  color: var(--color-ink);
+  text-align: center;
+}
+
+.world-map-status--error {
+  background: #f9e9e5;
+  color: #842e24;
+}
+.InternationalGuarantees {
+  display: grid;
+  gap: 12px;
+  max-width: 65ch;
+  margin: 20px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.InternationalGuarantees li {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 16px 20px;
+  border: 1px solid var(--color-border);
+  border-left: 4px solid var(--color-accent);
+  border-radius: 10px;
+  background: #fffefa;
+  color: var(--color-ink-soft);
+  line-height: 1.6;
+}
+
+.InternationalGuarantees li > span:first-child {
+  display: grid;
+  flex: 0 0 26px;
+  width: 26px;
+  height: 26px;
+  place-items: center;
+  margin-top: 2px;
+  border-radius: 50%;
+  background: var(--color-ink);
+  color: #fffefa;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.SeventhIntro {
+  font-size: 1.15rem;
+}
+
+.SeventhDataGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+@media (max-width: 760px) {
+  .SeventhDataGrid {
+    grid-template-columns: 1fr;
+  }
+}

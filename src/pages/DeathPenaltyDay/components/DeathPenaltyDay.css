@@ -1,0 +1,149 @@
+.death-penalty-day {
+  width: min(100%, 76rem);
+  margin: 0 auto;
+  color: var(--color-ink);
+}
+
+.death-penalty-day__eyebrow {
+  margin: 0 0 12px;
+  color: #e8c982;
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 750;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.death-penalty-day__stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  max-width: 760px;
+  margin-top: 0;
+}
+
+.death-penalty-day__stat {
+  display: grid;
+  gap: 5px;
+  padding: 18px 20px;
+  border: 1px solid rgb(255 255 255 / 18%);
+  border-radius: 14px;
+  background: rgb(255 255 255 / 7%);
+}
+
+.death-penalty-day__stat strong {
+  color: #e8c982;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.8rem;
+}
+
+.death-penalty-day__stat span {
+  color: rgb(255 254 250 / 78%);
+  line-height: 1.45;
+}
+
+.death-penalty-day__toc {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 30px;
+}
+
+.death-penalty-day__toc a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 13px;
+  border: 1px solid rgb(255 255 255 / 22%);
+  border-radius: 999px;
+  color: #fffefa;
+  font-size: 0.88rem;
+  font-weight: 650;
+  text-decoration: none;
+  transition: background-color 160ms ease;
+}
+
+.death-penalty-day__toc a:hover {
+  background: rgb(255 255 255 / 12%);
+}
+
+.death-penalty-day__toc a span {
+  display: grid;
+  width: 22px;
+  height: 22px;
+  place-items: center;
+  border-radius: 50%;
+  background: rgb(232 201 130 / 20%);
+  color: #e8c982;
+  font-size: 0.75rem;
+}
+
+.death-penalty-day__toc a:focus-visible {
+  outline: 3px solid #e8c982;
+  outline-offset: 3px;
+}
+
+.death-penalty-day__sections {
+  display: grid;
+  gap: clamp(28px, 5vw, 54px);
+  margin-top: clamp(32px, 6vw, 64px);
+}
+
+.death-penalty-day__section {
+  scroll-margin-top: 105px;
+}
+
+.death-penalty-day__section-header {
+  max-width: 760px;
+  margin-bottom: 24px;
+}
+
+.death-penalty-day__section-header h2,
+.death-penalty-day__closing h2 {
+  margin: 0;
+  color: var(--color-ink);
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  line-height: 1.12;
+  text-wrap: balance;
+}
+
+.death-penalty-day__section-header .text-content {
+  margin-top: 12px;
+}
+
+.death-penalty-day__section-header .text-content p {
+  color: var(--color-ink-soft);
+}
+
+.death-penalty-day__closing {
+  padding: clamp(28px, 5vw, 54px);
+  border: 1px solid var(--color-border);
+  border-radius: 20px;
+  background: #eae8df;
+}
+
+.death-penalty-day__closing h2 {
+  max-width: 22ch;
+}
+
+.death-penalty-day__closing .text-content {
+  max-width: 72ch;
+  margin-top: 14px;
+}
+
+@media (max-width: 600px) {
+  .death-penalty-day__stats {
+    grid-template-columns: 1fr;
+  }
+
+  .death-penalty-day__toc {
+    display: grid;
+    justify-items: start;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .death-penalty-day__toc a {
+    transition: none;
+  }
+}

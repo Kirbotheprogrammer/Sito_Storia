@@ -1,0 +1,232 @@
+@keyframes modalFadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.94) translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+@keyframes imageSwitch {
+    from {
+        opacity: 0;
+        transform: scale(0.97);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+body:has(.Wrapper-Giant[data-state="active"]) {
+    overflow: hidden;
+}
+
+.ImageTrigger {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    padding: 0;
+    border: 0;
+    border-radius: 10px;
+    background: transparent;
+    cursor: zoom-in;
+}
+
+.ImageTrigger:focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 3px;
+}
+
+.ImagePlaceholder {
+    box-sizing: border-box;
+    display: grid;
+    justify-self: center;
+    justify-items: center;
+    align-content: center;
+    gap: 12px;
+    width: min(100%, 620px);
+    min-height: 220px;
+    aspect-ratio: 16 / 9;
+    margin: 0 auto;
+    padding: clamp(20px, 4vw, 36px);
+    border: 1px dashed var(--color-border);
+    border-radius: var(--radius-card);
+    background:
+        radial-gradient(circle at 20% 20%, rgb(46 107 88 / 8%), transparent 48%),
+        #f3f2ec;
+    color: var(--color-ink-soft);
+    text-align: center;
+    transition: transform 220ms ease, border-color 220ms ease, box-shadow 220ms ease;
+}
+
+.centered-image-section {
+    display: grid;
+    place-items: center;
+    width: 100%;
+    min-height: clamp(22rem, 40vw, 30rem);
+    border-radius: 15px;
+}
+
+.centered-image-section .ImageTrigger,
+.centered-image-section .ImagePlaceholder {
+    width: min(100%, 620px);
+}
+
+.ImagePlaceholder svg {
+    color: var(--color-accent);
+}
+
+.ImagePlaceholder figcaption {
+    max-width: 40ch;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.ImagePlaceholder.ImageContainer {
+    width: min(100%, 450px);
+    min-height: 150px;
+    aspect-ratio: 3 / 1;
+}
+
+.ImagePlaceholder.image-placeholder--portrait,
+.SingleImg-Wrap.image-placeholder--portrait {
+    width: min(100%, 350px);
+    min-height: 300px;
+    aspect-ratio: 3 / 4;
+}
+
+.ImagePlaceholder:hover {
+    transform: translateY(-2px);
+    border-color: var(--color-accent);
+    box-shadow: var(--shadow-card);
+}
+
+.Wrapper-Giant {
+    box-sizing: border-box;
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    z-index: 1000;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: 44px minmax(0, 1fr) auto;
+    gap: 12px;
+    width: min(720px, 92vw);
+    height: min(92vh, 860px);
+    padding: clamp(18px, 5vw, 42px);
+    background-color: #fffefa;
+    background-image: url("@/assets/Border.webp");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    border-radius: 16px;
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.35), 0 0 0 50vmax rgba(0, 0, 0, 0.55);
+    overflow: hidden;
+}
+
+.Wrapper-Giant[data-state="active"] {
+    animation: modalFadeIn 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.Wrapper-Giant[data-state="inactive"] {
+    display: none;
+}
+
+.SingleImg-Wrap {
+    min-height: 0;
+    display: block;
+    border-radius: 15px;
+    overflow: hidden;
+    width: 100%;
+    height: min(55vh, 450px);
+    max-width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.SingleImg-Wrap {
+    transition: filter 0.2s ease, transform 0.2s ease;
+    animation: imageSwitch 0.25s ease-out forwards;
+}
+
+.SingleImg-Wrap:hover {
+    filter: brightness(75%);
+}
+
+.SingleImg-Wrap.ImageContainer {
+    width: min(100%, 450px);
+    height: auto;
+    aspect-ratio: 3 / 1;
+}
+
+.Wrapper-Giant img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+    height: 100%;
+}
+
+.topbar-Image {
+    box-sizing: border-box;
+    width: 36px;
+    height: 36px;
+    justify-self: end;
+    align-self: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    background-color: #f6f7f9;
+    color: #1E3246;
+    font-weight: 700;
+    cursor: pointer;
+    border: 0;
+    font: inherit;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.topbar-Image:hover {
+    background-color: var(--color-accent);
+    color: #fffefa;
+    transform: scale(1.05);
+}
+
+.downbar-Image {
+    text-align: center;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.downbar-Image p {
+    margin: 0;
+}
+
+@media (max-width: 600px) {
+    .Wrapper-Giant {
+        width: 96vw;
+        height: 92vh;
+        padding: 18px;
+    }
+
+    .SingleImg-Wrap {
+        height: min(48vh, 340px);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .Wrapper-Giant,
+    .SingleImg-Wrap,
+    .ImagePlaceholder {
+        animation: none;
+        transition: none;
+    }
+
+    .ImagePlaceholder:hover {
+        transform: none;
+    }
+}
+
+

@@ -1,0 +1,41 @@
+.List {
+  display: grid;
+  gap: 12px;
+}
+
+.ListContent {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ListContent h3,
+.HeaderList h4 {
+  margin: 0;
+}
+
+.ListContainerCs {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ListGrid {
+  display: grid;
+  gap: 6px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: #f3f2ec;
+}
+
+.HeaderList {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ListGrid p {
+  margin: 0;
+}

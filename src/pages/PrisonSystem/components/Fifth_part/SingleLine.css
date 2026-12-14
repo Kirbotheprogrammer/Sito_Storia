@@ -1,0 +1,15 @@
+.BorderLine{
+  display: grid;
+  gap: 6px;
+  padding-left: 18px;
+  text-align: left;
+}
+
+.BorderLine h4,
+.BorderLine p {
+  margin: 0;
+}
+
+.BorderLine h4 {
+  color: var(--color-accent);
+}

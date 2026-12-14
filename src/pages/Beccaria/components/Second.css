@@ -1,0 +1,5 @@
+.chapter-explorer-title {
+  margin: clamp(20px, 4vw, 40px) 0 0;
+  color: var(--color-ink);
+  text-align: center;
+}

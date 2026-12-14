@@ -1,0 +1,9 @@
+.Chapters{
+    display: grid;
+    width: min(100%, 40rem);
+    max-width: 100%;
+    height: fit-content;
+    gap: 24px;
+    padding-top: clamp(20px, 4vw, 40px);
+    justify-self: center;
+}

@@ -1,0 +1,117 @@
+.SecondButton-wrapper {
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+    padding: 8px;
+    border-radius: 14px;
+    border: 2px solid transparent;
+    background-color: var(--color-ink);
+    color: #fffefa;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+    transition: transform 0.2s ease-out, border-color 0.2s ease-out, box-shadow 0.2s ease-out, background-color 0.2s ease-out;
+}
+
+.SecondButton-wrapper:hover {
+    border-color: var(--color-accent);
+    box-shadow: 0 8px 18px rgb(32 42 39 / 12%);
+    transform: translateY(-2px);
+}
+
+.SecondButton-wrapper:focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 3px;
+}
+
+.SecondButton-id {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-self: center;
+    border-radius: 12px;
+    padding: 12px 14px;
+    margin: 12px 6px 12px 14px;
+    flex-shrink: 0;
+    transition: background-color 0.2s ease-out, color 0.2s ease-out;
+}
+
+.SecondButton-id span {
+    padding: 0;
+    margin: 0;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.SecondButton-Content {
+    box-sizing: border-box;
+    display: grid;
+    align-content: center;
+    gap: 4px;
+    justify-self: stretch;
+    min-width: 0;
+    padding: 0;
+    margin: 0;
+    text-align: start;
+}
+
+.SecondButton-title,
+.SecondButton-description {
+    display: block;
+    padding: 4px 8px;
+    line-height: 1.45;
+    transition: color 0.2s ease-out;
+}
+
+.SecondButton-wrapper[data-state="active"] {
+    background-color: var(--color-ink);
+    border-color: var(--color-ink);
+}
+
+.SecondButton-wrapper[data-state="active"]:hover {
+    border-color: #e8c982;
+}
+
+.SecondButton-id[data-state="active"] {
+    background-color: var(--color-accent);
+}
+
+.SecondButton-id[data-state="active"] span {
+    color: #fffefa;
+}
+
+.SecondButton-Content[data-state="active"] {
+    color: #fffefa;
+}
+
+.SecondButton-wrapper[data-state="not-active"] {
+    background-color: #fffefa;
+    border-color: var(--color-border);
+    color: var(--color-ink);
+}
+
+.SecondButton-wrapper[data-state="not-active"]:hover {
+    border-color: var(--color-accent);
+}
+
+.SecondButton-id[data-state="not-active"] {
+    background-color: #eeece4;
+}
+
+.SecondButton-id[data-state="not-active"] span {
+    color: var(--color-accent);
+}
+
+.SecondButton-Content[data-state="not-active"] {
+    color: var(--color-ink-soft);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .SecondButton-wrapper {
+        transition: none;
+    }
+}

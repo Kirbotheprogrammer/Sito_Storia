@@ -1,0 +1,13 @@
+.FooterDiv{
+    display: grid;
+    gap: 8px;
+    padding: 14px 0 14px 20px;
+    text-align: left;
+    color: var(--color-ink-soft);
+}
+
+.FooterDiv-header h3,
+.FooterDiv p {
+    margin: 0;
+    line-height: 1.6;
+}

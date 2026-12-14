@@ -1,0 +1,152 @@
+[hero.eyebrow]
+10 Ottobre • Ricorrenza Internazionale
+
+[hero.title]
+Giornata mondiale contro la pena di morte
+
+[hero.description]
+La Giornata mondiale contro la pena di morte si celebra ogni 10 ottobre, istituita nel 2003 dalla World Coalition Against the Death Penalty (e riconosciuta dall'UE dal 2007) per promuovere l'abolizione universale della pena capitale.
+
+[hero.stat-2003.value]
+2003
+
+[hero.stat-2003.label]
+Istituita dalla World Coalition Against the Death Penalty
+
+[hero.stat-2007.value]
+2007
+
+[hero.stat-2007.label]
+Riconosciuta dall'Unione Europea
+
+[global.eyebrow]
+Scenario internazionale
+
+[global.title]
+Situazione globale della pena capitale
+
+[global.tab-abolition]
+Oltre 2/3 abolizionisti
+
+[global.tab-application]
+Dove resta applicata
+
+[global.abolition.title]
+Abolizione di fatto o per legge
+
+[global.abolition.description]
+Oltre due terzi dei Paesi nel mondo hanno abolito la pena capitale per legge o hanno smesso di applicarla nella pratica.
+
+[global.abolition.metric]
+> 2/3
+
+[global.abolition.metric-label]
+Dei Paesi nel mondo
+
+[global.application.title]
+La pena capitale è ancora applicata
+
+[global.application.description]
+In alcuni Paesi le esecuzioni continuano. Tra quelli citati nel quadro internazionale: Cina, Iran, Arabia Saudita, Stati Uniti e Corea del Nord.
+
+[global.application.metric]
+2025
+
+[global.application.metric-label]
+Ultimo anno considerato nel quadro internazionale
+
+[italy.eyebrow]
+Impegno nazionale e internazionale
+
+[italy.title]
+Il ruolo dell’Italia
+
+[italy.step-1948.date]
+1948
+
+[italy.step-1948.title]
+Abolizione della pena di morte
+
+[italy.step-1948.summary]
+Il primo passo fondamentale
+
+[italy.step-1948.description]
+Con la Costituzione repubblicana, l’Italia sancisce l’abolizione della pena di morte, a tutela della vita e della dignità umana.
+
+[italy.step-1994.date]
+1994
+
+[italy.step-1994.title]
+Abolizione dal codice militare di guerra
+
+[italy.step-1994.summary]
+Estensione dell’abolizione
+
+[italy.step-1994.description]
+La pena di morte viene eliminata anche dal codice penale militare di guerra, completando il superamento della pena capitale nell’ordinamento italiano.
+
+[italy.step-onu.date]
+Iniziative ONU
+
+[italy.step-onu.title]
+Impegno per una moratoria universale
+
+[italy.step-onu.summary]
+Azione internazionale
+
+[italy.step-onu.description]
+L’Italia sostiene nelle sedi delle Nazioni Unite le iniziative per una moratoria universale delle esecuzioni.
+
+[reasons.eyebrow]
+I quattro argomenti fondamentali
+
+[reasons.title]
+Perché abolirla
+
+[reasons.intro]
+Esplora le ragioni per cui la pena capitale è al centro del dibattito sui diritti umani.
+
+[reasons.1.title]
+Irreversibile in caso di errore
+
+[reasons.1.summary]
+Una condanna eseguita non può essere revocata.
+
+[reasons.1.description]
+Se emergono nuove prove o viene riconosciuto un errore giudiziario, non è più possibile rimediare a una condanna capitale già eseguita.
+
+[reasons.2.title]
+Diritto alla vita
+
+[reasons.2.summary]
+La pena capitale mette in discussione un diritto fondamentale.
+
+[reasons.2.description]
+La Dichiarazione Universale dei Diritti Umani riconosce a ogni individuo il diritto alla vita. L’abolizione è una delle tutele centrali della dignità umana.
+
+[reasons.3.title]
+Deterrenza non dimostrata
+
+[reasons.3.summary]
+Non è dimostrato che prevenga i reati più della detenzione.
+
+[reasons.3.description]
+La pena di morte non offre una prova conclusiva di una maggiore efficacia deterrente rispetto alle pene detentive.
+
+[reasons.4.title]
+Disuguaglianze nell’applicazione
+
+[reasons.4.summary]
+Colpisce in modo sproporzionato le persone più vulnerabili.
+
+[reasons.4.description]
+Le condizioni economiche e sociali possono influire sull’accesso alla difesa e sull’esito dei procedimenti, aggravando le disuguaglianze.
+
+[closing.eyebrow]
+10 Ottobre • Abolizione universale
+
+[closing.title]
+Una ricorrenza globale per la difesa del diritto alla vita
+
+[closing.description]
+Ogni 10 ottobre, la Giornata mondiale contro la pena di morte richiama l’attenzione sull’abolizione universale e sul rispetto dei diritti umani.

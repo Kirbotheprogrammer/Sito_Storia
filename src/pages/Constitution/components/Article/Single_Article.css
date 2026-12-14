@@ -1,0 +1,60 @@
+.Comma {
+    display: grid;
+    gap: 14px;
+    width: 100%;
+    padding: 16px 20px;
+    border: 1px solid var(--color-border);
+    border-radius: 14px;
+    background: #fffefa;
+    color: var(--color-ink-soft);
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+    box-shadow: 0 6px 16px rgb(32 42 39 / 6%);
+    transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease;
+}
+
+.Comma-number {
+    color: var(--color-accent);
+    font-size: 0.82rem;
+    font-weight: 750;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.Comma-text {
+    display: block;
+    min-width: 0;
+    white-space: pre-line;
+}
+
+.Comma-text p {
+    margin: 0;
+    line-height: 1.65;
+}
+
+.Comma[data-state="active"] {
+    border-color: var(--color-accent);
+    background-color: var(--color-ink);
+    color: #fffefa;
+}
+
+.Comma[data-state="active"] .Comma-number {
+    color: #e8c982;
+}
+
+.Comma:focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .Comma {
+        transition: none;
+    }
+}
+
+.FixedTitle{
+    display: flex;
+    gap: 25px
+}

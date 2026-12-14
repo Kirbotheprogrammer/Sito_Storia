@@ -1,0 +1,37 @@
+.GraphPart-Wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: clamp(18px, 3vw, 32px);
+}
+
+.DonutDisplayer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: clamp(14px, 2vw, 22px);
+}
+
+.Wrapping-Text {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    gap: clamp(14px, 2vw, 22px);
+    text-align: left;
+}
+
+.wrapping-divider {
+    display: none;
+}
+
+.Base-Wrapper > h1 {
+    text-align: center;
+    text-wrap: balance;
+}
+
+@media (max-width: 640px) {
+    .Wrapping-Text {
+        grid-template-columns: 1fr;
+    }
+}

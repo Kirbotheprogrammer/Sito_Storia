@@ -1,0 +1,138 @@
+.site-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  padding: 14px clamp(16px, 4vw, 56px);
+  background: rgb(250 248 242 / 94%);
+  border-bottom: 1px solid var(--color-border);
+  backdrop-filter: blur(12px);
+}
+
+.site-navigation {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  max-width: 1440px;
+  margin: 0 auto;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+
+.site-navigation__link {
+  flex: 0 0 auto;
+  padding: 10px 15px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  color: var(--color-ink-soft);
+  font-size: 0.94rem;
+  font-weight: 650;
+  text-decoration: none;
+  transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease;
+}
+
+.site-navigation__link:hover {
+  color: var(--color-ink);
+  background: #eeece4;
+}
+
+.site-navigation__link.is-active {
+  color: #fff;
+  background: var(--color-accent);
+}
+
+.site-navigation__link:focus-visible,
+.site-footer a:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 3px;
+}
+
+.site-content {
+  display: grid;
+  flex: 1;
+  align-content: start;
+  justify-items: center;
+  justify-content: center;
+  gap: clamp(36px, 6vw, 70px);
+  width: 100%;
+  padding: clamp(28px, 5vw, 64px) clamp(16px, 4vw, 56px);
+}
+
+.site-footer {
+  padding: 30px clamp(16px, 4vw, 56px);
+  color: #f8f6ef;
+  background: var(--color-ink);
+}
+
+.site-footer__inner {
+  display: flex;
+  justify-content: center;
+  gap: clamp(28px, 8vw, 100px);
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.site-footer__group {
+  min-width: 0;
+}
+
+.site-footer__heading {
+  margin: 0 0 10px;
+  color: #e8c982;
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 750;
+  letter-spacing: 0.12em;
+}
+
+.site-footer ul {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-footer li {
+  line-height: 1.5;
+}
+
+.site-footer a {
+  color: inherit;
+  text-decoration-color: rgb(255 255 255 / 45%);
+  text-underline-offset: 3px;
+}
+
+.site-footer a:hover {
+  color: #e8c982;
+}
+
+@media (max-width: 640px) {
+  .site-header {
+    padding: 10px 12px;
+  }
+
+  .site-navigation {
+    justify-content: flex-start;
+  }
+
+  .site-content {
+    padding: 28px 16px;
+  }
+
+  .site-footer__inner {
+    flex-direction: column;
+    gap: 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-navigation__link {
+    transition: none;
+  }
+}

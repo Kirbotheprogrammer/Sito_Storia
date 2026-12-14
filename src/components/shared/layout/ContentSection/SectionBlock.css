@@ -1,0 +1,28 @@
+.content-section {
+  display: grid;
+  gap: 16px;
+  width: 100%;
+  padding: clamp(20px, 3vw, 32px);
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  background: #fffefa;
+  box-shadow: 0 8px 24px rgb(32 42 39 / 5%);
+  text-align: left;
+  transition: border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.content-section:hover {
+  border-color: rgb(56 89 78 / 30%);
+  box-shadow: var(--shadow-card);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .content-section {
+    transition: none;
+  }
+}
+
+.content-section > .text-content,
+.content-section > p {
+  max-width: 72ch;
+}

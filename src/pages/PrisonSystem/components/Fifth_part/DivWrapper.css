@@ -1,0 +1,18 @@
+.DataDivWrapper {
+  display: grid;
+  gap: 10px;
+  padding: clamp(18px, 3vw, 28px);
+  border-radius: 14px;
+  background: linear-gradient(135deg, var(--color-ink), var(--color-accent));
+  color: #fffefa;
+}
+
+.DataDivWrapper h2,
+.DataDivWrapper p {
+  margin: 0;
+}
+
+.DataDivWrapper h2 {
+  color: #e8c982;
+}
+

@@ -1,0 +1,46 @@
+.Chapter-Wrapper ul {
+    padding: 0 28px 24px;
+    margin: 0;
+    line-height: 1.65;
+}
+
+
+#Important {
+    display: flex;
+    align-items: stretch;
+    gap: 18px;
+    background-color: #f0efe9;
+    border: 1px solid var(--color-border);
+    padding: 18px 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+}
+
+
+#Important hr {
+    flex-shrink: 0;
+    width: 4px;
+    height: auto;
+    margin: 0;
+    border: none;
+    border-radius: 999px;
+    background-color: var(--color-accent);
+}
+
+
+#Important p {
+    margin: 0;
+    line-height: 1.6;
+    color: var(--color-ink);
+}
+
+@media (max-width: 600px) {
+    #Important {
+        padding: 14px 16px;
+        gap: 14px;
+    }
+
+    .Chapter-Wrapper ul {
+        padding: 0 20px 20px 24px;
+    }
+}

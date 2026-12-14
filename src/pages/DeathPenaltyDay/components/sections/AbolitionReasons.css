@@ -1,0 +1,93 @@
+.abolition-reasons {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.reason-card {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  background: #fffefa;
+  transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.reason-card.is-open {
+  border-color: #b6c1b6;
+  box-shadow: 0 8px 20px rgb(32 42 39 / 6%);
+}
+
+.reason-card__image {
+  overflow: hidden;
+}
+
+.reason-card__image .ImageTrigger {
+  width: 100%;
+  border-radius: 0;
+}
+
+.reason-card__image .SingleImg-Wrap {
+  width: 100%;
+  height: clamp(150px, 20vw, 220px);
+  border-radius: 0;
+}
+
+.reason-card__toggle {
+  display: grid;
+  width: 100%;
+  gap: 12px;
+  padding: 20px;
+  border: 0;
+  background: transparent;
+  color: var(--color-ink);
+  text-align: left;
+  cursor: pointer;
+}
+
+.reason-card__toggle:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: -3px;
+}
+
+.reason-card__topline {
+  display: flex;
+  justify-content: space-between;
+  color: var(--color-accent);
+  font-size: 0.75rem;
+  font-weight: 750;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.reason-card__topline span:last-child {
+  font-size: 1.1rem;
+  line-height: 1;
+}
+
+.reason-card__toggle strong {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.15rem, 2.3vw, 1.45rem);
+  line-height: 1.25;
+}
+
+.reason-card__summary {
+  color: var(--color-ink-soft);
+  line-height: 1.5;
+}
+
+.reason-card__details {
+  padding: 0 20px 20px;
+  color: var(--color-ink-soft);
+  line-height: 1.65;
+}
+
+.reason-card__details p {
+  margin: 0;
+}
+
+@media (max-width: 640px) {
+  .abolition-reasons {
+    grid-template-columns: 1fr;
+  }
+}

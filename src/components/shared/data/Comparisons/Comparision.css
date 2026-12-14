@@ -1,0 +1,157 @@
+.ComparisionData{
+    display: grid;
+    width: 100%;
+    min-width: 0;
+    gap: clamp(24px, 4vw, 36px);
+}
+
+.ComparisionHeader{
+    display: grid;
+    align-items: center;
+    padding: clamp(20px, 3vw, 32px);
+    text-align: left;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(24px, 4vw, 40px);
+}
+
+.ComparisionButtons{
+    display: grid;
+    justify-content: center;
+    grid-template-columns: repeat(auto-fit, minmax(7rem, 1fr));
+    justify-self: center;
+    width: 100%;
+    gap: clamp(12px, 1.8vw, 20px);
+}
+
+.ComparisionButtons button{
+    min-height: 42px;
+    margin: 0;
+    padding: 11px 16px;
+    border-radius: 999px;
+    background-color: #fffefa;
+    color: var(--color-ink-soft);
+    border: 1px solid var(--color-border);
+    font: inherit;
+    cursor: pointer;
+    transition: background-color 160ms ease, color 160ms ease;
+}
+
+.ComparisionButtons button:hover{
+cursor: pointer;
+}
+
+.ComparisionButtons button.active{
+    background-color: var(--color-accent);
+    color: white;
+}
+
+.ComparisionButtons button:focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 2px;
+}
+
+.ComparisionHeaderTitle{
+    display: flex;
+    gap: 5px
+}
+
+.Votes{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    min-width: 0;
+    width: 100%;
+    gap: clamp(24px, 4vw, 40px)
+}
+
+.VoteSection{
+    display: grid;
+    flex: 1 1 17rem;
+    min-width: min(100%, 17rem);
+    max-width: 100%;
+    border-radius: 12px;
+    text-align: left;
+    padding: 28px;
+    justify-content: left;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.ActualVote{
+    display: flex;
+    justify-content: end;
+    align-self: center;
+    size: 2px;
+}
+
+.ActualVote svg{
+    height: 40px;
+    width: fit-content;
+    border-radius: 100%;
+    padding: 10px;
+}
+
+.vote-icon--positive {
+    background-color: rgb(5 150 105 / 0.15);
+}
+
+.vote-icon--negative {
+    background-color: rgb(225 29 72 / 0.15);
+}
+
+.vote-icon--other {
+    background-color: rgb(245 158 11 / 0.15);
+}
+
+.VoteSection#favorevoli{
+    border: 2px solid rgb(4 120 87);
+    color: rgb(4 120 87);
+}
+
+.VoteSection#contrari{
+    border: 2px solid rgb(190 18 60);
+    color: rgb(190 18 60);
+
+}
+
+#astenuti{
+    border: 1px solid rgb(253 230 138);
+    color: rgb(245 158 11);
+}
+
+.ComparisionDiv{
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    border-radius: 12px;
+    border: 1px solid rgb(186 230 253 / 0.8);
+    padding: 15px;
+    gap: 15px
+}
+
+.TitleDivComparision{
+    display: flex;
+    flex-wrap: wrap;
+    min-width: 0;
+    gap: 15px;
+}
+
+@media (max-width: 700px) {
+    .ComparisionHeader {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .VoteSection {
+        grid-template-columns: 1fr;
+    }
+
+    .ActualVote {
+        justify-content: flex-start;
+    }
+}
+
+.TitleDivComparision p{
+    margin: 0;
+}

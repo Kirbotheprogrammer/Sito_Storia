@@ -1,0 +1,120 @@
+.page-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(15rem, 0.75fr);
+  align-items: center;
+  gap: clamp(24px, 5vw, 64px);
+  width: min(100%, 76rem);
+  margin: 0 auto;
+  padding: clamp(28px, 6vw, 76px);
+  overflow: hidden;
+  border-radius: 24px;
+  background:
+    radial-gradient(ellipse at 92% 10%, rgb(232 201 130 / 20%), transparent 34%),
+    linear-gradient(135deg, #203b34, #294d42);
+  color: #fffefa;
+}
+
+.page-hero__copy {
+  display: grid;
+  align-content: center;
+  justify-items: start;
+  gap: clamp(16px, 2vw, 24px);
+  min-width: 0;
+}
+
+.page-hero__eyebrow {
+  margin: 0;
+  color: #e8c982;
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 750;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.page-hero__title {
+  max-width: 18ch;
+  margin: 0;
+  color: #fffefa;
+  font-size: clamp(2.2rem, 5.5vw, 4.5rem);
+  line-height: 1.04;
+  text-wrap: balance;
+}
+
+.page-hero__description {
+  max-width: 68ch;
+  color: rgb(255 254 250 / 84%);
+  font-size: clamp(1rem, 1.45vw, 1.15rem);
+  line-height: 1.85;
+}
+
+.page-hero__description strong {
+  color: #fffefa;
+}
+
+.page-hero__media {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+}
+
+.page-hero__media .ImageTrigger {
+  height: 100%;
+  border-radius: 18px;
+}
+
+.page-hero__image,
+.ImagePlaceholder.page-hero__image {
+  width: 100%;
+  min-height: 300px;
+  max-height: 440px;
+  aspect-ratio: 4 / 5;
+  border-radius: 18px;
+  object-fit: cover;
+}
+
+.page-hero__details {
+  display: grid;
+  gap: 20px;
+  width: 100%;
+}
+
+.page-hero__details .death-penalty-day__stats {
+  margin-top: 0;
+}
+
+.page-hero__details .death-penalty-day__toc {
+  margin-top: 0;
+}
+
+@media (max-width: 760px) {
+  .page-hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+    padding: clamp(24px, 6vw, 42px);
+    border-radius: 18px;
+  }
+
+  .page-hero__title {
+    max-width: 24ch;
+  }
+
+  .page-hero__media {
+    width: 100%;
+  }
+
+  .page-hero__image,
+  .ImagePlaceholder.page-hero__image {
+    width: min(100%, 560px);
+    min-height: 0;
+    max-height: 360px;
+    aspect-ratio: 16 / 9;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-hero__media .ImageTrigger {
+    transition: none;
+  }
+}
