@@ -8,7 +8,10 @@ import Third from "@/pages/Amnesty/components/Second/third"
 import TagContainer from "@/components/shared/text/TagsContainer/TagsContainer"
 import Image from "@/components/shared/media/Image/Image"
 import "@/components/shared/text/TagsContainer/Container.css"
-           
+import "@/pages/Amnesty/components/SixthPart.css"
+import amne from "../../../assets/amnestyedcivica.jpg"          
+     
+
 
 interface SezioneTag {
     Title: string;
@@ -26,7 +29,7 @@ const ICON_CARDS : SezioneTag[] = [
     },
     {
         Title: "E lotta contro",
-        TagData: ["Tortura", "Pena di morte", "Violenze di genere"],
+        TagData: ["Tortura", "Pena di morte", "Violenze di genere", "Discriminazioni"],
          Icon: <Icon name="check" />,
 
     }
@@ -38,7 +41,10 @@ export default function SixthPart(){
         <section className="Articles">
         
         <FirstPartDiv Title="Amnesty International">Si tratta di un’organizzazione non governativa internazionale (ONG), e di un movimento globale fondato sull’adesione volontaria, impegnato nella promozione e nella difesa dei diritti umani in tutto il mondo.</FirstPartDiv>
-        <Image alt="Immagine da aggiungere: attività di Amnesty International per i diritti umani" />
+        <Image 
+        img={amne}
+        alt="Attività di Amnesty International per i diritti umani"
+        className="amnesty-intro-image" />
         <First />
         
         

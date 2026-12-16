@@ -8,20 +8,12 @@ interface TagContainerProps{
 
 
 function fillTag({Tags, Icon}:TagContainerProps){
-    return(
-        <>    {Tags.map((value => {
-        return(
-            <>
-            <div className="SingleTag">
-                {Icon}
-                <p>{value}</p>
-            </div>
-            </>
-        );
-        }
-    ))}
-    </>
-    );
+    return Tags.map(value => (
+        <div className="SingleTag" key={value}>
+            {Icon}
+            <p>{value}</p>
+        </div>
+    ));
 }
 
 export default function TagContainer({Tags, Icon}: TagContainerProps){

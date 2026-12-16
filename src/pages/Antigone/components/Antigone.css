@@ -22,6 +22,10 @@
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
 }
 
+.FirstSection .SingleImg-Wrap.image-placeholder--portrait {
+    object-fit: contain;
+}
+
 .CardContainerAntigone{
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));

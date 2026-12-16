@@ -4,13 +4,17 @@ import NewPart from '@/pages/Beccaria/components/NewPart'
 import '@/pages/Beccaria/components/Second.css'
 import SectionHeader from '@/components/shared/layout/SectionHeader/SectionHeader'
 import Image from '@/components/shared/media/Image/Image'
+import cesbec2 from "../../assets/ilpensieroilluminato.avif"
 function Second() {
+  
 
   return (
     <>
     <section className='Articles'>
     <First_Half />
-    <Image alt="Immagine da aggiungere: Cesare Beccaria e l’Illuminismo italiano" />
+    <Image 
+    img={cesbec2}
+    alt="Immagine da aggiungere: Cesare Beccaria e l’Illuminismo italiano" />
     </section>
     <SectionHeader
       className="chapter-explorer-title"

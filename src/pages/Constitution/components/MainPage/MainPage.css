@@ -5,3 +5,14 @@
     justify-content: center;
     justify-self: center;
 }
+
+.SingleImg-Wrap.constitution-articles-image {
+    width: min(100%, 1033px);
+    height: auto;
+    min-height: 0;
+    max-height: none;
+    aspect-ratio: auto;
+    margin-inline: auto;
+    object-fit: contain;
+    border-radius: 10px;
+}

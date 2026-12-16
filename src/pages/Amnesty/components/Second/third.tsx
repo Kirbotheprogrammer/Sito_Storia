@@ -7,6 +7,11 @@ import Footer from "@/components/shared/layout/Footer/Footer";
 import List from "@/components/shared/data/List/List";
 import Image from "@/components/shared/media/Image/Image";
 import { TextContent } from "@/components/shared/text/TextContent/TextContent";
+import ricerca from "../../../../assets/ricerca.jpg";
+import mobilitazione from "../../../../assets/mobilitazione.jpg";
+import prigionieri from "../../../../assets/prigionieri.png";
+
+
 interface SezioneItem {
   id: number;
   numeroLabel: string;
@@ -18,6 +23,7 @@ interface SezioneItem {
   Title: string;
   descrizione: string;
   Icon?: ReactNode,
+  Img?: string
 }
 
 interface SezioneCards {
@@ -49,37 +55,43 @@ const SEZIONI_DATA: SezioneItem[] = [
   {
     id: 1,
     numeroLabel: "01",
-    title: "Il ruolo dell'Italia e i diritti umani",
-    tags: ["18 Dicembre 2007 • Risoluzione 62/149"],
-    footerText: "Il 18 dicembre 2007 venne approvata la risoluzione 62/149, con 104 voti favorevoli, 54 contrari e 29 astensioni. Anche l'Italia sostenne questa iniziativa, chiedendo agli Stati di sospendere le esecuzioni.",
+    title: "Ricerca sul campo",
+    tags: ["Primo fronte"],
+    footerText: "Dei ricercatori indipendenti indagano e documentano le violazioni dei diritti umani attraverso prove e testimonianze dirette, pubblicando rapporti dettagliati.",
     footerColor: "var(--color-accent)",
     Title: "Punti principali",
     listData: [
-        "Approvazione ufficiale della Risoluzione 62/149 il 18 dicembre 2007.", "Esito del voto: 104 favorevoli, 54 contrari e 29 astensioni.", "Sostegno diretto dell'Italia per chiedere agli Stati la sospensione delle esecuzioni."
+        "Indagini condotte da ricercatori indipendenti.", "Raccolta di prove e testimonianze dirette.", "Pubblicazione di rapporti dettagliati sulle violazioni documentate."
     ],
-    descrizione: "L'approvazione all'Assemblea Generale delle Nazioni Unite rappresentò un passaggio storico perché portò la questione della pena capitale sul piano universale dei diritti umani. L'Italia, insieme ai partner europei e a una coalizione interregionale, svolse un ruolo diplomatico di primo piano per ottenere la maggioranza dei voti.",
+    descrizione: "",
+    Img: ricerca
+
   },
   {
     id: 2,
     numeroLabel: "02",
-    title: "Diritto alla vita ed errori giudiziari",
-    tags: ["Obiettivo Umanitario"],
-    footerText: "L'obiettivo principale era tutelare il diritto alla vita e la dignità umana, evitando soprattutto errori giudiziari che potrebbero portare alla morte di persone innocenti.",
+    title: "Mobilitazione e pressione",
+    tags: ["Secondo fronte"],
+    footerText: "Attraverso petizioni, raccolta firme, campagne mediatiche e educazione nelle scuole, l’organizzazione sensibilizza l’opinione pubblica e fa pressione su governi e istituzioni internazionali affinché cambino leggi ingiuste e fermino gli abusi.",
     footerColor: "var(--color-accent)",
-    listData: ["Tutela primaria del diritto fondamentale alla vita e della dignità umana.", "Prevenzione del rischio irreversibile di giustiziare persone innocenti.", "Riconoscimento della fallibilità di ogni sistema giudiziario umano."],
+    listData: ["Petizioni, raccolta firme, campagne mediatiche ed educazione nelle scuole.", "Sensibilizzazione dell’opinione pubblica.", "Pressione su governi e istituzioni internazionali per cambiare leggi ingiuste e fermare gli abusi."],
     Title: "Punti principali",
-    descrizione: "A differenza di qualsiasi altra sanzione detentiva, la pena di morte è irreversibile: se dopo un processo emerge una prova nuova o un errore giudiziario, non è più possibile rimediare. Per questo le Nazioni Unite hanno posto la salvaguardia della vita e della dignità della persona al centro della moratoria.",
+    descrizione: "",
+    Img: mobilitazione
+
   },
   {
     id: 3,
     numeroLabel: "03",
-    title: "Riduzione dell'uso e processi giusti",
-    tags: ["Garanzie Legali"],
-    footerText: "L'ONU invitava inoltre i governi a ridurre l'utilizzo della pena capitale e a garantire processi giusti.",
+    title: "Tutela dei prigionieri di coscienza",
+    tags: ["Terzo fronte"],
+    footerText: "Si batte per la liberazione immediata di chiunque sia incarcerato ingiustamente per le proprie idee o caratteristiche personali, purché non abbia fatto ricorso né istigato alla violenza.",
     footerColor: "var(--color-accent)",
-    listData: ["Progressiva riduzione dei reati per cui è prevista la pena capitale.", "Garanzia di processi equi, trasparenti e con pieno diritto alla difesa.", "Rispetto degli standard internazionali sui diritti civili e politici."],
+    listData: ["Richiesta di liberazione immediata per chi è incarcerato ingiustamente.", "Tutela legata alle proprie idee o caratteristiche personali.", "Condizione essenziale: non aver fatto ricorso né istigato alla violenza."],
     Title: "Punti principali",
-    descrizione: "In attesa della completa abolizione, la risoluzione sollecitava gli Stati mantenitori a restringere al massimo l’applicazione della pena capitale, rispettando scrupolosamente il diritto alla difesa, l’imparzialità dei tribunali e tutte le garanzie del giusto processo.",
+    descrizione: "",
+    Img: prigionieri
+
   },
 
 ];
@@ -120,8 +132,9 @@ export default function Second() {
                 <TextContent content={sezione.descrizione} className="SectionDescription" />
               </div>
               <Image
-                alt={`Immagine da aggiungere: ${sezione.title}`}
-                className="image-placeholder--portrait"
+                img={sezione.Img}
+                alt={`${sezione.title}`}
+                className="amnesty-content-image"
               />
             </div>
             <List data={sezione.listData} Title={sezione.Title} />

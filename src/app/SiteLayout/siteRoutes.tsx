@@ -16,6 +16,9 @@ import unImage from '@/assets/Dichiarazione.jpg'
 import amnestyImage from '@/assets/Theforgottenprisoners.jpg'
 import deathPenaltyImage from '@/assets/Condanna a morte.jpg'
 import antigoneImage from '@/assets/Ilprocessogiusto.jpg'
+import giulio from "../../assets/giulio.jpg"
+import cesbec from "../../assets/beccary.jpg"
+
 
 interface PageHeroContent {
   eyebrow: string
@@ -53,7 +56,8 @@ export const siteRoutes: SiteRoute[] = [
       eyebrow: 'Pensiero illuminista',
       title: 'Cesare Beccaria e la riforma della giustizia',
       description: 'Le idee che hanno messo in discussione tortura, pena di morte e arbitrarietà del sistema penale.',
-      imageAlt: 'Spazio per un’immagine dedicata a Cesare Beccaria',
+      image: cesbec,
+      imageAlt: 'Immagine dedicata a Cesare Beccaria',
     },
   },
   {
@@ -136,7 +140,8 @@ export const siteRoutes: SiteRoute[] = [
       eyebrow: 'Verità e giustizia',
       title: 'Il caso Giulio Regeni',
       description: 'Una vicenda che richiama il valore dei diritti umani, della verità e della responsabilità delle istituzioni.',
-      imageAlt: 'Spazio per un’immagine dedicata a Giulio Regeni',
+      image: giulio,
+      imageAlt: 'Immagine dedicata a Giulio Regeni',
     },
   },
   {

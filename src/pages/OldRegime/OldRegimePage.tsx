@@ -14,6 +14,7 @@ import SpanArticles from "@/components/shared/layout/ArticleSection/ArticleSecti
 import Seventh from "@/pages/OldRegime/components/Seventh/Seventh"
 import { TextContent } from '@/components/shared/text/TextContent/TextContent'
 import Image from '@/components/shared/media/Image/Image'
+import img from "../../assets/Nobiltàspadaetoga.png"
 
 function First(){
 return(
@@ -24,7 +25,9 @@ return(
         <div className="FirstBeginWrapper">
         <TextContent content={first} />
         </div>
-        <Image alt="Immagine da aggiungere: i tribunali e la giustizia nell’Antico Regime" />
+        <Image 
+        img={img}
+        alt="I tribunali e la giustizia nell’Antico Regime: Nobiltà di spada e di toga." />
     </FirstPartDiv>
     <div className="FirstSecondWrapper">
     

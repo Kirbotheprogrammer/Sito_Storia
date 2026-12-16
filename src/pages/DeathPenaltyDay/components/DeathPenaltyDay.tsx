@@ -8,6 +8,8 @@ import ItalyTimeline from '@/pages/DeathPenaltyDay/components/sections/ItalyTime
 import '@/pages/DeathPenaltyDay/components/DeathPenaltyDay.css'
 import PageHero from '@/app/SiteLayout/PageHero'
 import Image from '@/components/shared/media/Image/Image'
+import worldDayImage from '@/assets/PENADIMORTE.jpg'
+import giornmond from "../../../assets/Giornata-ONU_pena-di-morte_ITA.png"
 
 const heroStats = [
   {
@@ -34,7 +36,8 @@ function DeathPenaltyDay() {
         eyebrow={getTextField(content, 'hero.eyebrow')}
         title={getTextField(content, 'hero.title')}
         description={getTextField(content, 'hero.description')}
-        imageAlt="Spazio per un’immagine della giornata mondiale contro la pena di morte"
+        image={giornmond}
+        imageAlt="Immagine della giornata mondiale contro la pena di morte"
       >
           <div className="death-penalty-day__stats">
             {heroStats.map(({ value, label }) => (
@@ -57,7 +60,11 @@ function DeathPenaltyDay() {
 
       <div className="death-penalty-day__sections">
         <GlobalSituation />
-        <Image alt="Immagine da aggiungere: abolizione della pena di morte nel mondo" />
+        <Image
+          img={worldDayImage}
+          alt="Manifesto di Amnesty International contro la pena di morte"
+          className="death-penalty-day__world-image"
+        />
         <ItalyTimeline />
         <AbolitionReasons />
 

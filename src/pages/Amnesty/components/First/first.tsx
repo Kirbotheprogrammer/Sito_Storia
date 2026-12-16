@@ -1,7 +1,6 @@
 import Image from "@/components/shared/media/Image/Image"
 import "@/pages/Amnesty/components/First/first.css"
 import TagContainer from "@/components/shared/text/TagsContainer/TagsContainer"
-import { ReactNode } from "react";
 import img1 from "@/assets/Theforgottenprisoners.jpg"
 import img2 from "@/assets/Rispettoedignità.jpg"
 

@@ -162,9 +162,12 @@ body:has(.Wrapper-Giant[data-state="active"]) {
 }
 
 .Wrapper-Giant img {
+    grid-row: 2;
+    width: 100%;
     max-width: 100%;
+    min-height: 0;
     max-height: 100%;
-    object-fit: cover;
+    object-fit: contain;
     border-radius: 12px;
     height: 100%;
 }
@@ -195,6 +198,9 @@ body:has(.Wrapper-Giant[data-state="active"]) {
 }
 
 .downbar-Image {
+    grid-row: 3;
+    padding-top: 8px;
+    color: var(--color-ink);
     text-align: center;
     font-size: 1rem;
     line-height: 1.6;

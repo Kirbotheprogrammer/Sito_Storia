@@ -16,6 +16,8 @@ import Footer from "@/components/shared/layout/Footer/Footer"
 import { TextContent } from '@/components/shared/text/TextContent/TextContent'
 import SectionHeader from '@/components/shared/layout/SectionHeader/SectionHeader'
 import Image from '@/components/shared/media/Image/Image'
+import notodp from "../../assets/notodp.png"
+
 function Seventh_Real(){
 return(
 <>
@@ -38,7 +40,10 @@ return(
 <div className="WorldMapWrapper">
     <SeventhPart />
 </div>
-<Image alt="Immagine da aggiungere: abolizione della pena di morte nel mondo" />
+<Image
+img={notodp}
+alt="Abolizione della pena di morte nel mondo"
+className="death-penalty-world-image" />
 </div>
 
     <section className="SeventhDataGrid">

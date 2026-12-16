@@ -13,6 +13,10 @@ import FirstPartDiv from "@/components/shared/layout/ContentSection/SectionBlock
 import SpanArticles from "@/components/shared/layout/ArticleSection/ArticleSection"
 import Image from "@/components/shared/media/Image/Image"
 import { TextContent } from "@/components/shared/text/TextContent/TextContent"
+import italiadiritti from "../../../assets/Italiadiritti.jpg"
+import ridusoprogius from "../../../assets/Ilprocessogiusto.jpg"
+import ergiudi from "../../../assets/Giudizio.jpg"
+import valpolobb from "../../../assets/libertapolitica.jpeg"
 
 interface SezioneItem {
   id: number;
@@ -25,6 +29,7 @@ interface SezioneItem {
   Title: string;
   descrizione: string;
   Icon?: ReactNode,
+  img?: string
 }
 
 interface SezioneCards {
@@ -65,6 +70,7 @@ const SEZIONI_DATA: SezioneItem[] = [
         "Approvazione ufficiale della Risoluzione 62/149 il 18 dicembre 2007.", "Esito del voto: 104 favorevoli, 54 contrari e 29 astensioni.", "Sostegno diretto dell'Italia per chiedere agli Stati la sospensione delle esecuzioni."
     ],
     descrizione: "L'approvazione all'Assemblea Generale delle Nazioni Unite rappresentò un passaggio storico perché portò la questione della pena capitale sul piano universale dei diritti umani. L'Italia, insieme ai partner europei e a una coalizione interregionale, svolse un ruolo diplomatico di primo piano per ottenere la maggioranza dei voti.",
+    img: italiadiritti
   },
   {
     id: 2,
@@ -76,6 +82,7 @@ const SEZIONI_DATA: SezioneItem[] = [
     listData: ["Tutela primaria del diritto fondamentale alla vita e della dignità umana.", "Prevenzione del rischio irreversibile di giustiziare persone innocenti.", "Riconoscimento della fallibilità di ogni sistema giudiziario umano."],
     Title: "Concetti chiave da ricordare",
     descrizione: "A differenza di qualsiasi altra sanzione detentiva, la pena di morte è irreversibile: se dopo un processo emerge una prova nuova o un errore giudiziario, non è più possibile rimediare. Per questo le Nazioni Unite hanno posto la salvaguardia della vita e della dignità della persona al centro della moratoria.",
+    img: ergiudi
   },
   {
     id: 3,
@@ -87,6 +94,7 @@ const SEZIONI_DATA: SezioneItem[] = [
     listData: ["Progressiva riduzione dei reati per cui è prevista la pena capitale.", "Garanzia di processi equi, trasparenti e con pieno diritto alla difesa.", "Rispetto degli standard internazionali sui diritti civili e politici."],
     Title: "Concetti chiave da ricordare",
     descrizione: "In attesa della completa abolizione, la risoluzione sollecitava gli Stati mantenitori a restringere al massimo l’applicazione della pena capitale, rispettando scrupolosamente il diritto alla difesa, l’imparzialità dei tribunali e tutte le garanzie del giusto processo.",
+    img: ridusoprogius
   },
   {
     id: 4,
@@ -98,6 +106,7 @@ const SEZIONI_DATA: SezioneItem[] = [
     listData: ["Nessun obbligo giuridico immediato di cancellare la pena capitale dai codici.", "Forte invito politico e morale riconosciuto dalla comunità internazionale.", "Risposte diverse nel mondo: alcuni Stati proseguirono, altri avviarono il percorso abolizionista."],
     Title: "Concetti chiave da ricordare",
     descrizione: "Le risoluzioni dell’Assemblea Generale ONU non sono giuridicamente vincolanti come i trattati, ma esercitano una forte pressione morale e diplomatica. Proprio questa gradualità ha permesso a diversi Paesi di fermare le esecuzioni nella pratica e avviare riforme legislative.",
+    img: valpolobb
   },
 ];
 
@@ -105,7 +114,7 @@ export default function First() {
   const [active, setActive] = useState<number>(1);
 
   return (
-    <section className="FirstSection">
+    <section className="FirstSection moratorium-resolution-section">
       <div className="ButtonsContainers">
         {SEZIONI_DATA.map((sezione) => (
           <SecondButton
@@ -137,8 +146,9 @@ export default function First() {
                 <List data={sezione.listData} Title={sezione.Title} />
               </div>
               <Image
-                alt={`Immagine da aggiungere: ${sezione.title}`}
-                className="image-placeholder--portrait"
+                img={sezione.img}
+                alt={` ${sezione.title}`}
+                className="moratorium-resolution-image"
               />
             </div>
           </DirButtonSqc>

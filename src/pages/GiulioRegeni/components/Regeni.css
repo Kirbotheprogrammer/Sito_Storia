@@ -42,6 +42,11 @@
     gap: clamp(24px, 4vw, 42px);
 }
 
+.HeaderRegeni .SqcWrapper .ImageContainer {
+    aspect-ratio: 8 / 3;
+    object-position: center 70%;
+}
+
 .LilCards-Container {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));

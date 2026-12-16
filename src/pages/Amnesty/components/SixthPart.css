@@ -1,0 +1,17 @@
+.Articles .amnesty-intro-image {
+    width: min(100%, 320px);
+    height: auto;
+    max-height: min(55vh, 450px);
+    margin-inline: auto;
+    object-fit: contain;
+}
+
+.Articles .amnesty-content-image {
+    width: min(100%, 350px);
+    height: auto;
+    min-height: 0;
+    aspect-ratio: auto;
+    margin-inline: auto;
+    object-fit: contain;
+    border-radius: 10px;
+}

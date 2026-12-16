@@ -5,6 +5,9 @@ import List from "@/components/shared/data/List/List";
 import Image from "@/components/shared/media/Image/Image";
 import { TextContent } from "@/components/shared/text/TextContent/TextContent";
 import '@/pages/Antigone/components/Antigone.css'
+import conddetenz from "../../../assets/Grafico.png"
+import minordetenz from "../../../assets/carcere-minorile-torino.jpg"
+import europdetenz from "../../../assets/europaobs.png"
 
 interface SezioneItem {
   id: number;
@@ -32,71 +35,60 @@ const SEZIONI_DATA: SezioneItem[] = [
   {
     id: 1,
     numeroLabel: "01",
-    title: "Il ruolo dell'Italia e i diritti umani",
-    tags: ["18 Dicembre 2007 • Risoluzione 62/149"],
+    title: "Osservatorio sulle condizioni di detenzione in Italia",
+    tags: ["Dal 1998 • Circa 80 osservatori volontari"],
     footerText:
-      "Il 18 dicembre 2007 venne approvata la risoluzione 62/149, con 104 voti favorevoli, 54 contrari e 29 astensioni. Anche l'Italia sostenne questa iniziativa, chiedendo agli Stati di sospendere le esecuzioni.",
+      "",
     footerColor: "blue",
-    Title: "Concetti chiave da ricordare",
+    Title: "",
     listData: [
-      "Approvazione ufficiale della Risoluzione 62/149 il 18 dicembre 2007.",
-      "Esito del voto: 104 favorevoli, 54 contrari e 29 astensioni.",
-      "Sostegno diretto dell'Italia per chiedere agli Stati la sospensione delle esecuzioni.",
+      "Redazione e aggiornamento pubblico sul sito dell’Associazione di relazioni sui singoli istituti.",
+      "Realizzazione di video e gallerie fotografiche relative alle varie carceri.",
+      "Pubblicazione di rapporti annuali basati sulle constatazioni dirette degli osservatori.",
+      "Nel maggio 2025 ha documentato un tasso di sovraffollamento reale del 133% nelle carceri.",
     ],
     descrizione:
-      "L'approvazione all'Assemblea Generale delle Nazioni Unite rappresentò un passaggio storico perché portò la questione della pena capitale sul piano universale dei diritti umani. L'Italia, insieme ai partner europei e a una coalizione interregionale, svolse un ruolo diplomatico di primo piano per ottenere la maggioranza dei voti.",
+      "Nato nel 1998, coinvolge circa 80 osservatori volontari autorizzati dal Ministero della Giustizia su base regionale e nazionale a visitare gli istituti penitenziari italiani per adulti, anche con l’utilizzo di videocamere.",
+    img: conddetenz,
     },
   {
     id: 2,
     numeroLabel: "02",
-    title: "Diritto alla vita ed errori giudiziari",
-    tags: ["Obiettivo Umanitario"],
+    title: "Osservatorio sugli istituti penali per minorenni",
+    tags: ["Dal 2008 • 17 istituti penali per minorenni"],
     footerText:
-      "L'obiettivo principale era tutelare il diritto alla vita e la dignità umana, evitando soprattutto errori giudiziari che potrebbero portare alla morte di persone innocenti.",
+      "",
     footerColor: "blue",
     listData: [
-      "Tutela primaria del diritto fondamentale alla vita e della dignità umana.",
-      "Prevenzione del rischio irreversibile di giustiziare persone innocenti.",
-      "Riconoscimento della fallibilità di ogni sistema giudiziario umano.",
+      "Visite dirette autorizzate nei 17 istituti penali per minorenni sul territorio nazionale.",
+      "Documentazione anche tramite videocamere delle condizioni detentive dei minori.",
+      "Rapporti periodici considerati di grande rilievo dai giudici minorili, che hanno periodicamente invitato a presentarne i contenuti ai propri consociati.",
     ],
-    Title: "Concetti chiave da ricordare",
+    Title: "",
     descrizione:
-      "A differenza di qualsiasi altra sanzione detentiva, la pena di morte è irreversibile: se dopo un processo emerge una prova nuova o un errore giudiziario, non è più possibile rimediare. Per questo le Nazioni Unite hanno posto la salvaguardia della vita e della dignità della persona al centro della moratoria.",
+      "Dal 2008 Antigone è autorizzata a visitare, anche con l’uso di videocamere, i 17 istituti penali per minorenni in Italia, pubblicando rapporti periodici sulla giustizia e sulle carceri minorili.",
+      img: minordetenz,
     },
   {
     id: 3,
     numeroLabel: "03",
-    title: "Riduzione dell'uso e processi giusti",
-    tags: ["Garanzie Legali"],
+    title: "Osservatorio europeo sulle condizioni di detenzione (European Prison Observatory)",
+    tags: ["Dal 2003 • Rete di 9 Stati • Sostenuto dall’UE"],
     footerText:
-      "L'ONU invitava inoltre i governi a ridurre l'utilizzo della pena capitale e a garantire processi giusti.",
+      "",
     footerColor: "blue",
     listData: [
-      "Progressiva riduzione dei reati per cui è prevista la pena capitale.",
-      "Garanzia di processi equi, trasparenti e con pieno diritto alla difesa.",
-      "Rispetto degli standard internazionali sui diritti civili e politici.",
+      "Rete di organizzazioni, anche accademiche, impegnata nella ricerca comparata sui sistemi penitenziari.",
+      "Attività di advocacy per influenzare le politiche penali e penitenziarie nazionali e sovranazionali.",
+      "Rafforzamento dei meccanismi di tutela dei diritti umani nei luoghi di privazione della libertà.",
+      "Monitoraggio costante della situazione nelle carceri europee durante la pandemia del COVID-19.",
     ],
-    Title: "Concetti chiave da ricordare",
+    Title: "",
     descrizione:
-      "In attesa della completa abolizione, la risoluzione sollecitava gli Stati mantenitori a restringere al massimo l’applicazione della pena capitale, rispettando scrupolosamente il diritto alla difesa, l’imparzialità dei tribunali e tutte le garanzie del giusto processo.",
+      "Dal 2003 Antigone è alla guida dello European Prison Observatory, che coinvolge a oggi nove Stati ed è sostenuto dall’Unione Europea.",
+    img: europdetenz,
     },
-  {
-    id: 4,
-    numeroLabel: "04",
-    title: "Valore politico e non obbligo immediato",
-    tags: ["Effetti sugli Stati"],
-    footerText:
-      "La risoluzione non obbligava i Paesi ad abolire immediatamente la pena di morte, ma rappresentava un importante invito internazionale. Infatti, alcuni Stati continuarono a utilizzarla, mentre altri iniziarono un percorso verso la sua abolizione.",
-    footerColor: "blue",
-    listData: [
-      "Nessun obbligo giuridico immediato di cancellare la pena capitale dai codici.",
-      "Forte invito politico e morale riconosciuto dalla comunità internazionale.",
-      "Risposte diverse nel mondo: alcuni Stati proseguirono, altri avviarono il percorso abolizionista.",
-    ],
-    Title: "Concetti chiave da ricordare",
-    descrizione:
-      "Le risoluzioni dell’Assemblea Generale ONU non sono giuridicamente vincolanti come i trattati, ma esercitano una forte pressione morale e diplomatica. Proprio questa gradualità ha permesso a diversi Paesi di fermare le esecuzioni nella pratica e avviare riforme legislative.",
-    },
+  
 ];
 
 export default function First() {
@@ -133,7 +125,7 @@ export default function First() {
               </div>
               <Image
                 img={sezione.img}
-                alt={`Immagine da aggiungere: ${sezione.title}`}
+                alt={`${sezione.title}`}
                 className="image-placeholder--portrait"
               />
             </div>

@@ -8,6 +8,7 @@ import Image from "@/components/shared/media/Image/Image";
 import { TextContent } from "@/components/shared/text/TextContent/TextContent";
 import "@/pages/PrisonSystem/components/Fourth_Part/Fourth_Part.css";
 import "@/pages/Moratorium/components/First.css"
+
 interface SezioneItem {
   id: number;
   numeroLabel: string;
@@ -51,41 +52,41 @@ const SEZIONI_DATA: SezioneItem[] = [
   {
     id: 1,
     numeroLabel: "01",
-    title: "Il ruolo dell'Italia e i diritti umani",
-    tags: ["18 Dicembre 2007 • Risoluzione 62/149"],
-    footerText: "Il 18 dicembre 2007 venne approvata la risoluzione 62/149, con 104 voti favorevoli, 54 contrari e 29 astensioni. Anche l'Italia sostenne questa iniziativa, chiedendo agli Stati di sospendere le esecuzioni.",
+    title: "Universalità",
+    tags: ["Principio cardine"],
+    footerText: "Appartengono a ogni essere umano, senza distinzione di etnia, genere, religione, nazionalità, orientamento sessuale o opinione politica.",
     footerColor: "var(--color-accent)",
     Title: "Concetti chiave da ricordare",
     listData: [
         "Approvazione ufficiale della Risoluzione 62/149 il 18 dicembre 2007.", "Esito del voto: 104 favorevoli, 54 contrari e 29 astensioni.", "Sostegno diretto dell'Italia per chiedere agli Stati la sospensione delle esecuzioni."
     ],
-    descrizione: "L'approvazione all'Assemblea Generale delle Nazioni Unite rappresentò un passaggio storico perché portò la questione della pena capitale sul piano universale dei diritti umani. L'Italia, insieme ai partner europei e a una coalizione interregionale, svolse un ruolo diplomatico di primo piano per ottenere la maggioranza dei voti.",
-    Img: new URL("../../../../assets/Italiadiritti.jpg", import.meta.url).href,
+    descrizione: "Ogni persona in qualunque parte del mondo è titolare degli stessi diritti umani inalienabili.",
+    Img: new URL("../../../../assets/universalita.jpg", import.meta.url).href,
   },
   {
     id: 2,
     numeroLabel: "02",
-    title: "Diritto alla vita ed errori giudiziari",
-    tags: ["Obiettivo Umanitario"],
-    footerText: "L'obiettivo principale era tutelare il diritto alla vita e la dignità umana, evitando soprattutto errori giudiziari che potrebbero portare alla morte di persone innocenti.",
+    title: "Indivisibilità",
+    tags: ["Principio cardine"],
+    footerText: "Tutti i diritti hanno lo stesso valore e nessuno può essere considerato secondario.",
     footerColor: "var(--color-accent)",
-    listData: ["Tutela primaria del diritto fondamentale alla vita e della dignità umana.", "Prevenzione del rischio irreversibile di giustiziare persone innocenti.", "Riconoscimento della fallibilità di ogni sistema giudiziario umano."],
-    Title: "Concetti chiave da ricordare",
-    descrizione: "A differenza di qualsiasi altra sanzione detentiva, la pena di morte è irreversibile: se dopo un processo emerge una prova nuova o un errore giudiziario, non è più possibile rimediare. Per questo le Nazioni Unite hanno posto la salvaguardia della vita e della dignità della persona al centro della moratoria.",
-    Img: new URL("../../../../assets/Ilprocessogiusto.jpg", import.meta.url).href,
+    listData: [""],
+    Title: "",
+    descrizione: "Non esiste una gerarchia che renda alcuni diritti meno importanti o sacrificabili rispetto ad altri.",
+    Img: new URL("../../../../assets/indivisibilita.jpg", import.meta.url).href,
 
   },
   {
     id: 3,
     numeroLabel: "03",
-    title: "Riduzione dell'uso e processi giusti",
-    tags: ["Garanzie Legali"],
-    footerText: "L'ONU invitava inoltre i governi a ridurre l'utilizzo della pena capitale e a garantire processi giusti.",
+    title: "Interdipendenza",
+    tags: ["Principio cardine"],
+    footerText: "Il rispetto di un diritto è strettamente legato alla realizzazione di tutti gli altri.",
     footerColor: "var(--color-accent)",
-    listData: ["Progressiva riduzione dei reati per cui è prevista la pena capitale.", "Garanzia di processi equi, trasparenti e con pieno diritto alla difesa.", "Rispetto degli standard internazionali sui diritti civili e politici."],
-    Title: "Concetti chiave da ricordare",
-    descrizione: "In attesa della completa abolizione, la risoluzione sollecitava gli Stati mantenitori a restringere al massimo l’applicazione della pena capitale, rispettando scrupolosamente il diritto alla difesa, l’imparzialità dei tribunali e tutte le garanzie del giusto processo.",
-    Img: new URL("../../../../assets/Dichiarazione.jpg", import.meta.url).href,
+    listData: [""],
+    Title: "",
+    descrizione: "La tutela effettiva di ciascun diritto rafforza e rende possibile l’esercizio complessivo dei diritti umani.",
+    Img: new URL("../../../../assets/interdipendenza.jpg", import.meta.url).href,
 
   },
 
@@ -129,7 +130,7 @@ export default function Second() {
               <Image
                 img={sezione.Img}
                 alt={`Immagine relativa a ${sezione.title}`}
-                className="image-placeholder--portrait"
+                className="amnesty-content-image"
               />
             </div>
           </DirButtonSqc>

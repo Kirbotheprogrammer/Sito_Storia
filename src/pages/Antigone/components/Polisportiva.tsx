@@ -6,10 +6,10 @@ interface SquadraItem {
 }
 
 const DATA_POLI = {
-    Title: "cancro",
-    Desc: "Desc",
+    Title: "Atletico Diritti",
+    Desc: "Atletico Diritti è una polisportiva promossa da Antigone e dall'Associazione Progetto Diritti con il sostegno dell'Università Roma Tre.",
     Sottotitolo: "Chi gioca?",
-    Content: "I disabili !!! (Leo modifica)",
+    Content: "Nelle squadre di Atletico Diritti giocano insieme persone migranti, persone detenute, ex detenuti e studenti universitari di Roma Tre.",
 }
 
 const DATA_SQUADRE: SquadraItem[] = [
@@ -27,7 +27,7 @@ const DATA_SQUADRE: SquadraItem[] = [
   },
   {
     Title: "Cricket",
-    Desc: "Integrazione e tornei nazionali",
+    Desc: "Integrazione e tornei nazionali ",
   },
   {
     Title: "Atletica leggera",

@@ -3,3 +3,23 @@
   font-size: 1.12rem;
   line-height: 1.75;
 }
+
+.moratorium-resolution-section .ContentHeader {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+
+.moratorium-resolution-section .moratorium-resolution-image {
+  width: min(100%, 410px);
+  height: auto;
+  min-height: 0;
+  aspect-ratio: auto;
+  margin-inline: auto;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+@media (max-width: 560px) {
+  .moratorium-resolution-section .ContentHeader {
+    grid-template-columns: 1fr;
+  }
+}

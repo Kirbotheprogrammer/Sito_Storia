@@ -4,6 +4,12 @@ import SecondButton from "@/components/shared/SequenceControls/SecondButton/Seco
 import DirButtonSqc from "@/components/shared/SequenceControls/DirButtonSequence/DirButtonSequence"
 import { useState } from "react"
 import "@/pages/GiulioRegeni/components/Regeni.css"
+import percosse from "../../../assets/percosse.jpg"
+import fratture from "../../../assets/fratture.jpg"
+import bruciature from "../../../assets/ustioni.jpg"
+import ferite from "../../../assets/ferita.jpg"
+import violenza from "../../../assets/violenzaprolungata.jpg"
+
 interface Button{
     id: number
     id_string: string
@@ -31,64 +37,69 @@ const button : Button[] = [
     {
         id: 2,
         id_string: "Riscontro 2",
-        title: "Percosse ripetute",
+        title: "Fratture ossee e dentali",
     },
     {
         id: 3,
         id_string: "Riscontro 3",
-        title: "Percosse ripetute",
+        title: "Bruciature (anche da sigarette)",
     },
     {
         id: 4,
         id_string: "Riscontro 4",
-        title: "Percosse ripetute",
+        title: "Ferite da oggetti",
     },
     {
         id: 5,
         id_string: "Riscontro 5",
-        title: "Percosse ripetute",
+        title: "Violenze prolungate nel tempo",
     },
 ]
 
 const sqc : Sqc[] = [
     {
-        text_footer1: "test",
-        title1: "titolo",
+        text_footer1: "Gli esami medico-legali e le autopsie hanno evidenziato segni diffusi di percosse ripetute in diverse parti del corpo, compatibili con violenze protratte durante i circa sette giorni di prigionia ricostruiti dalla Procura italiana.",
+        title1: "",
         id: 1,
-        alt: "alt",
-        sqcTitle: "titologrande"
+        img: percosse,
+        alt: "Percosse ripetute",
+        sqcTitle: "Percosse ripetute"
         
     },
     {
-        text_footer1: "test",
-        title1: "titolo",
+        text_footer1: "Dalle autopsie sono emerse numerose lesioni, tra cui oltre venti fratture tra ossa e denti, segno dell’intensità e della sistematicità delle torture subite prima della morte.",
+        title1: "",
         id: 2,
-        alt: "alt",
-        sqcTitle: "titologrande"
+        img: fratture,
+        alt: "Fratture",
+        sqcTitle: "Fratture ossee e dentali"
         
     },
     {
-        text_footer1: "test",
-        title1: "titolo",
+        text_footer1: "I medici legali hanno riscontrato sul corpo diverse bruciature, comprese lesioni termiche puntiformi attribuite a sigarette inflitte durante la prigionia.",
+        title1: "",
         id: 3,
-        alt: "alt",
-        sqcTitle: "titologrande"
+        img: bruciature,
+        alt: "Ustioni",
+        sqcTitle: "Bruciature (anche da sigarette)"
         
     },
     {
-        text_footer1: "test",
-        title1: "titolo",
+        text_footer1: "Tra le violenze ricostruite dagli accertamenti autoptici figurano ferite e lesioni provocate dall’uso di oggetti contundenti o lesivi durante i sette giorni di sequestro.",
+        title1: "",
         id: 4,
-        alt: "alt",
-        sqcTitle: "titologrande"
+        img: ferite,
+        alt: "Ferite",
+        sqcTitle: "Ferite da oggetti"
         
     },
     {
-        text_footer1: "test",
-        title1: "titolo",
+        text_footer1: "Secondo le ricostruzioni della Procura italiana, Giulio sarebbe stato sottoposto a violenze per circa sette giorni, durante il periodo della sua prigionia, lasciando segni evidenti di sevizie prolungate nel tempo.",
+        title1: "",
         id: 5,
-        alt: "alt",
-        sqcTitle: "titologrande"
+        img: violenza,
+        alt: "Tortura prolungata",
+        sqcTitle: "Violenze prolungate nel tempo"
         
     },
 ]
@@ -98,9 +109,9 @@ export default function Second(){
     return(
         <>
         <Wrapper>
-        <FirstPartDiv Title="Test"></FirstPartDiv>
+        <FirstPartDiv Title="Le torture durante i sette giorni di prigionia"></FirstPartDiv>
         <div className="HeaderRegeni">
-            <h4>test</h4>
+            <h4>Gli esami medico-legali mostrarono che Giulio era stato sottoposto a torture molto gravi. Dalle autopsie emersero numerose lesioni, oltre venti fratture tra ossa e denti, bruciature e segni di percosse ripetute. Secondo le ricostruzioni della Procura italiana, sarebbe stato sottoposto a violenze per circa sette giorni, durante il periodo della sua prigionia.</h4>
             <div className="ButtonsContainersVertical">
             {button.map((value =>
                 <SecondButton onClick={()=>setActive(value.id)} real_id={Active} id_active={value.id} id={value.id_string} Title={value.title} Description={value.description}/>

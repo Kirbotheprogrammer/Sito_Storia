@@ -12,6 +12,10 @@
   gap: 5px;
 }
 
+.SingleTag > svg {
+  flex-shrink: 0;
+}
+
 
 .Tags{
     display: grid;
