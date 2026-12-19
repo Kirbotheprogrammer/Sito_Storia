@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { getTextField } from '@/components/shared/text/TextContent/textFields'
+import { FormattedText } from '@/components/shared/text/TextContent/TextContent'
 import SectionHeader from '@/components/shared/layout/SectionHeader/SectionHeader'
 import Image from '@/components/shared/media/Image/Image'
 import content from '@/pages/DeathPenaltyDay/components/deathPenaltyDayContent'
@@ -60,10 +61,10 @@ function AbolitionReasons() {
                   <span aria-hidden="true">{isOpen ? '−' : '+'}</span>
                 </span>
                 <strong>{title}</strong>
-                <span className="reason-card__summary">{summary}</span>
+                <span className="reason-card__summary"><FormattedText content={summary} /></span>
               </button>
               <div className="reason-card__details" id={panelId} hidden={!isOpen}>
-                <p>{description}</p>
+                <p><FormattedText content={description} /></p>
               </div>
             </article>
           )

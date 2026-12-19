@@ -35,6 +35,16 @@
     background-color: #3b638b;
 }
 
+.DivPyramidInfo[data-active="true"][data-tier="clero"] .text-content,
+.DivPyramidInfo[data-active="true"][data-tier="nobilta"] .text-content {
+    color: #fffefa;
+}
+
+.DivPyramidInfo[data-active="true"][data-tier="clero"] .text-content strong,
+.DivPyramidInfo[data-active="true"][data-tier="nobilta"] .text-content strong {
+    color: #fffefa;
+}
+
 .DivPyramidInfo[data-tier="terzo"][data-active="true"] {
     background-color: #ffd780;
     color: rgb(0, 0, 0);

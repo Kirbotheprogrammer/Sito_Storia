@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react'
+import { FormattedText } from '@/components/shared/text/TextContent/TextContent'
 import '@/components/shared/data/List/List.css'
 
 export interface ListProps {
@@ -31,7 +32,7 @@ export default function List({
               {type2}
               {TitleList?.[index] && <h4>{TitleList[index]}</h4>}
             </div>
-            <p>{value}</p>
+            <p><FormattedText content={value} /></p>
           </li>
         ))}
       </ul>

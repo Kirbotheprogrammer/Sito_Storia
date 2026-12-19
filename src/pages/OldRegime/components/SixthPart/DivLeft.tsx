@@ -1,4 +1,5 @@
 import "@/pages/OldRegime/components/SixthPart/LeftPart.css"
+import { FormattedText } from "@/components/shared/text/TextContent/TextContent"
 
 interface DivLeftProps{
     children: React.ReactNode
@@ -8,7 +9,7 @@ function DivLeft({children} : DivLeftProps){
     return(
         <>
         <div className="LeftHeader">
-        <p>{children}</p>
+        <p><FormattedText content={children} /></p>
         </div>
         </>
     )

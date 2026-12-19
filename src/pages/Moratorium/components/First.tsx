@@ -9,6 +9,7 @@ import "@/pages/PrisonSystem/components/Fourth_Part/Fourth_Part.css";
 import "@/pages/Moratorium/components/First.css";
 import Card_Object from "@/components/shared/data/ContentCard/Card-Object";
 import Wrapper from "@/components/shared/layout/ContentWrapper/ContentWrapper";
+import { FormattedText } from "@/components/shared/text/TextContent/TextContent"
 import FirstPartDiv from "@/components/shared/layout/ContentSection/SectionBlock";
 import SpanArticles from "@/components/shared/layout/ArticleSection/ArticleSection"
 import Image from "@/components/shared/media/Image/Image"
@@ -158,7 +159,7 @@ export default function First() {
 
           <Wrapper>
         <FirstPartDiv Title="Argomenti a favore e contrari">
-        <p className="SectionIntro">La pena di morte è un argomento molto discusso e presenta opinioni differenti.</p>
+        <p className="SectionIntro"><FormattedText content="La pena di morte è un argomento molto discusso e presenta opinioni differenti." /></p>
         <div className="Card-Wrapper" id="increase">
         {ICON_CARDS.map((sezione) => (
             <Card_Object TitleList={sezione.TitleList} IconList={sezione.IconList} Icon={sezione.Icon}  Id={sezione.Title} Data={sezione.listData}></Card_Object>

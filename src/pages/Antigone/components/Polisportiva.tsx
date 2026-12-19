@@ -1,4 +1,5 @@
 import Tag from "@/components/shared/text/Tag/tag";
+import { FormattedText } from "@/components/shared/text/TextContent/TextContent";
 
 interface SquadraItem {
   Title: string;
@@ -42,7 +43,7 @@ export default function Polisportiva() {
         <Tag>Polisportiva Inclusiva</Tag>
         <h2>{DATA_POLI.Title}</h2>
         <p className="PoliIntro">
-            {DATA_POLI.Desc}
+            <FormattedText content={DATA_POLI.Desc} />
         </p>
       </header>
 
@@ -51,7 +52,7 @@ export default function Polisportiva() {
       <div className="PolisportivaDesc">
         <h5>{DATA_POLI.Sottotitolo}</h5>
         <p>
-            {DATA_POLI.Content}
+            <FormattedText content={DATA_POLI.Content} />
         </p>
       </div>
 

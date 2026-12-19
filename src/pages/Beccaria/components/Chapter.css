@@ -34,6 +34,18 @@
     color: var(--color-ink);
 }
 
+#Important .text-content {
+    max-width: none;
+    color: var(--color-ink);
+    font-size: clamp(1rem, 1.05vw, 1.08rem);
+    line-height: 1.75;
+}
+
+#Important .text-content strong {
+    color: var(--color-ink);
+    text-decoration-color: var(--color-accent);
+}
+
 @media (max-width: 600px) {
     #Important {
         padding: 14px 16px;

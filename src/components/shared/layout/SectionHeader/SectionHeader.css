@@ -1,8 +1,8 @@
 .section-header {
   display: grid;
-  gap: 10px;
-  max-width: 76ch;
-  margin-bottom: 4px;
+  gap: 12px;
+  max-width: var(--text-measure, 70ch);
+  margin-bottom: 8px;
   text-align: left;
 }
 
@@ -11,7 +11,8 @@
 .section-header > h3 {
   margin: 0;
   color: var(--color-ink);
-  line-height: 1.18;
+  line-height: 1.14;
+  letter-spacing: -0.025em;
   text-wrap: balance;
 }
 
@@ -38,7 +39,7 @@
 }
 
 .section-header__summary {
-  max-width: 72ch;
+  max-width: var(--text-measure, 70ch);
 }
 
 .section-header__summary p {

@@ -7,6 +7,7 @@ import first from "@/pages/OldRegime/content/txt_files/CardFirst.txt?raw"
 import second from "@/pages/OldRegime/content/txt_files/CardSecond.txt?raw"
 import third from "@/pages/OldRegime/content/txt_files/CardThird.txt?raw"
 import Wrapper from "@/components/shared/layout/ContentWrapper/ContentWrapper"
+import { TextContent } from "@/components/shared/text/TextContent/TextContent"
 
 
 function FifthPart(){
@@ -15,7 +16,7 @@ function FifthPart(){
         <>
     <Wrapper>
         <FirstPartDiv Title="La giustizia nell’Antico Regime">
-        <p>{fifth}</p>
+        <TextContent content={fifth} />
         </FirstPartDiv>
         <div className="Card-Section">
         <ClickCard Desc={first} Phase={1} Footer="Presupposto istruttorio" Title="Indizi gravi ma prova incompleta" id={id} ideal_id={1} onClick={() => setId(1)}/>

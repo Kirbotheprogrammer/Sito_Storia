@@ -10,7 +10,7 @@
     "TitleDiv": "Approfondimento Giuridico",
     "ContentDiv": "Nessuno può essere punito per un reato commesso da un'altra persona: sono vietate le punizioni collettive o per fatto altrui. Inoltre, la Corte Costituzionale ha chiarito che la responsabilità penale richiede anche un legame psicologico (dolo o colpa) tra l'autore e il fatto commesso.",
     "UlContent": ["Divieto assoluto di responsabilità penale per fatto altrui.", "Necessità del coefficiente soggettivo (dolo o colpa).", "Individualizzazione della sanzione penale."],
-    "TitleExample": "Esempio pratico — Illecito commesso da un dipendente",
+    "TitleExample": "Esempio pratico: Illecito commesso da un dipendente",
     "ContentExample": "Se un dipendente commette un illecito penale all'interno di un'azienda all'insaputa del titolare, quest'ultimo non può essere condannato penalmente soltanto in virtù del suo ruolo gerarchico, poiché la responsabilità penale ricade unicamente su chi ha commesso materialmente il fatto."
   },
   {
@@ -24,7 +24,7 @@
     "TitleDiv": "Approfondimento Giuridico",
     "ContentDiv": "Fino all'ultimo grado di giudizio (Corte di Cassazione), chiunque affronti un processo penale ha il diritto di essere considerato e trattato come innocente. L'onere di dimostrare la colpevolezza oltre ogni ragionevole dubbio spetta interamente all'accusa.",
     "UlContent": ["Vale fino al passaggio in giudicato della sentenza definitiva.", "Onere della prova a carico del Pubblico Ministero (in dubio pro reo).", "La custodia cautelare non equivale mai a un giudizio anticipato di colpevolezza."],
-    "TitleExample": "Esempio pratico — Processo nei tre gradi di giudizio",
+    "TitleExample": "Esempio pratico: Processo nei tre gradi di giudizio",
     "ContentExample": "Una persona rinviata a giudizio o anche condannata in primo grado conserva lo status costituzionale di presunto non colpevole finché non si pronuncia in via definitiva la Cassazione o non scadono i termini per impugnare."
   },
   {
@@ -38,7 +38,7 @@
     "TitleDiv": "Approfondimento Giuridico",
     "ContentDiv": "Nel sistema costituzionale italiano la pena non può essere vendetta né annientamento della persona: deve rispettare sempre la dignità umana (vietando condizioni detentive inumane o degradanti) e orientare l'esecuzione penale al recupero e al reinserimento sociale del condannato.",
     "UlContent": ["Divieto di trattamenti inumani o degradanti negli istituti penitenziari.", "Finalità rieducativa come obiettivo centrale del percorso detentivo.", "Apertura alle misure alternative al carcere per favorire il reinserimento."],
-    "TitleExample": "Esempio pratico — Trattamento penitenziario e reinserimento",
+    "TitleExample": "Esempio pratico: Trattamento penitenziario e reinserimento",
     "ContentExample": "Le attività trattamentali in carcere (come i corsi di studio, la formazione professionale, il lavoro intramurario o le misure alternative alla detenzione come l'affidamento in prova ai servizi sociali) rappresentano l'applicazione concreta del terzo comma dell'articolo 27."
   },
   {
@@ -52,7 +52,7 @@
     "TitleDiv": "Approfondimento Giuridico",
     "ContentDiv": "L'articolo 27 bandisce in modo assoluto la pena capitale dall'ordinamento italiano. Già abolita nel 1948 per tutti i reati comuni e nel 1994 per il codice penale militare di pace, la legge costituzionale n. 1 del 2007 ha eliminato anche l'ultima deroga relativa alle leggi militari di guerra.",
     "UlContent": ["Ripudio totale della pena capitale in tempo di pace e di guerra.", "Coerenza con il diritto alla vita e con la funzione rieducativa della pena.", "Divieto anche di estradizione verso Paesi in cui l'imputato rischi la pena di morte."],
-    "TitleExample": "Esempio pratico — Esclusione totale dalla legislazione italiana",
+    "TitleExample": "Esempio pratico: Esclusione totale dalla legislazione italiana",
     "ContentExample": "Anche di fronte ai crimini più efferati e gravi previsti dall'ordinamento, i giudici italiani non possono in alcun modo applicare la pena capitale, essendo la pena di morte totalmente esclusa dalla Costituzione e dalle leggi italiane."
   }
 ]

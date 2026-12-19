@@ -9,6 +9,7 @@ import Image from "@/components/shared/media/Image/Image"
 import LilCards from "@/components/shared/data/LilCards/LilCards"
 import First from "@/pages/Antigone/components/Part2"
 import Footer from "@/components/shared/layout/Footer/Footer"
+import { FormattedText } from "@/components/shared/text/TextContent/TextContent"
 import Polisportiva from "@/pages/Antigone/components/Polisportiva"
 import Icon from "@/components/shared/media/Icon/Icon"
 import sovraffollamento from "../../../assets/sovraffollamento.png"
@@ -147,7 +148,7 @@ export default function Antigone(){
     </div>
     <div className="AntigoneWrap">
     <Wrapper>
-    <FirstPartDiv Title="Attività, advocacy e campagne storiche">Antigone svolge attività di advocacy — l'insieme delle azioni messe in atto da individui, gruppi o organizzazioni per influenzare le decisioni politiche, economiche e sociali a favore di una causa, di un diritto o di una categoria di persone — a livello locale, nazionale e internazionale.</FirstPartDiv>
+    <FirstPartDiv Title="Attività, advocacy e campagne storiche">Antigone svolge attività di advocacy (l'insieme delle azioni messe in atto da individui, gruppi o organizzazioni per influenzare le decisioni politiche, economiche e sociali a favore di una causa, di un diritto o di una categoria di persone) a livello locale, nazionale e internazionale.</FirstPartDiv>
     <div className="ListAntigone">
     <div className="antigone-activities">
     <div className="antigone-activities__list">
@@ -177,7 +178,7 @@ export default function Antigone(){
     </div>
     <Footer color="var(--color-accent)">
         <h2>Il difensore civico delle persone private della libertà</h2>
-        <p>Nel settembre 2008 Antigone ha istituito un proprio difensore civico per la tutela dei diritti delle persone private della libertà. Si tratta di una figura non istituzionale che rafforza gli strumenti di tutela dei diritti umani e dei diritti delle persone private della libertà, prestando assistenza amministrativa e legale a vantaggio dei detenuti ristretti in tutte le carceri italiane.</p>
+        <p><FormattedText content="Nel settembre 2008 Antigone ha istituito un proprio difensore civico per la tutela dei diritti delle persone private della libertà. Si tratta di una figura non istituzionale che rafforza gli strumenti di tutela dei diritti umani e dei diritti delle persone private della libertà, prestando assistenza amministrativa e legale a vantaggio dei detenuti ristretti in tutte le carceri italiane." /></p>
         <LilCards Title={"Carcere di Santa Maria Capua Vetere (6 aprile 2020 – Febbraio 2022)"} Desc={"Antigone è coinvolta in diversi procedimenti penali che hanno per oggetto violenze, torture, abusi, maltrattamenti o decessi avvenuti in vari istituti penitenziari del Paese, nonché in procedimenti dinanzi alla Corte Europea dei Diritti dell'Uomo."}></LilCards>
     </Footer>
     </Wrapper>

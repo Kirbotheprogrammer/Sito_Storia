@@ -13,6 +13,7 @@ import Wrapper from "@/components/shared/layout/ContentWrapper/ContentWrapper"
 import Card_Object from "@/components/shared/data/ContentCard/Card-Object"
 import FourthPart from "@/pages/DeathPenaltyWorld/components/DeathPenaltyWorldContent/Fourth/FourthPart"
 import Footer from "@/components/shared/layout/Footer/Footer"
+import { FormattedText } from "@/components/shared/text/TextContent/TextContent"
 import { TextContent } from '@/components/shared/text/TextContent/TextContent'
 import SectionHeader from '@/components/shared/layout/SectionHeader/SectionHeader'
 import Image from '@/components/shared/media/Image/Image'
@@ -61,7 +62,7 @@ className="death-penalty-world-image" />
 
     <Wrapper>
         <FirstPartDiv Title="Il numero delle esecuzioni nel mondo">
-        <p>Secondo il rapporto di Amnesty International pubblicato il 18 maggio 2026 e relativo al 2025:</p>
+        <p><FormattedText content="Secondo il rapporto di Amnesty International pubblicato il 18 maggio 2026 e relativo al 2025:" /></p>
         <div className="Card-Wrapper">
         <Card_Object Id="2.707+" Description="Almeno 2.707 persone sono state giustiziate in 17 Paesi."></Card_Object>
         <Card_Object Id="2.334+" Description="Almeno 2.334 nuove condanne a morte sono state registrate in 48 Paesi."></Card_Object>
@@ -71,7 +72,7 @@ className="death-penalty-world-image" />
     </Wrapper>
     <Wrapper>
         <FirstPartDiv Title="La situazione nei diversi continenti">
-        <p>La pena di morte non è distribuita in modo uniforme nel mondo. </p>
+        <p><FormattedText content="La pena di morte non è distribuita in modo uniforme nel mondo." /></p>
         <FourthPart />
         </FirstPartDiv>
 
@@ -101,7 +102,7 @@ className="death-penalty-world-image" />
 
     <Wrapper>
         <FirstPartDiv Title="Argomenti a favore e contrari">
-        <p className="SeventhIntro">La pena di morte è un argomento molto discusso e presenta opinioni differenti.</p>
+        <p className="SeventhIntro"><FormattedText content="La pena di morte è un argomento molto discusso e presenta opinioni differenti." /></p>
         <div className="Card-Wrapper" id="increase">
         <Card_Object Id="Chi è a favore" Description={seventh}></Card_Object>
         <Card_Object Id="Chi è contrario" Description={eighth}></Card_Object>

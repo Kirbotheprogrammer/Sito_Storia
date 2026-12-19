@@ -5,6 +5,7 @@ import DivPyramidInfo from "@/pages/OldRegime/components/Second_Part/DivPyramidI
 import first from "@/pages/OldRegime/content/txt_files/5.txt?raw"
 import second from "@/pages/OldRegime/content/txt_files/6.txt?raw"
 import third from "@/pages/OldRegime/content/txt_files/7.txt?raw"
+import { TextContent } from "@/components/shared/text/TextContent/TextContent"
 
 
 function Second_Part(){
@@ -23,7 +24,7 @@ function Second_Part(){
 
         <div className="Base-Description">
             <h4>Il diritto d’asilo e l’immunità sacra</h4>
-        <p>{fourth}</p>
+        <TextContent content={fourth} />
         </div>
         </div>
         </section>

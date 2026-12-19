@@ -1,6 +1,7 @@
 import { useState } from "react";
 import SecondButton from "@/components/shared/SequenceControls/SecondButton/SecondButton";
 import DirButtonSqc from "@/components/shared/SequenceControls/DirButtonSequence/DirButtonSequence";
+import { FormattedText } from "@/components/shared/text/TextContent/TextContent";
 import "@/pages/PrisonSystem/components/Fourth_Part/Fourth_Part.css"
 
 import first from "@/pages/DeathPenaltyWorld/content/DeathPenaltyWorldContent/Fourth/1.txt?raw"
@@ -33,7 +34,7 @@ return(
     RealNumber={1} 
     tag={["Maggior numero di esecuzioni"]}
     >
-    <p>{first}</p>
+    <p><FormattedText content={first} /></p>
     </DirButtonSqc>
 
     <DirButtonSqc 
@@ -43,7 +44,7 @@ return(
     tag={["Molto diffusa • Numeri elevati"]}
 
     >
-    <p>{second}</p>
+    <p><FormattedText content={second} /></p>
 
     </DirButtonSqc>
 
@@ -53,7 +54,7 @@ return(
     RealNumber={3} 
     tag={["Somalia e Sud Sudan nel 2025"]}
     >
-    <p>{third}</p>
+    <p><FormattedText content={third} /></p>
 
     </DirButtonSqc>
 
@@ -63,7 +64,7 @@ return(
     RealNumber={4} 
     tag={["Unico Paese con esecuzioni 2025: USA"]}
     >
-    <p>{fourth}</p>
+    <p><FormattedText content={fourth} /></p>
 
     </DirButtonSqc>
 
@@ -73,7 +74,7 @@ return(
     RealNumber={5}
     tag={["Quasi ovunque abolita • Eccezione Bielorussia"]}
     >
-    <p>{fifth}</p>
+    <p><FormattedText content={fifth} /></p>
 
     </DirButtonSqc>
     </div>

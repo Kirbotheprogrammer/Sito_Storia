@@ -1,4 +1,5 @@
 import "@/pages/PrisonSystem/components/Fifth_part/DonutDisplayer/Donut.css"
+import { FormattedText } from "@/components/shared/text/TextContent/TextContent"
 
 interface DonutDisplayerProps{
     value: number,
@@ -16,7 +17,7 @@ function DonutDisplayer({value, color, children}:DonutDisplayerProps) {
             >
                 <h1 className="donut-value">~{value}%</h1>
             </div>
-            <p>{children}</p>
+            <p><FormattedText content={children} /></p>
         </div>
     );
 }

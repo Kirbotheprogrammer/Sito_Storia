@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react'
+import { FormattedText } from "@/components/shared/text/TextContent/TextContent"
 import "@/pages/PrisonSystem/components/Fifth_part/SingleLine.css"
 
 interface SingleLineDataProps{
@@ -15,7 +16,7 @@ function SingleLineData({color, children, title, article}: SingleLineDataProps){
         <div className="BorderLine" style={{borderLeft: `4px solid ${color}`}}>
         <h4>{article}</h4>
         <p><b>{title}</b></p>
-        <p>{children}</p>
+        <p><FormattedText content={children} /></p>
         </div>
         </>
     )

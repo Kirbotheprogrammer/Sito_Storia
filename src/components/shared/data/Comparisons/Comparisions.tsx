@@ -1,6 +1,7 @@
 import { useState } from "react";
 import Graduatoria from "@/components/shared/data/Graduatoria/Graduatoria";
 import Icon from "@/components/shared/media/Icon/Icon";
+import { FormattedText } from "@/components/shared/text/TextContent/TextContent";
 import "@/components/shared/data/Comparisons/Comparision.css";
 
 export interface VoteData {
@@ -148,7 +149,7 @@ export default function Comparisions({
       <div className="TitleDivComparision">
         <Icon name="info" color="var(--color-accent)" />
         <p><b>{Title}:</b></p>
-        <p>{Description}</p>
+        <p><FormattedText content={Description} /></p>
       </div>
       
       

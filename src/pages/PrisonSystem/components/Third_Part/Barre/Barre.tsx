@@ -1,5 +1,6 @@
 import "@/pages/PrisonSystem/components/Third_Part/Barre/Barre.css";
 import { useState } from "react";
+import { FormattedText } from "@/components/shared/text/TextContent/TextContent";
 
 interface BarreProps {
   percentage: number;
@@ -21,8 +22,8 @@ function Barre({ percentage, first_color, second_color, Title, description }: Ba
     <>
     <div className="FullBar-Wrapper">
     <div className="Bar-wrapper">
-      <p style={{textAlign: "left"}}>{Title}</p>
-      <p style={{textAlign: "right"}}>{description}</p>
+      <p style={{textAlign: "left"}}><FormattedText content={Title} /></p>
+      <p style={{textAlign: "right"}}><FormattedText content={description} /></p>
     </div>
 
     <section className="SingleBar" onMouseMove={handleMouseMove}>

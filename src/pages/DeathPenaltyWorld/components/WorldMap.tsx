@@ -15,6 +15,65 @@ import { COUNTRY_DATA } from "./WorldMap/CountryData";
 
 const WORLD_GEOJSON_URL = 'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_admin_0_countries.geojson';
 
+const popupEmphasisTerms = [
+  'giustiziate',
+  'esecuzioni',
+  'iniezione letale',
+  'fucilazione',
+  'asfissia con gas azoto',
+  'impiccagione',
+  'decapitazione',
+  'omicidio',
+  'terrorismo',
+  'traffico di droga',
+  'tradimento',
+  'spionaggio',
+  'reati politici',
+  'reati economici',
+  'reati militari',
+  'reati gravi',
+  'reati contro lo Stato',
+  'blasfemia',
+  'apostasia',
+  'corruzione',
+  'stupro',
+  'abolita',
+  'nessuno',
+  'non è conosciuto',
+  'non rese pubbliche',
+]
+const popupEmphasisLookup = new Set(popupEmphasisTerms.map((term) => term.toLocaleLowerCase()))
+const popupEmphasisPattern = new RegExp(
+  `(${popupEmphasisTerms.sort((left, right) => right.length - left.length).join('|')}|\\d[\\d.,]*)`,
+  'gi',
+)
+
+function escapeHtml(text: string) {
+  return text.replace(/[&<>"']/g, (character) => {
+    const entities: Record<string, string> = {
+      '&': '&amp;',
+      '<': '&lt;',
+      '>': '&gt;',
+      '"': '&quot;',
+      "'": '&#39;',
+    }
+    return entities[character]
+  })
+}
+
+function formatPopupText(text: string) {
+  return text
+    .split(popupEmphasisPattern)
+    .map((part) => {
+      const escapedPart = escapeHtml(part)
+      const isNumber = /^\d[\d.,]*$/.test(part)
+      return popupEmphasisLookup.has(part.toLocaleLowerCase()) || isNumber
+        ? `<strong>${escapedPart}</strong>`
+        : escapedPart
+    })
+    .join('')
+}
+
 const getCountryName = (feature: any) => {
   if (!feature || !feature.properties) return 'Paese sconosciuto';
   return feature.properties.NAME_IT || feature.properties.NAME || 'Paese sconosciuto';
@@ -109,21 +168,21 @@ export function setupMap(
 
     anyLayer.bindPopup(`
       <div style="min-width: 280px; font-family: sans-serif;">
-        <h1 style="margin: 0 0 10px 0; font-size: 20px; border-bottom: 1px solid #ccc; padding-bottom: 5px;">${countryName}</h1>
+        <h1 style="margin: 0 0 10px 0; font-size: 20px; border-bottom: 1px solid #ccc; padding-bottom: 5px;">${escapeHtml(countryName)}</h1>
         
         <div style="margin-bottom: 10px;">
           <h2 style="margin: 0 0 2px 0; font-size: 14px; color: #333;">Situazione ed esecuzioni (2025–2026)</h2>
-          <p style="margin: 0; font-size: 13px;">${data ? data.situation : 'Dati non disponibili'}</p>
+          <p style="margin: 0; font-size: 13px;">${formatPopupText(data ? data.situation : 'Dati non disponibili')}</p>
         </div>
 
         <div style="margin-bottom: 10px;">
           <h2 style="margin: 0 0 2px 0; font-size: 14px; color: #333;">Metodi documentati / previsti</h2>
-          <p style="margin: 0; font-size: 13px;">${data ? data.methods : 'Dati non disponibili'}</p>
+          <p style="margin: 0; font-size: 13px;">${formatPopupText(data ? data.methods : 'Dati non disponibili')}</p>
         </div>
 
         <div style="margin-bottom: 15px;">
           <h2 style="margin: 0 0 2px 0; font-size: 14px; color: #333;">Reati per cui è prevista</h2>
-          <p style="margin: 0; font-size: 13px;">${data ? data.crimes : 'Dati non disponibili'}</p>
+          <p style="margin: 0; font-size: 13px;">${formatPopupText(data ? data.crimes : 'Dati non disponibili')}</p>
         </div>
       </div>
     `);

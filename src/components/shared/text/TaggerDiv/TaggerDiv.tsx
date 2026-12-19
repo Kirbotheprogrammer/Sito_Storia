@@ -1,6 +1,7 @@
 import Tag from "@/components/shared/text/Tag/tag";
 import "@/components/shared/text/TaggerDiv/TaggerDiv.css";
 import InfoBox from "@/components/shared/data/InfoBox/Infobox";
+import { FormattedText } from "@/components/shared/text/TextContent/TextContent";
 
 interface Sqc {
     tag?: string[];
@@ -34,7 +35,7 @@ export default function TaggerDiv({
             <section className="TaggerDivHeader">
                 <div>
                     <h1>{title}</h1>
-                    <p>{desc}</p>
+                    <p><FormattedText content={desc ?? ''} /></p>
                 </div>
 
                 {InfoboxTitle && InfoboxDetails && (

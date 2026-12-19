@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { getTextField } from '@/components/shared/text/TextContent/textFields'
+import { FormattedText } from '@/components/shared/text/TextContent/TextContent'
 import SectionHeader from '@/components/shared/layout/SectionHeader/SectionHeader'
 import content from '@/pages/DeathPenaltyDay/components/deathPenaltyDayContent'
 import '@/pages/DeathPenaltyDay/components/sections/ItalyTimeline.css'
@@ -59,7 +60,7 @@ function ItalyTimeline() {
               <span className="italy-timeline__date">{date}</span>
               <span className="italy-timeline__index">Tappa {String(index + 1).padStart(2, '0')}</span>
               <strong>{title}</strong>
-              <span className="italy-timeline__summary">{summary}</span>
+              <span className="italy-timeline__summary"><FormattedText content={summary} /></span>
             </button>
           ))}
         </div>
@@ -67,7 +68,7 @@ function ItalyTimeline() {
         <article className="italy-timeline__detail" aria-live="polite">
           <p className="death-penalty-day__eyebrow">{activeMilestone.date}</p>
           <h3>{activeMilestone.title}</h3>
-          <p>{activeMilestone.description}</p>
+          <p><FormattedText content={activeMilestone.description} /></p>
         </article>
       </div>
     </section>

@@ -1,4 +1,5 @@
 import "@/pages/OldRegime/components/Seventh/SeventhCard.css"
+import { FormattedText } from "@/components/shared/text/TextContent/TextContent"
 
 interface SeventhCardProps{
     children: React.ReactNode
@@ -18,7 +19,7 @@ function SeventhCard({children, title, type, year, CustomColor}:SeventhCardProps
             </div>
             <div>
                 <h1 className="UserCard">{title}</h1>
-                <p>{children}</p>
+                <p><FormattedText content={children} /></p>
             </div>
         </section>
         </>

@@ -1,4 +1,5 @@
 import { Children, type ReactNode } from "react";
+import { FormattedText } from "@/components/shared/text/TextContent/TextContent";
 import "@/pages/OldRegime/components/SixthPart/BeccariaDesc.css"
 
 interface BeccariaDescProps{
@@ -22,10 +23,10 @@ function BeccariaDesc({children, Title, Header, date}: BeccariaDescProps){
             <h2>{Title}</h2>
         </div>
         <div className="BeccariaDescription">
-            <p>{childArray[0]}</p>
+            <p><FormattedText content={childArray[0]} /></p>
         </div>
         <div className="BeccariaFooter">
-            <p><i>{childArray[1]}</i></p>
+            <p><i><FormattedText content={childArray[1]} /></i></p>
         </div>
     </section>
     </>

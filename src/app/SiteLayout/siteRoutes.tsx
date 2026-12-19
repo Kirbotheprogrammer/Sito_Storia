@@ -9,6 +9,7 @@ import AmnestyPage from '@/pages/Amnesty/AmnestyPage'
 import AntigonePage from '@/pages/Antigone/AntigonePage'
 import GiulioRegeniPage from '@/pages/GiulioRegeni/GiulioRegeniPage'
 import DeathPenaltyDayPage from '@/pages/DeathPenaltyDay/DeathPenaltyDayPage'
+import NessunoTocchiCainoPage from '@/pages/NessunoTocchiCaino/NessunoTocchiCainoPage'
 import oldRegimeImage from '@/assets/Regio.jpg'
 import constitutionImage from '@/assets/Italiadiritti.jpg'
 import prisonImage from '@/assets/Carcere_2.jpg'
@@ -26,6 +27,7 @@ interface PageHeroContent {
   description: string
   image?: string
   imageAlt: string
+  className?: string
 }
 
 export interface SiteRoute {
@@ -148,5 +150,18 @@ export const siteRoutes: SiteRoute[] = [
     path: '/giornata-mondiale-pena-di-morte',
     label: 'Giornata mondiale contro la pena di morte',
     element: <DeathPenaltyDayPage />,
+  },
+  {
+    path: '/nessuno-tocchi-caino',
+    label: 'Nessuno tocchi Caino',
+    element: <NessunoTocchiCainoPage />,
+    hero: {
+      eyebrow: 'Giustizia senza vendetta',
+      title: 'Associazione «Nessuno tocchi Caino»',
+      description: 'Associazione nonviolenta e transnazionale per i diritti umani, l’abolizione della pena di morte e la riforma del sistema penale e penitenziario.',
+      image: 'https://www.democraziacristianasicilia.it/wp-content/uploads/2022/02/ness-toc-caino-logo-bianco-350.png',
+      imageAlt: 'Logo dell’Associazione Nessuno tocchi Caino',
+      className: 'page-hero--ntc',
+    },
   },
 ]

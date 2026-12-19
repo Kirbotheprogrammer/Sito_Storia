@@ -1,4 +1,5 @@
 import "@/pages/PrisonSystem/components/Fifth_part/DivWrapper.css"
+import { FormattedText } from "@/components/shared/text/TextContent/TextContent"
 
 interface DivWrapperProps{
     Title: string,
@@ -10,7 +11,7 @@ return(
     <>
     <div className="DataDivWrapper">
         <h2>{Title}</h2>
-        <p>{children}</p>
+        <p><FormattedText content={children} /></p>
     </div>
     </>
 )

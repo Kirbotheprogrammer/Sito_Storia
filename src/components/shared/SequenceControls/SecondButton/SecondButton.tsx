@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react'
+import { FormattedText } from '@/components/shared/text/TextContent/TextContent'
 import '@/components/shared/SequenceControls/SecondButton/SecondButton.css'
 
 interface SecondButtonProps {
@@ -33,7 +34,11 @@ function SecondButton({
             </span>
             <span className="SecondButton-Content" data-state={state}>
                 {Title && <span className="SecondButton-title">{Title}</span>}
-                {Description && <span className="SecondButton-description">{Description}</span>}
+                {Description && (
+                    <span className="SecondButton-description">
+                        <FormattedText content={Description} />
+                    </span>
+                )}
             </span>
         </button>
     )

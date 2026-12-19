@@ -2,6 +2,7 @@ import Footer from "@/components/shared/layout/Footer/Footer"
 import Tag from "@/components/shared/text/Tag/tag"
 import Icon from "@/components/shared/media/Icon/Icon"
 import Image from "@/components/shared/media/Image/Image"
+import { FormattedText } from "@/components/shared/text/TextContent/TextContent"
 import "@/pages/Constitution/components/Article/Articles/Template.css"
 
 interface TemplateProps{
@@ -58,7 +59,7 @@ export default function ArticleTemplate({alt, src, OnClickNext, OnClickPrev, Max
             <Icon name="scale" color="var(--color-accent)" size={20} />
             <h3>{TitleDiv}</h3>
             </header>
-            <p>{ContentDiv}</p>
+            <p><FormattedText content={ContentDiv ?? ''} /></p>
             </div>
             <section className="different" aria-labelledby={`guarantees-${id}`}>
                 <header>
@@ -74,7 +75,7 @@ export default function ArticleTemplate({alt, src, OnClickNext, OnClickPrev, Max
             <Icon name="shield-alert" color="var(--color-accent)" size={20} />
             <h3>{TitleExample}</h3>
             </header>
-            <p>{ContentExample}</p>
+            <p><FormattedText content={ContentExample ?? ''} /></p>
         </div>
     </section>
     </>

@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react'
+import { FormattedText } from '@/components/shared/text/TextContent/TextContent'
 import './StatItem.css'
 
 interface StatItemProps {
@@ -11,7 +12,7 @@ function StatItem({ value, label }: StatItemProps) {
         <li className="stat-item">
             <div className="stat-item__content">
                 <div className="stat-item__value">{value}</div>
-                <p>{label}</p>
+                <p><FormattedText content={label} /></p>
             </div>
         </li>
     )

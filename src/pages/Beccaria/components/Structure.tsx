@@ -1,11 +1,12 @@
 import Tendina from '@/pages/Beccaria/components/Tendina/Tendina'
 import '@/pages/Beccaria/components/Chapter.css'
+import { TextContent } from '@/components/shared/text/TextContent/TextContent'
 
 interface StructureProps{
-    Title: String,
+    Title: string,
     id: string,
-    first_paragraph: String,
-    second_paragraph: String
+    first_paragraph: string,
+    second_paragraph: string
 }
 
 function Structure({Title, id, first_paragraph, second_paragraph}: StructureProps){
@@ -13,10 +14,10 @@ function Structure({Title, id, first_paragraph, second_paragraph}: StructureProp
     <Tendina Title={Title} number={id}>
     <div className='Chapter-Wrapper'>
       <ul>
-        <li>{first_paragraph}</li>
+        <li><TextContent content={first_paragraph} /></li>
         <li id="Important">
             <hr></hr>
-            <p>{second_paragraph}</p>
+            <TextContent content={second_paragraph} />
             </li>
       </ul>
     </div>

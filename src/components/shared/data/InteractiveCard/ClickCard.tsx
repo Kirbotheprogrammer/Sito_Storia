@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react'
+import { FormattedText } from '@/components/shared/text/TextContent/TextContent'
 import './ClickCard.css'
 interface ClickCardProps{
     id: number;
@@ -17,7 +18,7 @@ function ClickCard({id, ideal_id, onClick, Phase, Title, Desc, Footer, Tag} : Cl
         <section className="ClickCard" id={(id===ideal_id) ? "active" : "not-active" } onClick={onClick}>
         {Phase != null ? <p className="Title">Fase {Phase}</p>: <p >{Tag}</p>}
         <h3>{Title}</h3>
-        <p>{Desc}</p>
+        <p><FormattedText content={Desc} /></p>
         
         <h5 className="Footer">{Footer}</h5>
         </section>

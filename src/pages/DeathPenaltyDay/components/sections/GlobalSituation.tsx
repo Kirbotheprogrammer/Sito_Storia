@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import type { CSSProperties } from 'react'
 import { getTextField } from '@/components/shared/text/TextContent/textFields'
+import { FormattedText } from '@/components/shared/text/TextContent/TextContent'
 import SectionHeader from '@/components/shared/layout/SectionHeader/SectionHeader'
 import content from '@/pages/DeathPenaltyDay/components/deathPenaltyDayContent'
 import '@/pages/DeathPenaltyDay/components/sections/GlobalSituation.css'
@@ -67,7 +68,7 @@ function GlobalSituation() {
             <p className="global-panel__metric-label">
               {getTextField(content, `${field}.metric-label`)}
             </p>
-            <p>{getTextField(content, `${field}.description`)}</p>
+            <p><FormattedText content={getTextField(content, `${field}.description`)} /></p>
           </div>
         </div>
       </div>
